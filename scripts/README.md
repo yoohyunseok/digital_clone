@@ -27,6 +27,9 @@
 | `write_profile_md.py` | (새 파일) | LLM(`--llm gemini|groq|local`)이 profile.json만 보고 주장 JSON을 쓰고, 인용 검사(최대 2번 재작성) 후 PROFILE.md 렌더링 | `profile.json` → `PROFILE.md`, `profile_claims.json` | profile.json이 바뀔 때 (Gemini 호출) |
 | `verify_profile_claims.py` | (새 파일) | Jev 주장 검증(supported/overgeneralized). 기본은 비용 추정만, 호출은 `--run --allow-jev` | `profile_claims.json` → `claims_verified.json` | 비용 승인 뒤. 참고용 |
 | `eval_profile.py` | (새 파일) | 5-fold 비교: B / B+프로필(규칙) / B+프로필+LLM. 질문을 묶어 묻고(`--batch`), 무료 한도용 부분집합(`--per-fold`), `--dry-run`, `--max-calls`. `--no-llm`은 LLM 없이 | 페르소나 답 → `data/processed/profile/ablation_{no_llm|groq}[_k16].{csv,md}`, `folds/` | 공식이 바뀔 때 (Groq k16: 약 30회·12만 토큰) |
+| `export_web_data.py` | (새 파일) | 웹 데모용 데이터: 문항, 그래프(엣지 정수화 0.9MB, opposite_a1 p95), 평가 세트 40(E1·E2, seed 42 카테고리 층화)·짧은 모드 50, 페르소나 시연 답. API 없음 | `option_nodes.csv`, `option_edges.csv`, 페르소나 답 → `web/data/{questions,graph,sets}.json`, `sample_<이름>.json` | 문항·엣지가 바뀔 때. **평가 세트는 실사용자 평가를 시작한 뒤 바꾸지 말 것** |
+| `export_web_embeddings.py` | (새 파일) | 웹 자유 질문 검색용 300문항 Gemini 임베딩(gemini-embedding-001, 768차원). 무료 분당 한도 때문에 50개씩 61초 간격 | `web/data/questions.json` → `web/data/q_emb.json` | 문항이 바뀔 때 (Gemini 무료 호출 6회) |
+| `analyze_web_eval.py` | (새 파일) | 웹 블라인드 평가 결과 JSON 여러 개를 합쳐 조건별 정확도(Wilson CI)와 짝지은 McNemar 비교 | `data/web_eval/raw/*.json`(커밋하지 않음) → `data/web_eval/report.md` | 참여자 결과가 들어올 때 |
 | `llm_client.py` | (새 파일) | LLM 공통 모듈: Gemini / Groq(무료, 분당 토큰 제한에 맞춰 대기) / 로컬(OpenAI 호환). 구조화 출력, temperature 0, 응답 캐시 `data/interim/llm_cache.jsonl` | — | 직접 실행하지 않음 |
 
 "예전 이름"은 2026-11-24 작업 기록과 대화에서 쓰던 이름이다. 파일 안 설명의 "n단계"는 처음 작업 지시의 단계 번호를 가리킨다.

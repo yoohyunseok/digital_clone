@@ -30,11 +30,17 @@ python clone_chat_demo.py --eval # reference-style evidence selection without LL
 python build_profile.py --persona 김도윤   # graph projection → data/processed/profile/<name>/profile.json (no prose, every item cites question IDs)
 python write_profile_md.py --name 김도윤 [--llm groq]   # LLM writes claims JSON from profile.json only; citation check, ≤2 rewrites → PROFILE.md
 python eval_profile.py [--no-llm | --llm groq --per-fold 16 --batch 8 --max-calls 45] [--dry-run]   # 5-fold: B / B+profile(rule) / B+profile+LLM
+python export_web_data.py         # web/data/{questions,graph,sets}.json + persona samples (static web demo; eval set of 40 is fixed — don't regenerate once real users start)
+python export_web_embeddings.py   # web/data/q_emb.json: Gemini embeddings of 300 questions for free-text search in the browser (free tier, ~6 min)
+python analyze_web_eval.py        # merge exported blind-eval JSONs from data/web_eval/raw/ (gitignored, personal answers) → data/web_eval/report.md
+node ../web/test/sim_eval.mjs 김도윤 groq   # run the web blind-eval flow end to end with a persona (uses .env keys)
 ```
 
 There are no tests or linters. Deps: pandas, numpy, httpx, python-dotenv, networkx, openpyxl; build_2_embed also needs torch (CPU) + sentence-transformers. On Windows set `PYTHONIOENCODING=utf-8` for Korean console output. All CSVs are UTF-8 with BOM (`encoding="utf-8-sig"`).
 
 ## Architecture notes
+
+- `web/` is a no-build static demo (HTML + ES modules; Vercel root dir = `web`). State and API keys live only in browser localStorage; keys are never exported. `web/js/graph.js` ports the clone_demo score (JS persona LOO = Python 0.447/0.377), build_profile (own deterministic Louvain, clusters differ slightly from networkx) and feedback rules; `clone.js` holds the same prompts as the Python scripts. Blind eval: lock graph + profile/LLM predictions for E1+E2 → user answers E1 → E1 becomes feedback → re-predict E2 → user answers E2.
 
 - `scripts/llm_client.py` is the only place that talks to an LLM (prose only; picks in the main method come from the graph). `LLM_BACKEND` / `--llm`: `gemini` (`GEMINI_API_KEY`, `GEMINI_MODEL`; 2.5-flash is closed to new users → auto-fallback to gemini-3.5-flash; free tier 20 req/day/model), `groq` (`GROQ_API_KEY`, `GROQ_MODEL` default qwen/qwen3.8-27b; free tier 8,000 tokens/min is also the per-request cap → client throttles, uses compact prompts, json_object mode), `local` (OpenAI-compatible Ollama/llama.cpp; not installed — the user's PC has ~8GB free disk, no GPU). All responses are cached in `data/interim/llm_cache.jsonl` (older `gemini_cache.jsonl` is read too), so reruns resume; `--max-calls` caps live calls. Never print or commit keys.
 - `scripts/jev_client.py` is the only place that talks to TypeSafe Jev (`POST https://api.typesafe.ai/v1/systemone`, model pinned to `jev-1.13.0`). It holds the prompt versions (`RELEVANCE`/`DIRECTION` dicts: v0 = presentation wording, v1 = descriptive levels, v2 = "same judgment axis" — rejected), `build_payload`, `edge_weights`, retry/backoff (429/529/5xx, honors `retry-after`), and a **stub mode** that returns same-shape fake answers with `model="STUB"` when no key is present. Key comes from `TYPESAFE_API_KEY` or `.env` (gitignored); never write it anywhere.

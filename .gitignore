@@ -1,3 +1,5 @@
 .env
 .claude/settings.local.json
 __pycache__/
+# 실사용자 평가 원본(개인 답)
+data/web_eval/raw/
