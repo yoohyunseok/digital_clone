@@ -4,6 +4,7 @@
 
 - `build_*`: 공통 그래프를 만드는 순서대로 번호가 붙어 있다.
 - `check_*`: 그래프를 검증·분석한다. 그래프 생성에는 영향을 주지 않는다.
+- `clone_demo.py`: 고른 답으로 다른 질문의 답을 예측하는 최소 데모와 leave-one-out 평가. 그래프를 바꾸지 않는다.
 
 | 파일 | 예전 이름 | 하는 일 | 입력 → 출력 | 다시 돌릴 때 |
 |---|---|---|---|---|
@@ -17,6 +18,7 @@
 | `check_persona_projection.py` | `s6_projection.py` | 페르소나 선택을 그래프에 투영해 support 군집, 긴장 관계, 흔들린 문항 비교 | `option_edges.csv`, 페르소나 답변, 흔들린답 → `data/processed/projection/` | 엣지가 바뀌었을 때 |
 | `check_label_sheet.py` | `s7_label_sheet.py` | 정답 라벨링용 100쌍 시트와 비교용 키 생성 (가이드: `docs/labeling_guide.md`) | `option_edges.csv` → `data/labels/label_sheet_template.xlsx`, `label_key.csv` | 표본을 다시 뽑을 때. **라벨을 매기기 시작한 뒤에는 다시 돌리지 말 것** |
 | `check_label_agreement.py` | (새 파일) | 사람 정답 라벨과 Jev 판정 비교: 관련성 AUC·카파, 방향 일치, `opposite`/`opposite_a1`/`support` 비교, 크게 어긋난 쌍 | `label_sheet_<이름>.xlsx`, `label_key.csv` → `data/labels/agreement_report.md`, `agreement_pairs.csv` | 라벨이 모두 끝난 뒤. 라벨러가 늘면 시트 경로를 인자로 준다 |
+| `clone_demo.py` | (새 파일) | 데모: 선택지 점수 = Σ[support − opposite_a1] (고른 노드 기준), 근거 엣지 표시, 근거 부족이면 답하지 않음. `--eval`은 두 페르소나 leave-one-out | `option_edges.csv`, 페르소나 답(또는 `question_id,choice` CSV) → `data/processed/demo/loo_results.csv`, `loo_summary.json`, `loo_summary.md` | 엣지나 공식이 바뀔 때. 흔들린답은 결과를 나눠 보는 데만 쓴다 |
 
 "예전 이름"은 2026-11-24 작업 기록과 대화에서 쓰던 이름이다. 파일 안 설명의 "n단계"는 처음 작업 지시의 단계 번호를 가리킨다.
 

@@ -20,6 +20,8 @@ python check_jev_prompts.py       # Jev prompt validation batch (50 pairs × pro
 python check_persona_projection.py   # persona projection check → data/processed/projection/
 python check_label_sheet.py       # 100-pair gold-label sheet → data/labels/
 python check_label_agreement.py   # human labels vs Jev → data/labels/agreement_report.md (only after all 100 pairs are labeled)
+python clone_demo.py --persona 김도윤 --question q123   # demo: predict an answer from the other chosen nodes, with evidence edges
+python clone_demo.py --eval      # leave-one-out for both personas → data/processed/demo/
 ```
 
 There are no tests or linters. Deps: pandas, numpy, httpx, python-dotenv, networkx, openpyxl; build_2_embed also needs torch (CPU) + sentence-transformers. On Windows set `PYTHONIOENCODING=utf-8` for Korean console output. All CSVs are UTF-8 with BOM (`encoding="utf-8-sig"`).
@@ -35,7 +37,7 @@ There are no tests or linters. Deps: pandas, numpy, httpx, python-dotenv, networ
 
 ## Data-use rules (important)
 
-- `data/raw/Aing_페르소나_답변.csv` (two synthetic personas) is used **only** in check_persona_projection — never in graph building.
-- `data/raw/Aing_답변_채점용_흔들린답.csv` marks intentionally "shaken" answers; it is grading data. Use it only for the check_persona_projection comparison. Do **not** use it (or the persona definition doc) to choose prompts, weights, or thresholds — that leaks the answer key.
+- `data/raw/Aing_페르소나_답변.csv` (two synthetic personas) is used **only** for evaluation (check_persona_projection, clone_demo `--eval`/demo input) — never in graph building or to tune the demo formula.
+- `data/raw/Aing_답변_채점용_흔들린답.csv` marks intentionally "shaken" answers; it is grading data. Use it only for the check_persona_projection comparison and the clone_demo shaken/not-shaken breakdown (reporting only). Do **not** use it (or the persona definition doc) to choose prompts, weights, or thresholds — that leaks the answer key.
 - `data/labels/label_key.csv` holds Jev/cosine values for the labeling items; labelers must not see it, and the labeling guide must not be revised while looking at it. Guide: `docs/labeling_guide.md`. Labels use relevance **0–2** (0 unrelated, 1 slight, 2 clear) + direction (높아짐/낮아짐/판단 불가); for comparison with Jev they can be binarized as 0 vs ≥1, and label 2 roughly corresponds to Jev rel 3–4 (`p_relevant`).
 - Design principles from the team deck: unchosen option ≠ dislike (projection uses only chosen nodes); judgments by Jev, prose by an LLM; don't infer things not in the record.

@@ -1,0 +1,1201 @@
+﻿persona,method,qid,actual,pick,abstain,correct,n_edges,margin,shaken
+김도윤,support−opposite_a1,q001,q001_B,q001_B,False,True,84,4.5657,False
+김도윤,support만 (기준선),q001,q001_B,q001_B,False,True,84,2.7826000000000004,False
+김도윤,support−opposite_a1,q002,q002_C,q002_B,False,False,80,2.3808,False
+김도윤,support만 (기준선),q002,q002_C,q002_B,False,False,80,3.0486000000000004,False
+김도윤,support−opposite_a1,q003,q003_D,q003_D,False,True,164,3.3957,False
+김도윤,support만 (기준선),q003,q003_D,q003_D,False,True,164,1.047200000000002,False
+김도윤,support−opposite_a1,q004,q004_C,q004_C,False,True,162,7.835800000000001,False
+김도윤,support만 (기준선),q004,q004_C,q004_C,False,True,162,9.434099999999997,False
+김도윤,support−opposite_a1,q005,q005_C,q005_B,False,False,83,2.534,False
+김도윤,support만 (기준선),q005,q005_C,q005_C,False,True,83,0.13100000000000023,False
+김도윤,support−opposite_a1,q006,q006_D,q006_D,False,True,139,4.8146,False
+김도윤,support만 (기준선),q006,q006_D,q006_D,False,True,139,1.613100000000001,False
+김도윤,support−opposite_a1,q007,q007_C,q007_A,False,False,175,12.7546,False
+김도윤,support만 (기준선),q007,q007_C,q007_A,False,False,175,17.5748,False
+김도윤,support−opposite_a1,q008,q008_D,q008_C,False,False,78,0.45820000000000016,False
+김도윤,support만 (기준선),q008,q008_D,q008_C,False,False,78,0.4887999999999999,False
+김도윤,support−opposite_a1,q009,q009_B,q009_D,False,False,144,0.9384999999999994,False
+김도윤,support만 (기준선),q009,q009_B,q009_D,False,False,144,2.7643000000000004,False
+김도윤,support−opposite_a1,q010,q010_A,q010_A,False,True,131,8.095199999999998,False
+김도윤,support만 (기준선),q010,q010_A,q010_A,False,True,131,7.4754000000000005,False
+김도윤,support−opposite_a1,q011,q011_A,q011_C,False,False,103,2.5792,False
+김도윤,support만 (기준선),q011,q011_A,q011_B,False,False,103,1.6376999999999988,False
+김도윤,support−opposite_a1,q012,q012_D,q012_A,False,False,80,5.722200000000001,False
+김도윤,support만 (기준선),q012,q012_D,q012_A,False,False,80,5.216899999999999,False
+김도윤,support−opposite_a1,q013,q013_D,q013_C,False,False,130,7.671099999999999,False
+김도윤,support만 (기준선),q013,q013_D,q013_C,False,False,130,8.9138,False
+김도윤,support−opposite_a1,q014,q014_A,q014_D,False,False,128,0.5806000000000013,False
+김도윤,support만 (기준선),q014,q014_A,q014_D,False,False,128,2.7546,False
+김도윤,support−opposite_a1,q015,q015_D,q015_D,False,True,207,14.585899999999999,False
+김도윤,support만 (기준선),q015,q015_D,q015_D,False,True,207,14.054800000000002,False
+김도윤,support−opposite_a1,q016,q016_C,q016_C,False,True,81,5.3856,False
+김도윤,support만 (기준선),q016,q016_C,q016_C,False,True,81,5.196599999999998,False
+김도윤,support−opposite_a1,q017,q017_A,q017_C,False,False,87,2.7278999999999995,False
+김도윤,support만 (기준선),q017,q017_A,q017_C,False,False,87,3.2939,False
+김도윤,support−opposite_a1,q018,q018_A,q018_D,False,False,98,1.2719999999999998,False
+김도윤,support만 (기준선),q018,q018_A,q018_D,False,False,98,0.45699999999999985,False
+김도윤,support−opposite_a1,q019,q019_B,q019_C,False,False,72,0.7722999999999993,False
+김도윤,support만 (기준선),q019,q019_B,q019_C,False,False,72,1.2122000000000002,False
+김도윤,support−opposite_a1,q020,q020_D,q020_B,False,False,72,0.8095999999999992,False
+김도윤,support만 (기준선),q020,q020_D,q020_B,False,False,72,1.2278000000000002,False
+김도윤,support−opposite_a1,q021,q021_A,q021_B,False,False,91,0.7423000000000011,True
+김도윤,support만 (기준선),q021,q021_A,q021_B,False,False,91,0.15580000000000016,True
+김도윤,support−opposite_a1,q022,q022_B,q022_B,False,True,62,4.3799,False
+김도윤,support만 (기준선),q022,q022_B,q022_B,False,True,62,3.0879000000000003,False
+김도윤,support−opposite_a1,q023,q023_A,q023_A,False,True,126,11.711700000000004,False
+김도윤,support만 (기준선),q023,q023_A,q023_A,False,True,126,14.865699999999999,False
+김도윤,support−opposite_a1,q024,q024_D,q024_D,False,True,102,0.6697000000000002,False
+김도윤,support만 (기준선),q024,q024_D,q024_D,False,True,102,1.2444999999999995,False
+김도윤,support−opposite_a1,q025,q025_D,q025_D,False,True,84,0.6675000000000004,False
+김도윤,support만 (기준선),q025,q025_D,q025_D,False,True,84,0.41880000000000095,False
+김도윤,support−opposite_a1,q026,q026_A,q026_A,False,True,120,2.814,False
+김도윤,support만 (기준선),q026,q026_A,q026_A,False,True,120,0.04119999999999813,False
+김도윤,support−opposite_a1,q027,q027_B,q027_B,False,True,96,0.9508000000000001,False
+김도윤,support만 (기준선),q027,q027_B,q027_B,False,True,96,1.6256000000000004,False
+김도윤,support−opposite_a1,q028,q028_B,q028_B,False,True,122,6.591899999999998,False
+김도윤,support만 (기준선),q028,q028_B,q028_B,False,True,122,4.451899999999998,False
+김도윤,support−opposite_a1,q029,q029_C,q029_D,False,False,97,0.06730000000000036,False
+김도윤,support만 (기준선),q029,q029_C,q029_C,False,True,97,1.5604999999999993,False
+김도윤,support−opposite_a1,q030,q030_B,q030_C,False,False,239,1.4212000000000025,False
+김도윤,support만 (기준선),q030,q030_B,q030_C,False,False,239,4.109999999999999,False
+김도윤,support−opposite_a1,q031,q031_C,q031_C,False,True,89,2.21,False
+김도윤,support만 (기준선),q031,q031_C,q031_C,False,True,89,2.961500000000001,False
+김도윤,support−opposite_a1,q032,q032_A,q032_C,False,False,120,2.8904999999999994,False
+김도윤,support만 (기준선),q032,q032_A,q032_C,False,False,120,1.5337000000000014,False
+김도윤,support−opposite_a1,q033,q033_B,q033_B,False,True,114,3.3133,False
+김도윤,support만 (기준선),q033,q033_B,q033_D,False,False,114,0.17740000000000045,False
+김도윤,support−opposite_a1,q034,q034_A,q034_A,False,True,69,3.2179,False
+김도윤,support만 (기준선),q034,q034_A,q034_A,False,True,69,1.2727999999999993,False
+김도윤,support−opposite_a1,q035,q035_C,q035_A,False,False,144,0.1406000000000014,False
+김도윤,support만 (기준선),q035,q035_C,q035_B,False,False,144,2.6447000000000003,False
+김도윤,support−opposite_a1,q036,q036_B,q036_A,False,False,80,0.5292000000000003,False
+김도윤,support만 (기준선),q036,q036_B,q036_A,False,False,80,1.6933999999999996,False
+김도윤,support−opposite_a1,q037,q037_C,q037_C,False,True,131,0.37670000000000003,False
+김도윤,support만 (기준선),q037,q037_C,q037_D,False,False,131,2.8572999999999986,False
+김도윤,support−opposite_a1,q038,q038_C,q038_C,False,True,101,10.620000000000001,False
+김도윤,support만 (기준선),q038,q038_C,q038_C,False,True,101,9.569399999999998,False
+김도윤,support−opposite_a1,q039,q039_A,q039_A,False,True,98,0.6376000000000008,False
+김도윤,support만 (기준선),q039,q039_A,q039_A,False,True,98,1.7994000000000003,False
+김도윤,support−opposite_a1,q040,q040_B,q040_A,False,False,117,4.3476,False
+김도윤,support만 (기준선),q040,q040_B,q040_A,False,False,117,4.3908999999999985,False
+김도윤,support−opposite_a1,q041,q041_C,q041_B,False,False,96,3.1158999999999994,True
+김도윤,support만 (기준선),q041,q041_C,q041_B,False,False,96,2.5822000000000003,True
+김도윤,support−opposite_a1,q042,q042_A,q042_B,False,False,89,4.8323,False
+김도윤,support만 (기준선),q042,q042_A,q042_B,False,False,89,4.212199999999999,False
+김도윤,support−opposite_a1,q043,q043_B,q043_A,False,False,100,1.3244000000000007,False
+김도윤,support만 (기준선),q043,q043_B,q043_B,False,True,100,2.3718000000000004,False
+김도윤,support−opposite_a1,q044,q044_A,q044_D,False,False,80,1.1557000000000004,False
+김도윤,support만 (기준선),q044,q044_A,q044_D,False,False,80,2.0189000000000012,False
+김도윤,support−opposite_a1,q045,q045_A,q045_A,False,True,107,5.615899999999999,False
+김도윤,support만 (기준선),q045,q045_A,q045_A,False,True,107,4.355899999999999,False
+김도윤,support−opposite_a1,q046,q046_B,q046_B,False,True,105,1.9284999999999997,False
+김도윤,support만 (기준선),q046,q046_B,q046_B,False,True,105,3.9776999999999987,False
+김도윤,support−opposite_a1,q047,q047_C,q047_B,False,False,87,0.6233999999999993,True
+김도윤,support만 (기준선),q047,q047_C,q047_B,False,False,87,2.646000000000001,True
+김도윤,support−opposite_a1,q048,q048_A,q048_A,False,True,115,3.725100000000001,False
+김도윤,support만 (기준선),q048,q048_A,q048_A,False,True,115,3.763,False
+김도윤,support−opposite_a1,q049,q049_A,q049_A,False,True,99,5.5003,False
+김도윤,support만 (기준선),q049,q049_A,q049_A,False,True,99,1.6354000000000006,False
+김도윤,support−opposite_a1,q050,q050_A,q050_A,False,True,74,5.9785,False
+김도윤,support만 (기준선),q050,q050_A,q050_A,False,True,74,4.144299999999999,False
+김도윤,support−opposite_a1,q051,q051_A,q051_C,False,False,81,2.0409000000000006,False
+김도윤,support만 (기준선),q051,q051_A,q051_C,False,False,81,0.7805,False
+김도윤,support−opposite_a1,q052,q052_C,q052_C,False,True,120,11.797500000000001,False
+김도윤,support만 (기준선),q052,q052_C,q052_C,False,True,120,7.7699,False
+김도윤,support−opposite_a1,q053,q053_C,q053_C,False,True,81,0.46240000000000014,False
+김도윤,support만 (기준선),q053,q053_C,q053_C,False,True,81,1.5884999999999998,False
+김도윤,support−opposite_a1,q054,q054_D,q054_B,False,False,170,5.92,False
+김도윤,support만 (기준선),q054,q054_D,q054_B,False,False,170,2.6530000000000005,False
+김도윤,support−opposite_a1,q055,q055_A,q055_A,False,True,169,3.881899999999998,False
+김도윤,support만 (기준선),q055,q055_A,q055_D,False,False,169,2.9008000000000003,False
+김도윤,support−opposite_a1,q056,q056_A,q056_A,False,True,88,1.9233000000000011,False
+김도윤,support만 (기준선),q056,q056_A,q056_A,False,True,88,2.2247000000000003,False
+김도윤,support−opposite_a1,q057,q057_B,q057_A,False,False,90,6.3916,False
+김도윤,support만 (기준선),q057,q057_B,q057_A,False,False,90,1.2244000000000002,False
+김도윤,support−opposite_a1,q058,q058_A,q058_A,False,True,115,1.2825999999999986,False
+김도윤,support만 (기준선),q058,q058_A,q058_A,False,True,115,1.011199999999997,False
+김도윤,support−opposite_a1,q059,q059_A,q059_A,False,True,84,2.8349000000000006,False
+김도윤,support만 (기준선),q059,q059_A,q059_A,False,True,84,1.5584999999999996,False
+김도윤,support−opposite_a1,q060,q060_A,q060_C,False,False,104,1.9701999999999993,False
+김도윤,support만 (기준선),q060,q060_A,q060_B,False,False,104,2.4232999999999993,False
+김도윤,support−opposite_a1,q061,q061_C,q061_C,False,True,99,4.696999999999999,False
+김도윤,support만 (기준선),q061,q061_C,q061_C,False,True,99,4.4199,False
+김도윤,support−opposite_a1,q062,q062_A,q062_D,False,False,69,0.7325999999999997,True
+김도윤,support만 (기준선),q062,q062_A,q062_D,False,False,69,1.1816000000000004,True
+김도윤,support−opposite_a1,q063,q063_B,q063_B,False,True,82,0.061299999999999244,False
+김도윤,support만 (기준선),q063,q063_B,q063_B,False,True,82,2.821399999999997,False
+김도윤,support−opposite_a1,q064,q064_C,q064_C,False,True,72,6.1977,False
+김도윤,support만 (기준선),q064,q064_C,q064_C,False,True,72,4.6737,False
+김도윤,support−opposite_a1,q065,q065_C,q065_C,False,True,72,1.6560000000000015,False
+김도윤,support만 (기준선),q065,q065_C,q065_C,False,True,72,1.6363000000000012,False
+김도윤,support−opposite_a1,q066,q066_B,q066_A,False,False,79,2.3317000000000005,True
+김도윤,support만 (기준선),q066,q066_B,q066_A,False,False,79,3.327899999999998,True
+김도윤,support−opposite_a1,q067,q067_C,q067_B,False,False,131,5.6196,False
+김도윤,support만 (기준선),q067,q067_C,q067_B,False,False,131,1.740499999999999,False
+김도윤,support−opposite_a1,q068,q068_B,q068_C,False,False,75,2.7025999999999994,False
+김도윤,support만 (기준선),q068,q068_B,q068_C,False,False,75,3.5455000000000005,False
+김도윤,support−opposite_a1,q069,q069_C,q069_C,False,True,74,0.24159999999999915,False
+김도윤,support만 (기준선),q069,q069_C,q069_D,False,False,74,1.2156000000000002,False
+김도윤,support−opposite_a1,q070,q070_C,q070_C,False,True,95,3.028200000000001,False
+김도윤,support만 (기준선),q070,q070_C,q070_D,False,False,95,1.4398999999999997,False
+김도윤,support−opposite_a1,q071,q071_D,q071_D,False,True,110,2.5618,False
+김도윤,support만 (기준선),q071,q071_D,q071_D,False,True,110,1.1640000000000024,False
+김도윤,support−opposite_a1,q072,q072_B,q072_B,False,True,76,0.3000999999999996,False
+김도윤,support만 (기준선),q072,q072_B,q072_C,False,False,76,0.23029999999999973,False
+김도윤,support−opposite_a1,q073,q073_A,q073_C,False,False,94,6.057099999999999,False
+김도윤,support만 (기준선),q073,q073_A,q073_C,False,False,94,5.217600000000002,False
+김도윤,support−opposite_a1,q074,q074_B,q074_C,False,False,86,0.9083000000000006,True
+김도윤,support만 (기준선),q074,q074_B,q074_D,False,False,86,0.8219000000000003,True
+김도윤,support−opposite_a1,q075,q075_C,q075_C,False,True,81,0.16050000000000075,False
+김도윤,support만 (기준선),q075,q075_C,q075_C,False,True,81,0.6986999999999988,False
+김도윤,support−opposite_a1,q076,q076_C,q076_A,False,False,95,0.797900000000002,False
+김도윤,support만 (기준선),q076,q076_C,q076_C,False,True,95,0.4021999999999988,False
+김도윤,support−opposite_a1,q077,q077_D,q077_A,False,False,75,2.1646,False
+김도윤,support만 (기준선),q077,q077_D,q077_A,False,False,75,2.3819999999999997,False
+김도윤,support−opposite_a1,q078,q078_A,q078_D,False,False,76,3.0922,False
+김도윤,support만 (기준선),q078,q078_A,q078_D,False,False,76,6.230699999999999,False
+김도윤,support−opposite_a1,q079,q079_A,q079_D,False,False,93,1.4218000000000002,False
+김도윤,support만 (기준선),q079,q079_A,q079_A,False,True,93,0.0730000000000004,False
+김도윤,support−opposite_a1,q080,q080_D,q080_B,False,False,78,0.42200000000000004,False
+김도윤,support만 (기준선),q080,q080_D,q080_B,False,False,78,0.21610000000000085,False
+김도윤,support−opposite_a1,q081,q081_C,q081_B,False,False,72,3.5733999999999995,False
+김도윤,support만 (기준선),q081,q081_C,q081_B,False,False,72,4.1229000000000005,False
+김도윤,support−opposite_a1,q082,q082_A,q082_A,False,True,97,4.9993,False
+김도윤,support만 (기준선),q082,q082_A,q082_A,False,True,97,4.7171,False
+김도윤,support−opposite_a1,q083,q083_B,q083_B,False,True,92,3.8815999999999997,False
+김도윤,support만 (기준선),q083,q083_B,q083_B,False,True,92,3.1827000000000005,False
+김도윤,support−opposite_a1,q084,q084_A,q084_A,False,True,69,1.0310000000000015,False
+김도윤,support만 (기준선),q084,q084_A,q084_A,False,True,69,1.7749000000000015,False
+김도윤,support−opposite_a1,q085,q085_D,q085_D,False,True,141,0.6540999999999995,False
+김도윤,support만 (기준선),q085,q085_D,q085_C,False,False,141,4.0861,False
+김도윤,support−opposite_a1,q086,q086_B,q086_C,False,False,143,0.9505999999999997,True
+김도윤,support만 (기준선),q086,q086_B,q086_A,False,False,143,0.8856999999999982,True
+김도윤,support−opposite_a1,q087,q087_C,q087_B,False,False,148,7.1222,False
+김도윤,support만 (기준선),q087,q087_C,q087_B,False,False,148,3.1587000000000014,False
+김도윤,support−opposite_a1,q088,q088_C,q088_D,False,False,97,7.2437000000000005,False
+김도윤,support만 (기준선),q088,q088_C,q088_D,False,False,97,3.361700000000001,False
+김도윤,support−opposite_a1,q089,q089_C,q089_A,False,False,129,2.4618000000000007,False
+김도윤,support만 (기준선),q089,q089_C,q089_D,False,False,129,0.7481999999999971,False
+김도윤,support−opposite_a1,q090,q090_B,q090_B,False,True,118,3.2676000000000003,False
+김도윤,support만 (기준선),q090,q090_B,q090_B,False,True,118,3.9941999999999993,False
+김도윤,support−opposite_a1,q091,q091_B,q091_D,False,False,126,5.114999999999998,False
+김도윤,support만 (기준선),q091,q091_B,q091_D,False,False,126,6.9001,False
+김도윤,support−opposite_a1,q092,q092_C,q092_C,False,True,94,3.1723,False
+김도윤,support만 (기준선),q092,q092_C,q092_C,False,True,94,2.7525000000000004,False
+김도윤,support−opposite_a1,q093,q093_C,q093_C,False,True,101,2.7112999999999987,False
+김도윤,support만 (기준선),q093,q093_C,q093_C,False,True,101,4.986600000000001,False
+김도윤,support−opposite_a1,q094,q094_C,q094_C,False,True,118,2.1500999999999997,False
+김도윤,support만 (기준선),q094,q094_C,q094_C,False,True,118,2.8130000000000006,False
+김도윤,support−opposite_a1,q095,q095_B,q095_D,False,False,122,11.0756,True
+김도윤,support만 (기준선),q095,q095_B,q095_D,False,False,122,13.404999999999998,True
+김도윤,support−opposite_a1,q096,q096_D,q096_C,False,False,104,5.885299999999999,False
+김도윤,support만 (기준선),q096,q096_D,q096_C,False,False,104,2.208400000000001,False
+김도윤,support−opposite_a1,q097,q097_B,q097_B,False,True,92,1.8695000000000004,False
+김도윤,support만 (기준선),q097,q097_B,q097_B,False,True,92,3.9481,False
+김도윤,support−opposite_a1,q098,q098_B,q098_D,False,False,136,2.0557000000000003,False
+김도윤,support만 (기준선),q098,q098_B,q098_D,False,False,136,1.3606999999999978,False
+김도윤,support−opposite_a1,q099,q099_A,q099_D,False,False,123,0.027999999999998693,True
+김도윤,support만 (기준선),q099,q099_A,q099_B,False,False,123,0.5815000000000001,True
+김도윤,support−opposite_a1,q100,q100_B,q100_D,False,False,118,3.093,False
+김도윤,support만 (기준선),q100,q100_B,q100_D,False,False,118,2.3358000000000008,False
+김도윤,support−opposite_a1,q101,q101_B,q101_B,False,True,94,2.683099999999999,False
+김도윤,support만 (기준선),q101,q101_B,q101_B,False,True,94,2.0505999999999993,False
+김도윤,support−opposite_a1,q102,q102_C,q102_B,False,False,137,0.8222999999999994,False
+김도윤,support만 (기준선),q102,q102_C,q102_B,False,False,137,0.3635999999999999,False
+김도윤,support−opposite_a1,q103,q103_A,q103_A,False,True,66,1.0122000000000007,False
+김도윤,support만 (기준선),q103,q103_A,q103_A,False,True,66,1.7871000000000006,False
+김도윤,support−opposite_a1,q104,q104_A,q104_C,False,False,118,1.7325,False
+김도윤,support만 (기준선),q104,q104_A,q104_C,False,False,118,4.7616,False
+김도윤,support−opposite_a1,q105,q105_A,q105_A,False,True,105,5.169199999999999,False
+김도윤,support만 (기준선),q105,q105_A,q105_A,False,True,105,4.536400000000002,False
+김도윤,support−opposite_a1,q106,q106_B,q106_B,False,True,95,5.290800000000001,False
+김도윤,support만 (기준선),q106,q106_B,q106_B,False,True,95,4.9917,False
+김도윤,support−opposite_a1,q107,q107_B,q107_B,False,True,70,1.3163000000000005,False
+김도윤,support만 (기준선),q107,q107_B,q107_B,False,True,70,1.2077,False
+김도윤,support−opposite_a1,q108,q108_A,q108_A,False,True,136,8.3105,False
+김도윤,support만 (기준선),q108,q108_A,q108_A,False,True,136,3.407,False
+김도윤,support−opposite_a1,q109,q109_B,q109_C,False,False,71,0.06729999999999992,False
+김도윤,support만 (기준선),q109,q109_B,q109_A,False,False,71,0.5081999999999995,False
+김도윤,support−opposite_a1,q110,q110_A,q110_A,False,True,110,2.3129,False
+김도윤,support만 (기준선),q110,q110_A,q110_A,False,True,110,1.4865999999999993,False
+김도윤,support−opposite_a1,q111,q111_D,q111_A,False,False,78,0.40830000000000055,False
+김도윤,support만 (기준선),q111,q111_D,q111_A,False,False,78,0.7821999999999996,False
+김도윤,support−opposite_a1,q112,q112_B,q112_B,False,True,100,4.090899999999999,False
+김도윤,support만 (기준선),q112,q112_B,q112_B,False,True,100,4.280799999999998,False
+김도윤,support−opposite_a1,q113,q113_A,q113_D,False,False,86,0.33660000000000023,False
+김도윤,support만 (기준선),q113,q113_A,q113_C,False,False,86,0.6377999999999986,False
+김도윤,support−opposite_a1,q114,q114_C,q114_C,False,True,78,3.0304999999999995,False
+김도윤,support만 (기준선),q114,q114_C,q114_C,False,True,78,3.5566000000000013,False
+김도윤,support−opposite_a1,q115,q115_C,q115_C,False,True,101,2.0214999999999996,False
+김도윤,support만 (기준선),q115,q115_C,q115_C,False,True,101,4.7629,False
+김도윤,support−opposite_a1,q116,q116_D,q116_D,False,True,92,1.1641999999999983,False
+김도윤,support만 (기준선),q116,q116_D,q116_A,False,False,92,1.2468000000000012,False
+김도윤,support−opposite_a1,q117,q117_B,q117_B,False,True,65,2.094599999999999,False
+김도윤,support만 (기준선),q117,q117_B,q117_B,False,True,65,3.1526999999999994,False
+김도윤,support−opposite_a1,q118,q118_C,q118_C,False,True,73,2.2176,False
+김도윤,support만 (기준선),q118,q118_C,q118_A,False,False,73,0.3271999999999995,False
+김도윤,support−opposite_a1,q119,q119_B,q119_B,False,True,71,2.1987999999999994,False
+김도윤,support만 (기준선),q119,q119_B,q119_B,False,True,71,2.693500000000001,False
+김도윤,support−opposite_a1,q120,q120_A,q120_B,False,False,72,0.5707999999999995,True
+김도윤,support만 (기준선),q120,q120_A,q120_B,False,False,72,0.8864999999999994,True
+김도윤,support−opposite_a1,q121,q121_B,q121_A,False,False,88,0.9593999999999998,False
+김도윤,support만 (기준선),q121,q121_B,q121_C,False,False,88,0.41190000000000015,False
+김도윤,support−opposite_a1,q122,q122_B,q122_B,False,True,86,0.4793000000000007,False
+김도윤,support만 (기준선),q122,q122_B,q122_A,False,False,86,0.12879999999999825,False
+김도윤,support−opposite_a1,q123,q123_D,q123_C,False,False,88,2.6647000000000003,False
+김도윤,support만 (기준선),q123,q123_D,q123_C,False,False,88,3.7315000000000005,False
+김도윤,support−opposite_a1,q124,q124_A,q124_C,False,False,66,0.7868000000000002,False
+김도윤,support만 (기준선),q124,q124_A,q124_B,False,False,66,0.4737,False
+김도윤,support−opposite_a1,q125,q125_C,q125_C,False,True,145,0.1855999999999991,False
+김도윤,support만 (기준선),q125,q125_C,q125_D,False,False,145,1.4799000000000007,False
+김도윤,support−opposite_a1,q126,q126_B,q126_C,False,False,89,0.2239999999999993,False
+김도윤,support만 (기준선),q126,q126_B,q126_A,False,False,89,0.7474000000000007,False
+김도윤,support−opposite_a1,q127,q127_B,q127_D,False,False,81,9.8529,False
+김도윤,support만 (기준선),q127,q127_B,q127_D,False,False,81,9.099499999999999,False
+김도윤,support−opposite_a1,q128,q128_B,q128_B,False,True,92,4.3515,False
+김도윤,support만 (기준선),q128,q128_B,q128_B,False,True,92,6.3508999999999975,False
+김도윤,support−opposite_a1,q129,q129_D,q129_D,False,True,94,3.1384999999999996,False
+김도윤,support만 (기준선),q129,q129_D,q129_D,False,True,94,1.5724999999999998,False
+김도윤,support−opposite_a1,q130,q130_B,q130_B,False,True,84,0.6916000000000011,False
+김도윤,support만 (기준선),q130,q130_B,q130_A,False,False,84,0.4077000000000002,False
+김도윤,support−opposite_a1,q131,q131_A,q131_D,False,False,80,1.9967999999999995,False
+김도윤,support만 (기준선),q131,q131_A,q131_D,False,False,80,0.4363999999999999,False
+김도윤,support−opposite_a1,q132,q132_D,q132_A,False,False,85,4.5044,False
+김도윤,support만 (기준선),q132,q132_D,q132_A,False,False,85,3.8146999999999993,False
+김도윤,support−opposite_a1,q133,q133_A,q133_C,False,False,61,0.6268000000000002,False
+김도윤,support만 (기준선),q133,q133_A,q133_D,False,False,61,1.1731000000000007,False
+김도윤,support−opposite_a1,q134,q134_A,q134_C,False,False,75,0.8851999999999998,False
+김도윤,support만 (기준선),q134,q134_A,q134_C,False,False,75,1.2199999999999989,False
+김도윤,support−opposite_a1,q135,q135_B,q135_B,False,True,83,2.7219000000000007,False
+김도윤,support만 (기준선),q135,q135_B,q135_B,False,True,83,0.8412000000000015,False
+김도윤,support−opposite_a1,q136,q136_B,q136_A,False,False,85,0.7684999999999986,False
+김도윤,support만 (기준선),q136,q136_B,q136_A,False,False,85,0.500700000000001,False
+김도윤,support−opposite_a1,q137,q137_C,q137_A,False,False,77,0.6492999999999993,False
+김도윤,support만 (기준선),q137,q137_C,q137_A,False,False,77,0.9361000000000015,False
+김도윤,support−opposite_a1,q138,q138_B,q138_B,False,True,65,1.2753999999999994,False
+김도윤,support만 (기준선),q138,q138_B,q138_D,False,False,65,0.07809999999999917,False
+김도윤,support−opposite_a1,q139,q139_C,q139_D,False,False,73,3.4420000000000006,False
+김도윤,support만 (기준선),q139,q139_C,q139_D,False,False,73,2.0951000000000004,False
+김도윤,support−opposite_a1,q140,q140_B,q140_B,False,True,63,4.5118,False
+김도윤,support만 (기준선),q140,q140_B,q140_B,False,True,63,4.922499999999999,False
+김도윤,support−opposite_a1,q141,q141_B,q141_A,False,False,65,2.6665,False
+김도윤,support만 (기준선),q141,q141_B,q141_A,False,False,65,2.8627000000000002,False
+김도윤,support−opposite_a1,q142,q142_C,q142_D,False,False,59,0.17220000000000013,False
+김도윤,support만 (기준선),q142,q142_C,q142_C,False,True,59,0.14880000000000138,False
+김도윤,support−opposite_a1,q143,q143_B,q143_C,False,False,64,0.4692999999999996,False
+김도윤,support만 (기준선),q143,q143_B,q143_B,False,True,64,0.05790000000000006,False
+김도윤,support−opposite_a1,q144,q144_C,q144_D,False,False,75,1.0869999999999997,False
+김도윤,support만 (기준선),q144,q144_C,q144_D,False,False,75,0.09939999999999927,False
+김도윤,support−opposite_a1,q145,q145_D,q145_D,False,True,78,5.373099999999999,False
+김도윤,support만 (기준선),q145,q145_D,q145_D,False,True,78,4.0737000000000005,False
+김도윤,support−opposite_a1,q146,q146_C,q146_C,False,True,98,1.3544,False
+김도윤,support만 (기준선),q146,q146_C,q146_C,False,True,98,0.30379999999999896,False
+김도윤,support−opposite_a1,q147,q147_D,q147_D,False,True,75,5.698800000000001,False
+김도윤,support만 (기준선),q147,q147_D,q147_D,False,True,75,3.5470000000000006,False
+김도윤,support−opposite_a1,q148,q148_A,q148_A,False,True,105,3.4821,False
+김도윤,support만 (기준선),q148,q148_A,q148_A,False,True,105,0.10599999999999987,False
+김도윤,support−opposite_a1,q149,q149_C,q149_B,False,False,100,1.6700000000000008,False
+김도윤,support만 (기준선),q149,q149_C,q149_B,False,False,100,3.8039000000000005,False
+김도윤,support−opposite_a1,q150,q150_B,q150_B,False,True,72,1.6405000000000012,False
+김도윤,support만 (기준선),q150,q150_B,q150_B,False,True,72,1.3310000000000013,False
+김도윤,support−opposite_a1,q151,q151_C,q151_D,False,False,86,1.0336000000000016,False
+김도윤,support만 (기준선),q151,q151_C,q151_D,False,False,86,0.07949999999999946,False
+김도윤,support−opposite_a1,q152,q152_A,q152_A,False,True,86,1.325099999999999,False
+김도윤,support만 (기준선),q152,q152_A,q152_D,False,False,86,0.4234,False
+김도윤,support−opposite_a1,q153,q153_A,q153_A,False,True,72,2.2261000000000006,False
+김도윤,support만 (기준선),q153,q153_A,q153_A,False,True,72,1.4532999999999996,False
+김도윤,support−opposite_a1,q154,q154_D,q154_C,False,False,65,0.6791999999999998,False
+김도윤,support만 (기준선),q154,q154_D,q154_C,False,False,65,0.2658000000000005,False
+김도윤,support−opposite_a1,q155,q155_D,q155_D,False,True,104,1.3066000000000013,False
+김도윤,support만 (기준선),q155,q155_D,q155_D,False,True,104,1.7332999999999998,False
+김도윤,support−opposite_a1,q156,q156_A,q156_C,False,False,90,5.5200000000000005,False
+김도윤,support만 (기준선),q156,q156_A,q156_C,False,False,90,4.3481,False
+김도윤,support−opposite_a1,q157,q157_B,q157_B,False,True,87,2.2196999999999987,False
+김도윤,support만 (기준선),q157,q157_B,q157_B,False,True,87,3.2940999999999985,False
+김도윤,support−opposite_a1,q158,q158_A,q158_C,False,False,76,2.9158,False
+김도윤,support만 (기준선),q158,q158_A,q158_C,False,False,76,3.6971,False
+김도윤,support−opposite_a1,q159,q159_D,q159_C,False,False,88,8.7455,False
+김도윤,support만 (기준선),q159,q159_D,q159_C,False,False,88,8.7463,False
+김도윤,support−opposite_a1,q160,q160_B,q160_A,False,False,119,3.7553,False
+김도윤,support만 (기준선),q160,q160_B,q160_A,False,False,119,2.8176000000000005,False
+김도윤,support−opposite_a1,q161,q161_B,q161_A,False,False,115,3.9390000000000005,False
+김도윤,support만 (기준선),q161,q161_B,q161_A,False,False,115,4.6783,False
+김도윤,support−opposite_a1,q162,q162_A,q162_A,False,True,77,0.4827999999999999,False
+김도윤,support만 (기준선),q162,q162_A,q162_A,False,True,77,0.4648000000000003,False
+김도윤,support−opposite_a1,q163,q163_B,q163_B,False,True,93,0.9106000000000005,False
+김도윤,support만 (기준선),q163,q163_B,q163_B,False,True,93,1.6064000000000007,False
+김도윤,support−opposite_a1,q164,q164_A,q164_B,False,False,117,0.11749999999999972,False
+김도윤,support만 (기준선),q164,q164_A,q164_B,False,False,117,0.2594000000000012,False
+김도윤,support−opposite_a1,q165,q165_B,q165_A,False,False,95,1.8971,False
+김도윤,support만 (기준선),q165,q165_B,q165_A,False,False,95,3.1745999999999994,False
+김도윤,support−opposite_a1,q166,q166_A,q166_D,False,False,116,3.7448999999999995,False
+김도윤,support만 (기준선),q166,q166_A,q166_D,False,False,116,3.9345999999999988,False
+김도윤,support−opposite_a1,q167,q167_A,q167_B,False,False,88,2.3156999999999996,False
+김도윤,support만 (기준선),q167,q167_A,q167_B,False,False,88,1.5193999999999992,False
+김도윤,support−opposite_a1,q168,q168_B,q168_C,False,False,98,0.37819999999999876,False
+김도윤,support만 (기준선),q168,q168_B,q168_D,False,False,98,0.7059999999999995,False
+김도윤,support−opposite_a1,q169,q169_C,q169_B,False,False,91,0.35250000000000004,False
+김도윤,support만 (기준선),q169,q169_C,q169_B,False,False,91,1.4169999999999998,False
+김도윤,support−opposite_a1,q170,q170_D,q170_D,False,True,75,1.2261000000000002,False
+김도윤,support만 (기준선),q170,q170_D,q170_D,False,True,75,1.1249999999999991,False
+김도윤,support−opposite_a1,q171,q171_B,q171_C,False,False,100,1.5642000000000005,True
+김도윤,support만 (기준선),q171,q171_B,q171_C,False,False,100,0.15960000000000107,True
+김도윤,support−opposite_a1,q172,q172_C,q172_C,False,True,75,0.05760000000000032,False
+김도윤,support만 (기준선),q172,q172_C,q172_A,False,False,75,0.21919999999999984,False
+김도윤,support−opposite_a1,q173,q173_A,q173_B,False,False,75,3.2359,False
+김도윤,support만 (기준선),q173,q173_A,q173_B,False,False,75,1.6531999999999991,False
+김도윤,support−opposite_a1,q174,q174_D,q174_C,False,False,104,0.4218999999999995,False
+김도윤,support만 (기준선),q174,q174_D,q174_A,False,False,104,3.0348999999999995,False
+김도윤,support−opposite_a1,q175,q175_A,q175_A,False,True,157,0.2060000000000013,False
+김도윤,support만 (기준선),q175,q175_A,q175_C,False,False,157,1.2722000000000016,False
+김도윤,support−opposite_a1,q176,q176_B,q176_D,False,False,108,4.3151,False
+김도윤,support만 (기준선),q176,q176_B,q176_D,False,False,108,5.3199999999999985,False
+김도윤,support−opposite_a1,q177,q177_A,q177_B,False,False,122,2.747699999999999,False
+김도윤,support만 (기준선),q177,q177_A,q177_B,False,False,122,5.002099999999999,False
+김도윤,support−opposite_a1,q178,q178_A,q178_D,False,False,139,2.2567999999999993,False
+김도윤,support만 (기준선),q178,q178_A,q178_D,False,False,139,1.4384999999999994,False
+김도윤,support−opposite_a1,q179,q179_C,q179_C,False,True,76,3.414999999999999,False
+김도윤,support만 (기준선),q179,q179_C,q179_C,False,True,76,3.1258000000000017,False
+김도윤,support−opposite_a1,q180,q180_B,q180_D,False,False,102,1.1898999999999997,False
+김도윤,support만 (기준선),q180,q180_B,q180_D,False,False,102,2.067499999999999,False
+김도윤,support−opposite_a1,q181,q181_B,q181_C,False,False,123,2.8418,False
+김도윤,support만 (기준선),q181,q181_B,q181_C,False,False,123,2.1281999999999996,False
+김도윤,support−opposite_a1,q182,q182_A,q182_A,False,True,69,0.8214999999999995,False
+김도윤,support만 (기준선),q182,q182_A,q182_A,False,True,69,1.5869999999999993,False
+김도윤,support−opposite_a1,q183,q183_D,q183_C,False,False,145,2.5682,False
+김도윤,support만 (기준선),q183,q183_D,q183_B,False,False,145,1.909399999999998,False
+김도윤,support−opposite_a1,q184,q184_C,q184_A,False,False,115,2.2364999999999995,False
+김도윤,support만 (기준선),q184,q184_C,q184_A,False,False,115,3.477599999999999,False
+김도윤,support−opposite_a1,q185,q185_D,q185_C,False,False,90,3.8416999999999994,False
+김도윤,support만 (기준선),q185,q185_D,q185_C,False,False,90,4.4778,False
+김도윤,support−opposite_a1,q186,q186_B,q186_B,False,True,116,1.1623000000000003,False
+김도윤,support만 (기준선),q186,q186_B,q186_A,False,False,116,0.7436999999999996,False
+김도윤,support−opposite_a1,q187,q187_A,q187_A,False,True,76,0.3813000000000002,False
+김도윤,support만 (기준선),q187,q187_A,q187_C,False,False,76,0.7393000000000001,False
+김도윤,support−opposite_a1,q188,q188_A,q188_D,False,False,112,1.4827000000000004,False
+김도윤,support만 (기준선),q188,q188_A,q188_D,False,False,112,1.0332,False
+김도윤,support−opposite_a1,q189,q189_C,q189_D,False,False,131,5.549899999999999,False
+김도윤,support만 (기준선),q189,q189_C,q189_D,False,False,131,4.9259,False
+김도윤,support−opposite_a1,q190,q190_C,q190_C,False,True,85,3.6027000000000005,False
+김도윤,support만 (기준선),q190,q190_C,q190_C,False,True,85,1.6388000000000007,False
+김도윤,support−opposite_a1,q191,q191_C,q191_C,False,True,81,2.1213000000000015,False
+김도윤,support만 (기준선),q191,q191_C,q191_C,False,True,81,2.293000000000001,False
+김도윤,support−opposite_a1,q192,q192_A,q192_A,False,True,73,2.9254,False
+김도윤,support만 (기준선),q192,q192_A,q192_A,False,True,73,1.4768000000000003,False
+김도윤,support−opposite_a1,q193,q193_A,q193_A,False,True,78,0.5099,True
+김도윤,support만 (기준선),q193,q193_A,q193_A,False,True,78,2.1315999999999997,True
+김도윤,support−opposite_a1,q194,q194_C,q194_D,False,False,71,0.8507000000000002,False
+김도윤,support만 (기준선),q194,q194_C,q194_D,False,False,71,1.7321,False
+김도윤,support−opposite_a1,q195,q195_C,q195_A,False,False,77,0.04429999999999934,False
+김도윤,support만 (기준선),q195,q195_C,q195_A,False,False,77,1.2910000000000004,False
+김도윤,support−opposite_a1,q196,q196_C,q196_B,False,False,140,2.118099999999999,False
+김도윤,support만 (기준선),q196,q196_C,q196_B,False,False,140,0.9126000000000012,False
+김도윤,support−opposite_a1,q197,q197_A,q197_B,False,False,61,0.8022,False
+김도윤,support만 (기준선),q197,q197_A,q197_B,False,False,61,0.24430000000000085,False
+김도윤,support−opposite_a1,q198,q198_A,q198_C,False,False,91,2.9671000000000003,False
+김도윤,support만 (기준선),q198,q198_A,q198_C,False,False,91,0.5029000000000003,False
+김도윤,support−opposite_a1,q199,q199_C,q199_C,False,True,123,3.2559999999999993,False
+김도윤,support만 (기준선),q199,q199_C,q199_C,False,True,123,1.7359000000000009,False
+김도윤,support−opposite_a1,q200,q200_B,q200_B,False,True,95,12.047300000000003,False
+김도윤,support만 (기준선),q200,q200_B,q200_B,False,True,95,7.441400000000002,False
+김도윤,support−opposite_a1,q201,q201_C,q201_D,False,False,82,2.7375,False
+김도윤,support만 (기준선),q201,q201_C,q201_D,False,False,82,0.45170000000000066,False
+김도윤,support−opposite_a1,q202,q202_C,q202_B,False,False,92,0.6334000000000009,False
+김도윤,support만 (기준선),q202,q202_C,q202_C,False,True,92,0.011199999999998766,False
+김도윤,support−opposite_a1,q203,q203_B,q203_B,False,True,67,0.5381999999999993,False
+김도윤,support만 (기준선),q203,q203_B,q203_A,False,False,67,1.6740000000000004,False
+김도윤,support−opposite_a1,q204,q204_C,q204_B,False,False,103,2.784600000000002,False
+김도윤,support만 (기준선),q204,q204_C,q204_B,False,False,103,4.0206,False
+김도윤,support−opposite_a1,q205,q205_C,q205_C,False,True,169,4.7735,False
+김도윤,support만 (기준선),q205,q205_C,q205_C,False,True,169,7.297099999999997,False
+김도윤,support−opposite_a1,q206,q206_A,q206_A,False,True,123,19.964699999999997,False
+김도윤,support만 (기준선),q206,q206_A,q206_A,False,True,123,14.419199999999998,False
+김도윤,support−opposite_a1,q207,q207_B,q207_D,False,False,110,8.5081,False
+김도윤,support만 (기준선),q207,q207_B,q207_D,False,False,110,11.802600000000002,False
+김도윤,support−opposite_a1,q208,q208_A,q208_C,False,False,139,2.8023000000000025,False
+김도윤,support만 (기준선),q208,q208_A,q208_A,False,True,139,2.1962999999999973,False
+김도윤,support−opposite_a1,q209,q209_B,q209_B,False,True,101,3.1249999999999996,False
+김도윤,support만 (기준선),q209,q209_B,q209_B,False,True,101,3.1204,False
+김도윤,support−opposite_a1,q210,q210_C,q210_C,False,True,126,1.9437999999999995,False
+김도윤,support만 (기준선),q210,q210_C,q210_D,False,False,126,1.3093999999999983,False
+김도윤,support−opposite_a1,q211,q211_B,q211_B,False,True,137,10.343599999999999,False
+김도윤,support만 (기준선),q211,q211_B,q211_B,False,True,137,6.265000000000001,False
+김도윤,support−opposite_a1,q212,q212_A,q212_B,False,False,86,0.41880000000000006,False
+김도윤,support만 (기준선),q212,q212_A,q212_B,False,False,86,2.7913999999999994,False
+김도윤,support−opposite_a1,q213,q213_A,q213_B,False,False,116,0.8903000000000016,False
+김도윤,support만 (기준선),q213,q213_A,q213_A,False,True,116,1.7814999999999994,False
+김도윤,support−opposite_a1,q214,q214_D,q214_D,False,True,118,2.0967000000000002,False
+김도윤,support만 (기준선),q214,q214_D,q214_D,False,True,118,0.1905999999999981,False
+김도윤,support−opposite_a1,q215,q215_C,q215_C,False,True,118,1.2668,False
+김도윤,support만 (기준선),q215,q215_C,q215_C,False,True,118,3.4583000000000013,False
+김도윤,support−opposite_a1,q216,q216_B,q216_C,False,False,108,2.3017000000000003,False
+김도윤,support만 (기준선),q216,q216_B,q216_A,False,False,108,0.25900000000000034,False
+김도윤,support−opposite_a1,q217,q217_C,q217_A,False,False,80,1.0639999999999992,False
+김도윤,support만 (기준선),q217,q217_C,q217_A,False,False,80,2.2567000000000013,False
+김도윤,support−opposite_a1,q218,q218_C,q218_A,False,False,131,1.3709999999999987,False
+김도윤,support만 (기준선),q218,q218_C,q218_A,False,False,131,0.543000000000001,False
+김도윤,support−opposite_a1,q219,q219_B,q219_D,False,False,93,0.7833000000000006,False
+김도윤,support만 (기준선),q219,q219_B,q219_C,False,False,93,0.030499999999999083,False
+김도윤,support−opposite_a1,q220,q220_D,q220_A,False,False,103,0.016300000000000647,False
+김도윤,support만 (기준선),q220,q220_D,q220_C,False,False,103,0.2632999999999992,False
+김도윤,support−opposite_a1,q221,q221_C,q221_B,False,False,125,6.556399999999999,False
+김도윤,support만 (기준선),q221,q221_C,q221_B,False,False,125,6.040400000000002,False
+김도윤,support−opposite_a1,q222,q222_B,q222_B,False,True,97,10.216500000000002,False
+김도윤,support만 (기준선),q222,q222_B,q222_B,False,True,97,9.801299999999998,False
+김도윤,support−opposite_a1,q223,q223_D,q223_D,False,True,69,0.03469999999999995,False
+김도윤,support만 (기준선),q223,q223_D,q223_D,False,True,69,1.1978999999999997,False
+김도윤,support−opposite_a1,q224,q224_D,q224_D,False,True,82,0.825,False
+김도윤,support만 (기준선),q224,q224_D,q224_D,False,True,82,0.37790000000000035,False
+김도윤,support−opposite_a1,q225,q225_A,q225_C,False,False,63,4.362600000000001,False
+김도윤,support만 (기준선),q225,q225_A,q225_C,False,False,63,2.9548000000000005,False
+김도윤,support−opposite_a1,q226,q226_D,q226_D,False,True,65,1.9645000000000001,False
+김도윤,support만 (기준선),q226,q226_D,q226_D,False,True,65,2.2620000000000005,False
+김도윤,support−opposite_a1,q227,q227_B,q227_B,False,True,56,1.2528,False
+김도윤,support만 (기준선),q227,q227_B,q227_B,False,True,56,0.9979000000000005,False
+김도윤,support−opposite_a1,q228,q228_D,q228_A,False,False,110,4.253099999999998,True
+김도윤,support만 (기준선),q228,q228_D,q228_B,False,False,110,2.357400000000002,True
+김도윤,support−opposite_a1,q229,q229_C,q229_C,False,True,75,3.996800000000001,False
+김도윤,support만 (기준선),q229,q229_C,q229_C,False,True,75,3.374999999999999,False
+김도윤,support−opposite_a1,q230,q230_A,q230_B,False,False,79,0.7909999999999999,False
+김도윤,support만 (기준선),q230,q230_A,q230_B,False,False,79,0.6551,False
+김도윤,support−opposite_a1,q231,q231_B,q231_D,False,False,48,1.7222000000000004,False
+김도윤,support만 (기준선),q231,q231_B,q231_D,False,False,48,1.5382,False
+김도윤,support−opposite_a1,q232,q232_D,q232_A,False,False,125,8.401299999999999,False
+김도윤,support만 (기준선),q232,q232_D,q232_A,False,False,125,5.7637,False
+김도윤,support−opposite_a1,q233,q233_B,q233_B,False,True,75,0.37009999999999943,False
+김도윤,support만 (기준선),q233,q233_B,q233_B,False,True,75,0.2829000000000006,False
+김도윤,support−opposite_a1,q234,q234_C,q234_C,False,True,65,0.16490000000000027,False
+김도윤,support만 (기준선),q234,q234_C,q234_B,False,False,65,0.30759999999999943,False
+김도윤,support−opposite_a1,q235,q235_B,q235_D,False,False,87,1.6601999999999995,False
+김도윤,support만 (기준선),q235,q235_B,q235_D,False,False,87,1.2014999999999993,False
+김도윤,support−opposite_a1,q236,q236_C,q236_C,False,True,109,1.7200000000000006,False
+김도윤,support만 (기준선),q236,q236_C,q236_C,False,True,109,1.540700000000001,False
+김도윤,support−opposite_a1,q237,q237_B,q237_A,False,False,89,1.1502999999999997,False
+김도윤,support만 (기준선),q237,q237_B,q237_A,False,False,89,1.1775000000000002,False
+김도윤,support−opposite_a1,q238,q238_A,q238_C,False,False,109,2.5233999999999988,False
+김도윤,support만 (기준선),q238,q238_A,q238_C,False,False,109,1.5991,False
+김도윤,support−opposite_a1,q239,q239_A,q239_B,False,False,67,3.0077000000000003,False
+김도윤,support만 (기준선),q239,q239_A,q239_B,False,False,67,2.0101000000000004,False
+김도윤,support−opposite_a1,q240,q240_B,q240_B,False,True,68,6.1706,False
+김도윤,support만 (기준선),q240,q240_B,q240_B,False,True,68,4.6599,False
+김도윤,support−opposite_a1,q241,q241_B,q241_A,False,False,73,1.814,False
+김도윤,support만 (기준선),q241,q241_B,q241_A,False,False,73,0.9232999999999993,False
+김도윤,support−opposite_a1,q242,q242_A,q242_A,False,True,98,1.0724000000000018,False
+김도윤,support만 (기준선),q242,q242_A,q242_D,False,False,98,1.624600000000001,False
+김도윤,support−opposite_a1,q243,q243_C,q243_B,False,False,81,3.129500000000001,False
+김도윤,support만 (기준선),q243,q243_C,q243_B,False,False,81,1.9933000000000014,False
+김도윤,support−opposite_a1,q244,q244_A,q244_D,False,False,129,6.1434999999999995,False
+김도윤,support만 (기준선),q244,q244_A,q244_D,False,False,129,5.516500000000001,False
+김도윤,support−opposite_a1,q245,q245_A,q245_A,False,True,80,1.6084999999999998,False
+김도윤,support만 (기준선),q245,q245_A,q245_A,False,True,80,0.8686000000000007,False
+김도윤,support−opposite_a1,q246,q246_A,q246_C,False,False,118,8.3956,False
+김도윤,support만 (기준선),q246,q246_A,q246_C,False,False,118,4.3725000000000005,False
+김도윤,support−opposite_a1,q247,q247_B,q247_D,False,False,105,1.9336999999999982,False
+김도윤,support만 (기준선),q247,q247_B,q247_D,False,False,105,2.1386999999999983,False
+김도윤,support−opposite_a1,q248,q248_A,q248_A,False,True,94,5.898200000000001,False
+김도윤,support만 (기준선),q248,q248_A,q248_A,False,True,94,9.690600000000002,False
+김도윤,support−opposite_a1,q249,q249_D,q249_A,False,False,74,0.5802999999999994,False
+김도윤,support만 (기준선),q249,q249_D,q249_A,False,False,74,1.6090999999999998,False
+김도윤,support−opposite_a1,q250,q250_A,q250_C,False,False,80,1.0339999999999998,False
+김도윤,support만 (기준선),q250,q250_A,q250_C,False,False,80,0.4599000000000002,False
+김도윤,support−opposite_a1,q251,q251_D,q251_A,False,False,91,5.5001,False
+김도윤,support만 (기준선),q251,q251_D,q251_A,False,False,91,6.3993,False
+김도윤,support−opposite_a1,q252,q252_B,q252_D,False,False,79,5.124700000000001,False
+김도윤,support만 (기준선),q252,q252_B,q252_D,False,False,79,2.9914000000000005,False
+김도윤,support−opposite_a1,q253,q253_C,q253_B,False,False,98,4.253100000000001,False
+김도윤,support만 (기준선),q253,q253_C,q253_B,False,False,98,2.1777000000000015,False
+김도윤,support−opposite_a1,q254,q254_A,q254_A,False,True,89,0.18289999999999984,False
+김도윤,support만 (기준선),q254,q254_A,q254_A,False,True,89,0.8569000000000004,False
+김도윤,support−opposite_a1,q255,q255_A,q255_A,False,True,81,0.10170000000000012,False
+김도윤,support만 (기준선),q255,q255_A,q255_A,False,True,81,0.5285000000000011,False
+김도윤,support−opposite_a1,q256,q256_A,q256_B,False,False,124,7.810599999999997,False
+김도윤,support만 (기준선),q256,q256_A,q256_B,False,False,124,6.6126999999999985,False
+김도윤,support−opposite_a1,q257,q257_C,q257_B,False,False,172,14.2544,False
+김도윤,support만 (기준선),q257,q257_C,q257_B,False,False,172,13.394,False
+김도윤,support−opposite_a1,q258,q258_D,q258_D,False,True,74,0.9707999999999997,False
+김도윤,support만 (기준선),q258,q258_D,q258_D,False,True,74,1.4545999999999992,False
+김도윤,support−opposite_a1,q259,q259_A,q259_A,False,True,134,2.792600000000001,False
+김도윤,support만 (기준선),q259,q259_A,q259_A,False,True,134,0.11589999999999989,False
+김도윤,support−opposite_a1,q260,q260_B,q260_A,False,False,111,9.577100000000002,False
+김도윤,support만 (기준선),q260,q260_B,q260_A,False,False,111,6.514000000000003,False
+김도윤,support−opposite_a1,q261,q261_D,q261_D,False,True,86,2.2669000000000015,False
+김도윤,support만 (기준선),q261,q261_D,q261_D,False,True,86,2.0714999999999986,False
+김도윤,support−opposite_a1,q262,q262_A,q262_A,False,True,147,1.0057,False
+김도윤,support만 (기준선),q262,q262_A,q262_A,False,True,147,3.5831,False
+김도윤,support−opposite_a1,q263,q263_B,q263_D,False,False,63,0.5377999999999998,False
+김도윤,support만 (기준선),q263,q263_B,q263_D,False,False,63,1.3045999999999998,False
+김도윤,support−opposite_a1,q264,q264_B,q264_A,False,False,64,2.2220000000000004,False
+김도윤,support만 (기준선),q264,q264_B,q264_A,False,False,64,2.7735000000000003,False
+김도윤,support−opposite_a1,q265,q265_A,q265_C,False,False,88,1.8050999999999995,False
+김도윤,support만 (기준선),q265,q265_A,q265_C,False,False,88,1.6476000000000006,False
+김도윤,support−opposite_a1,q266,q266_C,q266_C,False,True,70,0.7069000000000001,False
+김도윤,support만 (기준선),q266,q266_C,q266_C,False,True,70,0.16600000000000037,False
+김도윤,support−opposite_a1,q267,q267_C,q267_B,False,False,67,0.3207000000000013,False
+김도윤,support만 (기준선),q267,q267_C,q267_B,False,False,67,1.169900000000002,False
+김도윤,support−opposite_a1,q268,q268_C,q268_B,False,False,64,0.3912999999999993,False
+김도윤,support만 (기준선),q268,q268_C,q268_B,False,False,64,0.18100000000000005,False
+김도윤,support−opposite_a1,q269,q269_C,q269_C,False,True,67,3.2591,False
+김도윤,support만 (기준선),q269,q269_C,q269_C,False,True,67,1.5023,False
+김도윤,support−opposite_a1,q270,q270_C,q270_C,False,True,54,1.1706,False
+김도윤,support만 (기준선),q270,q270_C,q270_C,False,True,54,1.018600000000001,False
+김도윤,support−opposite_a1,q271,q271_B,q271_B,False,True,81,4.3935,False
+김도윤,support만 (기준선),q271,q271_B,q271_B,False,True,81,4.259500000000001,False
+김도윤,support−opposite_a1,q272,q272_C,q272_B,False,False,80,1.8499000000000017,True
+김도윤,support만 (기준선),q272,q272_C,q272_B,False,False,80,1.463300000000002,True
+김도윤,support−opposite_a1,q273,q273_D,q273_A,False,False,74,0.7075999999999998,False
+김도윤,support만 (기준선),q273,q273_D,q273_A,False,False,74,0.28910000000000036,False
+김도윤,support−opposite_a1,q274,q274_D,q274_B,False,False,78,0.6207000000000003,False
+김도윤,support만 (기준선),q274,q274_D,q274_B,False,False,78,1.2781999999999991,False
+김도윤,support−opposite_a1,q275,q275_C,q275_D,False,False,70,2.202400000000001,False
+김도윤,support만 (기준선),q275,q275_C,q275_D,False,False,70,4.0074000000000005,False
+김도윤,support−opposite_a1,q276,q276_B,q276_D,False,False,70,2.2443999999999997,False
+김도윤,support만 (기준선),q276,q276_B,q276_D,False,False,70,3.9174999999999986,False
+김도윤,support−opposite_a1,q277,q277_B,q277_B,False,True,60,1.2454,False
+김도윤,support만 (기준선),q277,q277_B,q277_B,False,True,60,1.240000000000002,False
+김도윤,support−opposite_a1,q278,q278_C,q278_C,False,True,78,11.187900000000003,False
+김도윤,support만 (기준선),q278,q278_C,q278_C,False,True,78,9.186699999999998,False
+김도윤,support−opposite_a1,q279,q279_C,q279_A,False,False,93,1.0998,False
+김도윤,support만 (기준선),q279,q279_C,q279_A,False,False,93,3.6984000000000012,False
+김도윤,support−opposite_a1,q280,q280_A,q280_D,False,False,102,0.2615999999999996,False
+김도윤,support만 (기준선),q280,q280_A,q280_D,False,False,102,2.4772,False
+김도윤,support−opposite_a1,q281,q281_B,q281_A,False,False,98,0.8162999999999991,False
+김도윤,support만 (기준선),q281,q281_B,q281_C,False,False,98,0.16210000000000058,False
+김도윤,support−opposite_a1,q282,q282_B,q282_C,False,False,69,1.3719999999999999,False
+김도윤,support만 (기준선),q282,q282_B,q282_B,False,True,69,0.9223999999999997,False
+김도윤,support−opposite_a1,q283,q283_B,q283_D,False,False,80,3.6038,False
+김도윤,support만 (기준선),q283,q283_B,q283_D,False,False,80,4.082199999999999,False
+김도윤,support−opposite_a1,q284,q284_D,q284_C,False,False,68,1.2645000000000004,False
+김도윤,support만 (기준선),q284,q284_D,q284_C,False,False,68,2.1830000000000007,False
+김도윤,support−opposite_a1,q285,q285_C,q285_D,False,False,184,4.816299999999999,False
+김도윤,support만 (기준선),q285,q285_C,q285_D,False,False,184,0.6311999999999962,False
+김도윤,support−opposite_a1,q286,q286_C,q286_A,False,False,142,2.023299999999999,False
+김도윤,support만 (기준선),q286,q286_C,q286_A,False,False,142,1.807100000000002,False
+김도윤,support−opposite_a1,q287,q287_D,q287_C,False,False,114,0.1181000000000001,False
+김도윤,support만 (기준선),q287,q287_D,q287_D,False,True,114,3.8450999999999986,False
+김도윤,support−opposite_a1,q288,q288_D,q288_B,False,False,101,4.6253,False
+김도윤,support만 (기준선),q288,q288_D,q288_B,False,False,101,5.0715,False
+김도윤,support−opposite_a1,q289,q289_B,q289_B,False,True,117,5.0365,False
+김도윤,support만 (기준선),q289,q289_B,q289_B,False,True,117,10.3062,False
+김도윤,support−opposite_a1,q290,q290_B,q290_B,False,True,88,2.3053,False
+김도윤,support만 (기준선),q290,q290_B,q290_C,False,False,88,0.15829999999999966,False
+김도윤,support−opposite_a1,q291,q291_B,q291_D,False,False,161,2.4151999999999996,False
+김도윤,support만 (기준선),q291,q291_B,q291_D,False,False,161,4.392399999999999,False
+김도윤,support−opposite_a1,q292,q292_A,q292_A,False,True,203,0.8388999999999998,False
+김도윤,support만 (기준선),q292,q292_A,q292_A,False,True,203,3.9546999999999954,False
+김도윤,support−opposite_a1,q293,q293_B,q293_B,False,True,108,0.9563999999999977,False
+김도윤,support만 (기준선),q293,q293_B,q293_C,False,False,108,4.192399999999999,False
+김도윤,support−opposite_a1,q294,q294_B,q294_A,False,False,235,1.3979,False
+김도윤,support만 (기준선),q294,q294_B,q294_A,False,False,235,0.9145000000000003,False
+김도윤,support−opposite_a1,q295,q295_A,q295_A,False,True,96,0.4364999999999988,False
+김도윤,support만 (기준선),q295,q295_A,q295_B,False,False,96,2.3637000000000015,False
+김도윤,support−opposite_a1,q296,q296_B,q296_D,False,False,86,2.5751,False
+김도윤,support만 (기준선),q296,q296_B,q296_D,False,False,86,0.33309999999999906,False
+김도윤,support−opposite_a1,q297,q297_D,q297_C,False,False,99,6.4011999999999984,False
+김도윤,support만 (기준선),q297,q297_D,q297_C,False,False,99,4.281900000000001,False
+김도윤,support−opposite_a1,q298,q298_C,q298_B,False,False,103,4.029499999999999,False
+김도윤,support만 (기준선),q298,q298_C,q298_B,False,False,103,1.8454000000000006,False
+김도윤,support−opposite_a1,q299,q299_A,q299_B,False,False,120,6.1259,False
+김도윤,support만 (기준선),q299,q299_A,q299_B,False,False,120,5.447000000000001,False
+김도윤,support−opposite_a1,q300,q300_A,q300_A,False,True,92,0.6368999999999989,False
+김도윤,support만 (기준선),q300,q300_A,q300_A,False,True,92,0.36379999999999946,False
+박서연,support−opposite_a1,q001,q001_C,q001_B,False,False,64,5.5616,False
+박서연,support만 (기준선),q001,q001_C,q001_B,False,False,64,3.4865999999999993,False
+박서연,support−opposite_a1,q002,q002_A,q002_B,False,False,79,0.8357000000000003,False
+박서연,support만 (기준선),q002,q002_A,q002_B,False,False,79,1.0763999999999996,False
+박서연,support−opposite_a1,q003,q003_C,q003_B,False,False,170,5.2287,True
+박서연,support만 (기준선),q003,q003_C,q003_B,False,False,170,3.407099999999998,True
+박서연,support−opposite_a1,q004,q004_D,q004_A,False,False,191,0.7122000000000002,False
+박서연,support만 (기준선),q004,q004_D,q004_A,False,False,191,0.7601999999999975,False
+박서연,support−opposite_a1,q005,q005_D,q005_C,False,False,86,0.07929999999999948,False
+박서연,support만 (기준선),q005,q005_D,q005_C,False,False,86,2.3538999999999994,False
+박서연,support−opposite_a1,q006,q006_C,q006_C,False,True,118,4.9241,False
+박서연,support만 (기준선),q006,q006_C,q006_C,False,True,118,3.6868999999999996,False
+박서연,support−opposite_a1,q007,q007_C,q007_A,False,False,152,3.156599999999999,False
+박서연,support만 (기준선),q007,q007_C,q007_A,False,False,152,9.462000000000002,False
+박서연,support−opposite_a1,q008,q008_C,q008_C,False,True,63,2.3134000000000006,False
+박서연,support만 (기준선),q008,q008_C,q008_C,False,True,63,2.3268000000000004,False
+박서연,support−opposite_a1,q009,q009_C,q009_D,False,False,129,3.1806,False
+박서연,support만 (기준선),q009,q009_C,q009_D,False,False,129,3.492200000000002,False
+박서연,support−opposite_a1,q010,q010_C,q010_C,False,True,133,0.17609999999999904,False
+박서연,support만 (기준선),q010,q010_C,q010_A,False,False,133,2.108999999999998,False
+박서연,support−opposite_a1,q011,q011_C,q011_B,False,False,91,4.2628,False
+박서연,support만 (기준선),q011,q011_C,q011_B,False,False,91,7.302699999999999,False
+박서연,support−opposite_a1,q012,q012_B,q012_A,False,False,62,0.6750999999999987,False
+박서연,support만 (기준선),q012,q012_B,q012_A,False,False,62,1.9425999999999988,False
+박서연,support−opposite_a1,q013,q013_A,q013_A,False,True,115,0.46220000000000017,False
+박서연,support만 (기준선),q013,q013_A,q013_C,False,False,115,1.5546000000000006,False
+박서연,support−opposite_a1,q014,q014_A,q014_A,False,True,121,1.0551000000000004,False
+박서연,support만 (기준선),q014,q014_A,q014_D,False,False,121,2.0124000000000013,False
+박서연,support−opposite_a1,q015,q015_B,q015_B,False,True,190,2.094499999999999,False
+박서연,support만 (기준선),q015,q015_B,q015_D,False,False,190,1.1838000000000015,False
+박서연,support−opposite_a1,q016,q016_D,q016_A,False,False,74,1.1184000000000003,True
+박서연,support만 (기준선),q016,q016_D,q016_A,False,False,74,1.0511999999999988,True
+박서연,support−opposite_a1,q017,q017_C,q017_B,False,False,67,0.5518999999999996,False
+박서연,support만 (기준선),q017,q017_C,q017_B,False,False,67,1.3268999999999997,False
+박서연,support−opposite_a1,q018,q018_B,q018_D,False,False,77,0.9361999999999999,False
+박서연,support만 (기준선),q018,q018_B,q018_A,False,False,77,0.36499999999999977,False
+박서연,support−opposite_a1,q019,q019_B,q019_A,False,False,77,1.2657000000000003,False
+박서연,support만 (기준선),q019,q019_B,q019_A,False,False,77,2.1416000000000004,False
+박서연,support−opposite_a1,q020,q020_B,q020_B,False,True,73,2.7999,False
+박서연,support만 (기준선),q020,q020_B,q020_B,False,True,73,3.3285000000000005,False
+박서연,support−opposite_a1,q021,q021_D,q021_D,False,True,96,3.907499999999999,False
+박서연,support만 (기준선),q021,q021_D,q021_D,False,True,96,4.574899999999998,False
+박서연,support−opposite_a1,q022,q022_D,q022_D,False,True,70,2.9028,False
+박서연,support만 (기준선),q022,q022_D,q022_D,False,True,70,3.5105999999999984,False
+박서연,support−opposite_a1,q023,q023_C,q023_C,False,True,121,1.0496000000000008,False
+박서연,support만 (기준선),q023,q023_C,q023_A,False,False,121,1.495099999999999,False
+박서연,support−opposite_a1,q024,q024_B,q024_B,False,True,107,1.7546000000000004,False
+박서연,support만 (기준선),q024,q024_B,q024_D,False,False,107,0.204600000000001,False
+박서연,support−opposite_a1,q025,q025_B,q025_D,False,False,69,1.5442000000000002,False
+박서연,support만 (기준선),q025,q025_B,q025_D,False,False,69,1.1570999999999998,False
+박서연,support−opposite_a1,q026,q026_D,q026_A,False,False,97,0.5446999999999989,False
+박서연,support만 (기준선),q026,q026_D,q026_A,False,False,97,0.027099999999999014,False
+박서연,support−opposite_a1,q027,q027_D,q027_B,False,False,80,1.5751999999999997,False
+박서연,support만 (기준선),q027,q027_D,q027_B,False,False,80,1.9268,False
+박서연,support−opposite_a1,q028,q028_D,q028_D,False,True,116,0.19949999999999957,False
+박서연,support만 (기준선),q028,q028_D,q028_D,False,True,116,3.3473999999999995,False
+박서연,support−opposite_a1,q029,q029_D,q029_D,False,True,88,1.8557999999999995,False
+박서연,support만 (기준선),q029,q029_D,q029_C,False,False,88,0.1623000000000001,False
+박서연,support−opposite_a1,q030,q030_A,q030_A,False,True,241,3.8072999999999997,False
+박서연,support만 (기준선),q030,q030_A,q030_C,False,False,241,0.4146000000000001,False
+박서연,support−opposite_a1,q031,q031_A,q031_D,False,False,104,1.4719000000000004,False
+박서연,support만 (기준선),q031,q031_A,q031_D,False,False,104,1.5830000000000002,False
+박서연,support−opposite_a1,q032,q032_B,q032_C,False,False,130,6.9812,False
+박서연,support만 (기준선),q032,q032_B,q032_C,False,False,130,2.9613000000000014,False
+박서연,support−opposite_a1,q033,q033_D,q033_D,False,True,128,6.982000000000001,False
+박서연,support만 (기준선),q033,q033_D,q033_D,False,True,128,11.459900000000001,False
+박서연,support−opposite_a1,q034,q034_A,q034_A,False,True,80,3.4829000000000003,False
+박서연,support만 (기준선),q034,q034_A,q034_A,False,True,80,2.2057,False
+박서연,support−opposite_a1,q035,q035_D,q035_B,False,False,157,0.5884,False
+박서연,support만 (기준선),q035,q035_D,q035_B,False,False,157,10.233000000000002,False
+박서연,support−opposite_a1,q036,q036_A,q036_A,False,True,70,1.4486999999999994,False
+박서연,support만 (기준선),q036,q036_A,q036_A,False,True,70,0.815900000000001,False
+박서연,support−opposite_a1,q037,q037_B,q037_D,False,False,158,0.2513000000000023,False
+박서연,support만 (기준선),q037,q037_B,q037_D,False,False,158,7.158799999999996,False
+박서연,support−opposite_a1,q038,q038_B,q038_C,False,False,88,6.052600000000001,False
+박서연,support만 (기준선),q038,q038_B,q038_C,False,False,88,3.8466000000000014,False
+박서연,support−opposite_a1,q039,q039_D,q039_D,False,True,80,1.3258999999999994,False
+박서연,support만 (기준선),q039,q039_D,q039_D,False,True,80,2.552299999999999,False
+박서연,support−opposite_a1,q040,q040_A,q040_A,False,True,109,0.8218000000000001,False
+박서연,support만 (기준선),q040,q040_A,q040_C,False,False,109,0.698999999999999,False
+박서연,support−opposite_a1,q041,q041_B,q041_C,False,False,114,1.3537,True
+박서연,support만 (기준선),q041,q041_B,q041_B,False,True,114,0.17049999999999965,True
+박서연,support−opposite_a1,q042,q042_C,q042_C,False,True,84,0.4604000000000006,False
+박서연,support만 (기준선),q042,q042_C,q042_C,False,True,84,0.12330000000000041,False
+박서연,support−opposite_a1,q043,q043_A,q043_C,False,False,93,0.7082999999999999,False
+박서연,support만 (기준선),q043,q043_A,q043_C,False,False,93,1.1012999999999993,False
+박서연,support−opposite_a1,q044,q044_B,q044_D,False,False,78,3.2454,False
+박서연,support만 (기준선),q044,q044_B,q044_D,False,False,78,3.8985000000000003,False
+박서연,support−opposite_a1,q045,q045_C,q045_A,False,False,97,4.1261,False
+박서연,support만 (기준선),q045,q045_C,q045_A,False,False,97,2.1353999999999993,False
+박서연,support−opposite_a1,q046,q046_B,q046_A,False,False,89,1.0055999999999998,True
+박서연,support만 (기준선),q046,q046_B,q046_D,False,False,89,1.4203000000000001,True
+박서연,support−opposite_a1,q047,q047_B,q047_C,False,False,72,5.161099999999999,False
+박서연,support만 (기준선),q047,q047_B,q047_C,False,False,72,3.4033999999999995,False
+박서연,support−opposite_a1,q048,q048_B,q048_B,False,True,122,4.8613,False
+박서연,support만 (기준선),q048,q048_B,q048_A,False,False,122,0.3119999999999994,False
+박서연,support−opposite_a1,q049,q049_C,q049_C,False,True,83,1.0614999999999999,False
+박서연,support만 (기준선),q049,q049_C,q049_C,False,True,83,1.8915000000000006,False
+박서연,support−opposite_a1,q050,q050_C,q050_C,False,True,76,0.23859999999999992,False
+박서연,support만 (기준선),q050,q050_C,q050_C,False,True,76,1.2552999999999983,False
+박서연,support−opposite_a1,q051,q051_C,q051_C,False,True,58,10.750200000000001,False
+박서연,support만 (기준선),q051,q051_C,q051_C,False,True,58,10.907699999999998,False
+박서연,support−opposite_a1,q052,q052_B,q052_B,False,True,82,1.015200000000001,False
+박서연,support만 (기준선),q052,q052_B,q052_B,False,True,82,1.7071000000000005,False
+박서연,support−opposite_a1,q053,q053_D,q053_D,False,True,69,10.552499999999998,False
+박서연,support만 (기준선),q053,q053_D,q053_D,False,True,69,9.8689,False
+박서연,support−opposite_a1,q054,q054_D,q054_B,False,False,167,1.0168000000000008,True
+박서연,support만 (기준선),q054,q054_D,q054_B,False,False,167,1.6441999999999997,True
+박서연,support−opposite_a1,q055,q055_D,q055_D,False,True,142,6.366599999999998,False
+박서연,support만 (기준선),q055,q055_D,q055_D,False,True,142,10.148499999999999,False
+박서연,support−opposite_a1,q056,q056_D,q056_C,False,False,80,0.965100000000001,False
+박서연,support만 (기준선),q056,q056_D,q056_A,False,False,80,0.34589999999999943,False
+박서연,support−opposite_a1,q057,q057_C,q057_A,False,False,88,0.024300000000000654,False
+박서연,support만 (기준선),q057,q057_C,q057_D,False,False,88,0.9661999999999997,False
+박서연,support−opposite_a1,q058,q058_C,q058_A,False,False,101,3.9225999999999996,False
+박서연,support만 (기준선),q058,q058_C,q058_A,False,False,101,3.9242999999999997,False
+박서연,support−opposite_a1,q059,q059_C,q059_A,False,False,66,0.18989999999999974,False
+박서연,support만 (기준선),q059,q059_C,q059_C,False,True,66,0.3346999999999998,False
+박서연,support−opposite_a1,q060,q060_D,q060_C,False,False,107,2.7968,False
+박서연,support만 (기준선),q060,q060_D,q060_B,False,False,107,4.841800000000001,False
+박서연,support−opposite_a1,q061,q061_C,q061_B,False,False,106,1.3284,True
+박서연,support만 (기준선),q061,q061_C,q061_C,False,True,106,0.31049999999999933,True
+박서연,support−opposite_a1,q062,q062_A,q062_A,False,True,63,2.795500000000001,False
+박서연,support만 (기준선),q062,q062_A,q062_A,False,True,63,2.2224000000000004,False
+박서연,support−opposite_a1,q063,q063_A,q063_C,False,False,89,0.8569,False
+박서연,support만 (기준선),q063,q063_A,q063_B,False,False,89,1.9863000000000008,False
+박서연,support−opposite_a1,q064,q064_A,q064_D,False,False,66,2.1316000000000006,False
+박서연,support만 (기준선),q064,q064_A,q064_D,False,False,66,1.0938000000000008,False
+박서연,support−opposite_a1,q065,q065_B,q065_C,False,False,67,0.5800000000000001,False
+박서연,support만 (기준선),q065,q065_B,q065_C,False,False,67,0.7230000000000003,False
+박서연,support−opposite_a1,q066,q066_B,q066_A,False,False,70,0.13939999999999975,False
+박서연,support만 (기준선),q066,q066_B,q066_A,False,False,70,0.33610000000000007,False
+박서연,support−opposite_a1,q067,q067_A,q067_B,False,False,137,1.820499999999999,False
+박서연,support만 (기준선),q067,q067_A,q067_B,False,False,137,1.8610999999999995,False
+박서연,support−opposite_a1,q068,q068_A,q068_B,False,False,76,1.1559000000000006,False
+박서연,support만 (기준선),q068,q068_A,q068_C,False,False,76,0.2365999999999997,False
+박서연,support−opposite_a1,q069,q069_B,q069_C,False,False,96,0.8100000000000003,False
+박서연,support만 (기준선),q069,q069_B,q069_C,False,False,96,0.36880000000000024,False
+박서연,support−opposite_a1,q070,q070_C,q070_C,False,True,96,0.8561000000000002,True
+박서연,support만 (기준선),q070,q070_C,q070_D,False,False,96,1.2872000000000003,True
+박서연,support−opposite_a1,q071,q071_A,q071_A,False,True,104,3.9227000000000007,False
+박서연,support만 (기준선),q071,q071_A,q071_A,False,True,104,2.587799999999998,False
+박서연,support−opposite_a1,q072,q072_C,q072_C,False,True,90,1.4877000000000005,False
+박서연,support만 (기준선),q072,q072_C,q072_D,False,False,90,0.7302999999999997,False
+박서연,support−opposite_a1,q073,q073_B,q073_A,False,False,99,0.16449999999999942,False
+박서연,support만 (기준선),q073,q073_B,q073_C,False,False,99,0.734799999999999,False
+박서연,support−opposite_a1,q074,q074_B,q074_B,False,True,94,0.32280000000000064,False
+박서연,support만 (기준선),q074,q074_B,q074_B,False,True,94,2.523999999999999,False
+박서연,support−opposite_a1,q075,q075_B,q075_D,False,False,78,0.14510000000000023,False
+박서연,support만 (기준선),q075,q075_B,q075_B,False,True,78,0.061700000000000976,False
+박서연,support−opposite_a1,q076,q076_A,q076_C,False,False,104,2.1244,False
+박서연,support만 (기준선),q076,q076_A,q076_C,False,False,104,4.629199999999999,False
+박서연,support−opposite_a1,q077,q077_B,q077_B,False,True,62,0.3537,False
+박서연,support만 (기준선),q077,q077_B,q077_A,False,False,62,0.5053999999999994,False
+박서연,support−opposite_a1,q078,q078_A,q078_B,False,False,95,1.1956000000000007,False
+박서연,support만 (기준선),q078,q078_A,q078_D,False,False,95,0.19079999999999853,False
+박서연,support−opposite_a1,q079,q079_B,q079_C,False,False,88,0.2951999999999999,False
+박서연,support만 (기준선),q079,q079_B,q079_C,False,False,88,0.9144000000000005,False
+박서연,support−opposite_a1,q080,q080_A,q080_A,False,True,71,1.3963000000000003,False
+박서연,support만 (기준선),q080,q080_A,q080_A,False,True,71,0.8186999999999998,False
+박서연,support−opposite_a1,q081,q081_A,q081_B,False,False,107,3.2962000000000007,False
+박서연,support만 (기준선),q081,q081_A,q081_B,False,False,107,4.674800000000001,False
+박서연,support−opposite_a1,q082,q082_D,q082_C,False,False,101,2.4481,False
+박서연,support만 (기준선),q082,q082_D,q082_C,False,False,101,0.44920000000000115,False
+박서연,support−opposite_a1,q083,q083_A,q083_B,False,False,89,1.6675999999999997,False
+박서연,support만 (기준선),q083,q083_A,q083_A,False,True,89,3.2998000000000003,False
+박서연,support−opposite_a1,q084,q084_B,q084_C,False,False,85,1.1555999999999997,False
+박서연,support만 (기준선),q084,q084_B,q084_C,False,False,85,0.7563000000000004,False
+박서연,support−opposite_a1,q085,q085_A,q085_C,False,False,129,4.1129999999999995,False
+박서연,support만 (기준선),q085,q085_A,q085_C,False,False,129,7.426999999999998,False
+박서연,support−opposite_a1,q086,q086_B,q086_B,False,True,142,7.6066,False
+박서연,support만 (기준선),q086,q086_B,q086_B,False,True,142,10.465000000000002,False
+박서연,support−opposite_a1,q087,q087_A,q087_A,False,True,148,2.5507999999999997,False
+박서연,support만 (기준선),q087,q087_A,q087_B,False,False,148,1.0846999999999998,False
+박서연,support−opposite_a1,q088,q088_C,q088_D,False,False,74,4.1526,True
+박서연,support만 (기준선),q088,q088_C,q088_D,False,False,74,1.0789,True
+박서연,support−opposite_a1,q089,q089_D,q089_B,False,False,145,0.2806999999999995,False
+박서연,support만 (기준선),q089,q089_D,q089_B,False,False,145,4.0273,False
+박서연,support−opposite_a1,q090,q090_A,q090_A,False,True,97,1.7734000000000005,False
+박서연,support만 (기준선),q090,q090_A,q090_A,False,True,97,3.5890000000000013,False
+박서연,support−opposite_a1,q091,q091_A,q091_D,False,False,119,1.6707999999999985,False
+박서연,support만 (기준선),q091,q091_A,q091_A,False,True,119,0.6440000000000001,False
+박서연,support−opposite_a1,q092,q092_A,q092_A,False,True,91,1.4004999999999992,False
+박서연,support만 (기준선),q092,q092_A,q092_A,False,True,91,2.0621,False
+박서연,support−opposite_a1,q093,q093_B,q093_D,False,False,95,0.21579999999999977,False
+박서연,support만 (기준선),q093,q093_B,q093_C,False,False,95,3.1083999999999996,False
+박서연,support−opposite_a1,q094,q094_D,q094_A,False,False,139,3.032700000000001,False
+박서연,support만 (기준선),q094,q094_D,q094_C,False,False,139,0.892199999999999,False
+박서연,support−opposite_a1,q095,q095_D,q095_B,False,False,97,0.20330000000000048,True
+박서연,support만 (기준선),q095,q095_D,q095_B,False,False,97,0.7115,True
+박서연,support−opposite_a1,q096,q096_A,q096_A,False,True,114,3.5321000000000002,False
+박서연,support만 (기준선),q096,q096_A,q096_A,False,True,114,5.0972,False
+박서연,support−opposite_a1,q097,q097_C,q097_C,False,True,92,2.6278000000000006,False
+박서연,support만 (기준선),q097,q097_C,q097_C,False,True,92,2.207300000000001,False
+박서연,support−opposite_a1,q098,q098_D,q098_B,False,False,95,1.0390999999999997,False
+박서연,support만 (기준선),q098,q098_D,q098_B,False,False,95,1.2125000000000004,False
+박서연,support−opposite_a1,q099,q099_C,q099_D,False,False,100,1.2128999999999999,False
+박서연,support만 (기준선),q099,q099_C,q099_C,False,True,100,0.8414999999999999,False
+박서연,support−opposite_a1,q100,q100_C,q100_A,False,False,107,0.472900000000001,False
+박서연,support만 (기준선),q100,q100_C,q100_A,False,False,107,1.9766999999999975,False
+박서연,support−opposite_a1,q101,q101_D,q101_B,False,False,78,1.4048999999999991,False
+박서연,support만 (기준선),q101,q101_D,q101_A,False,False,78,0.5645999999999995,False
+박서연,support−opposite_a1,q102,q102_D,q102_C,False,False,112,0.5711999999999994,False
+박서연,support만 (기준선),q102,q102_D,q102_A,False,False,112,5.206099999999999,False
+박서연,support−opposite_a1,q103,q103_C,q103_D,False,False,83,1.8436,False
+박서연,support만 (기준선),q103,q103_C,q103_D,False,False,83,1.1262000000000008,False
+박서연,support−opposite_a1,q104,q104_A,q104_D,False,False,143,4.701900000000001,False
+박서연,support만 (기준선),q104,q104_A,q104_C,False,False,143,0.4615999999999971,False
+박서연,support−opposite_a1,q105,q105_D,q105_D,False,True,97,5.8290999999999995,False
+박서연,support만 (기준선),q105,q105_D,q105_D,False,True,97,4.716900000000001,False
+박서연,support−opposite_a1,q106,q106_A,q106_A,False,True,90,4.1838,False
+박서연,support만 (기준선),q106,q106_A,q106_A,False,True,90,3.403900000000001,False
+박서연,support−opposite_a1,q107,q107_C,q107_D,False,False,68,4.168100000000001,False
+박서연,support만 (기준선),q107,q107_C,q107_D,False,False,68,3.1995000000000005,False
+박서연,support−opposite_a1,q108,q108_B,q108_B,False,True,128,0.6345999999999998,False
+박서연,support만 (기준선),q108,q108_B,q108_B,False,True,128,4.4596,False
+박서연,support−opposite_a1,q109,q109_A,q109_B,False,False,79,0.6611999999999996,False
+박서연,support만 (기준선),q109,q109_A,q109_C,False,False,79,0.7782999999999998,False
+박서연,support−opposite_a1,q110,q110_A,q110_D,False,False,110,0.7370000000000001,False
+박서연,support만 (기준선),q110,q110_A,q110_D,False,False,110,2.4696999999999996,False
+박서연,support−opposite_a1,q111,q111_A,q111_A,False,True,78,1.9811000000000005,False
+박서연,support만 (기준선),q111,q111_A,q111_A,False,True,78,1.1225000000000005,False
+박서연,support−opposite_a1,q112,q112_A,q112_C,False,False,99,1.2218999999999998,False
+박서연,support만 (기준선),q112,q112_A,q112_C,False,False,99,0.6656999999999975,False
+박서연,support−opposite_a1,q113,q113_D,q113_A,False,False,72,0.3534000000000006,False
+박서연,support만 (기준선),q113,q113_D,q113_A,False,False,72,0.0824000000000007,False
+박서연,support−opposite_a1,q114,q114_A,q114_C,False,False,77,1.6485000000000012,False
+박서연,support만 (기준선),q114,q114_A,q114_D,False,False,77,0.006999999999999673,False
+박서연,support−opposite_a1,q115,q115_D,q115_A,False,False,71,1.2367999999999997,False
+박서연,support만 (기준선),q115,q115_D,q115_A,False,False,71,0.9205999999999985,False
+박서연,support−opposite_a1,q116,q116_A,q116_A,False,True,74,0.5952000000000002,False
+박서연,support만 (기준선),q116,q116_A,q116_A,False,True,74,2.1944999999999997,False
+박서연,support−opposite_a1,q117,q117_B,q117_B,False,True,73,1.5844000000000003,False
+박서연,support만 (기준선),q117,q117_B,q117_B,False,True,73,0.8019999999999996,False
+박서연,support−opposite_a1,q118,q118_C,q118_A,False,False,66,3.0566000000000013,False
+박서연,support만 (기준선),q118,q118_C,q118_A,False,False,66,4.673500000000001,False
+박서연,support−opposite_a1,q119,q119_C,q119_C,False,True,74,3.8190999999999993,False
+박서연,support만 (기준선),q119,q119_C,q119_C,False,True,74,3.2425000000000006,False
+박서연,support−opposite_a1,q120,q120_C,q120_D,False,False,77,1.2546000000000002,False
+박서연,support만 (기준선),q120,q120_C,q120_D,False,False,77,1.7043999999999997,False
+박서연,support−opposite_a1,q121,q121_C,q121_A,False,False,77,0.1234999999999995,False
+박서연,support만 (기준선),q121,q121_C,q121_D,False,False,77,1.3939999999999992,False
+박서연,support−opposite_a1,q122,q122_A,q122_B,False,False,83,3.1432,False
+박서연,support만 (기준선),q122,q122_A,q122_B,False,False,83,4.5844,False
+박서연,support−opposite_a1,q123,q123_B,q123_C,False,False,73,1.2948,False
+박서연,support만 (기준선),q123,q123_B,q123_C,False,False,73,1.2481000000000009,False
+박서연,support−opposite_a1,q124,q124_A,q124_B,False,False,71,1.2098000000000004,False
+박서연,support만 (기준선),q124,q124_A,q124_B,False,False,71,1.2897000000000007,False
+박서연,support−opposite_a1,q125,q125_D,q125_D,False,True,129,1.8287000000000013,False
+박서연,support만 (기준선),q125,q125_D,q125_D,False,True,129,0.4426000000000023,False
+박서연,support−opposite_a1,q126,q126_C,q126_A,False,False,112,1.5020000000000011,False
+박서연,support만 (기준선),q126,q126_C,q126_A,False,False,112,0.9551999999999996,False
+박서연,support−opposite_a1,q127,q127_A,q127_D,False,False,70,5.0961,False
+박서연,support만 (기준선),q127,q127_A,q127_D,False,False,70,2.8402000000000003,False
+박서연,support−opposite_a1,q128,q128_A,q128_B,False,False,82,1.4504000000000001,False
+박서연,support만 (기준선),q128,q128_A,q128_B,False,False,82,2.2889000000000017,False
+박서연,support−opposite_a1,q129,q129_A,q129_D,False,False,90,2.1623,False
+박서연,support만 (기준선),q129,q129_A,q129_D,False,False,90,1.1112000000000002,False
+박서연,support−opposite_a1,q130,q130_A,q130_D,False,False,85,1.2714999999999996,False
+박서연,support만 (기준선),q130,q130_A,q130_C,False,False,85,1.1619000000000002,False
+박서연,support−opposite_a1,q131,q131_A,q131_D,False,False,67,0.07669999999999977,False
+박서연,support만 (기준선),q131,q131_A,q131_A,False,True,67,0.47109999999999985,False
+박서연,support−opposite_a1,q132,q132_A,q132_A,False,True,60,1.9661000000000004,False
+박서연,support만 (기준선),q132,q132_A,q132_A,False,True,60,0.7469000000000001,False
+박서연,support−opposite_a1,q133,q133_A,q133_C,False,False,73,1.616099999999999,False
+박서연,support만 (기준선),q133,q133_A,q133_C,False,False,73,0.8676999999999992,False
+박서연,support−opposite_a1,q134,q134_C,q134_C,False,True,81,0.11579999999999968,False
+박서연,support만 (기준선),q134,q134_C,q134_A,False,False,81,0.6227000000000018,False
+박서연,support−opposite_a1,q135,q135_C,q135_B,False,False,79,2.52,False
+박서연,support만 (기준선),q135,q135_C,q135_B,False,False,79,1.1785000000000014,False
+박서연,support−opposite_a1,q136,q136_A,q136_B,False,False,69,0.09460000000000046,False
+박서연,support만 (기준선),q136,q136_A,q136_C,False,False,69,0.16800000000000104,False
+박서연,support−opposite_a1,q137,q137_A,q137_A,False,True,67,1.447,False
+박서연,support만 (기준선),q137,q137_A,q137_A,False,True,67,0.09479999999999933,False
+박서연,support−opposite_a1,q138,q138_C,q138_A,False,False,65,0.6364000000000001,False
+박서연,support만 (기준선),q138,q138_C,q138_A,False,False,65,2.346499999999999,False
+박서연,support−opposite_a1,q139,q139_C,q139_D,False,False,62,1.8078,False
+박서연,support만 (기준선),q139,q139_C,q139_D,False,False,62,1.0874999999999995,False
+박서연,support−opposite_a1,q140,q140_C,q140_B,False,False,65,3.7675,False
+박서연,support만 (기준선),q140,q140_C,q140_B,False,False,65,3.8588,False
+박서연,support−opposite_a1,q141,q141_B,q141_C,False,False,61,0.14230000000000054,False
+박서연,support만 (기준선),q141,q141_B,q141_A,False,False,61,0.11460000000000026,False
+박서연,support−opposite_a1,q142,q142_C,q142_A,False,False,45,4.594000000000001,False
+박서연,support만 (기준선),q142,q142_C,q142_A,False,False,45,3.5236000000000005,False
+박서연,support−opposite_a1,q143,q143_B,q143_C,False,False,63,2.6940999999999997,False
+박서연,support만 (기준선),q143,q143_B,q143_C,False,False,63,1.0856000000000003,False
+박서연,support−opposite_a1,q144,q144_C,q144_D,False,False,65,0.6992000000000003,False
+박서연,support만 (기준선),q144,q144_C,q144_D,False,False,65,0.9121999999999995,False
+박서연,support−opposite_a1,q145,q145_A,q145_D,False,False,79,5.032000000000001,False
+박서연,support만 (기준선),q145,q145_A,q145_D,False,False,79,4.106199999999999,False
+박서연,support−opposite_a1,q146,q146_A,q146_C,False,False,79,1.7809999999999995,False
+박서연,support만 (기준선),q146,q146_A,q146_C,False,False,79,0.5793999999999997,False
+박서연,support−opposite_a1,q147,q147_D,q147_D,False,True,69,0.9375000000000001,False
+박서연,support만 (기준선),q147,q147_D,q147_D,False,True,69,0.3429999999999995,False
+박서연,support−opposite_a1,q148,q148_C,q148_A,False,False,95,0.7666999999999993,False
+박서연,support만 (기준선),q148,q148_C,q148_C,False,True,95,1.6578999999999997,False
+박서연,support−opposite_a1,q149,q149_B,q149_B,False,True,97,1.5321000000000005,False
+박서연,support만 (기준선),q149,q149_B,q149_B,False,True,97,2.92,False
+박서연,support−opposite_a1,q150,q150_C,q150_B,False,False,76,1.9962000000000004,False
+박서연,support만 (기준선),q150,q150_C,q150_C,False,True,76,1.1585999999999999,False
+박서연,support−opposite_a1,q151,q151_D,q151_D,False,True,81,0.8354999999999997,False
+박서연,support만 (기준선),q151,q151_D,q151_A,False,False,81,1.4495000000000005,False
+박서연,support−opposite_a1,q152,q152_A,q152_A,False,True,66,1.6131,False
+박서연,support만 (기준선),q152,q152_A,q152_A,False,True,66,0.9325000000000001,False
+박서연,support−opposite_a1,q153,q153_B,q153_D,False,False,73,1.0282000000000004,False
+박서연,support만 (기준선),q153,q153_B,q153_B,False,True,73,0.6921999999999997,False
+박서연,support−opposite_a1,q154,q154_C,q154_C,False,True,65,3.6633,False
+박서연,support만 (기준선),q154,q154_C,q154_C,False,True,65,3.624999999999999,False
+박서연,support−opposite_a1,q155,q155_C,q155_D,False,False,81,4.0366,False
+박서연,support만 (기준선),q155,q155_C,q155_D,False,False,81,4.154599999999999,False
+박서연,support−opposite_a1,q156,q156_B,q156_C,False,False,75,2.3003,False
+박서연,support만 (기준선),q156,q156_B,q156_C,False,False,75,1.0554000000000006,False
+박서연,support−opposite_a1,q157,q157_D,q157_B,False,False,77,0.7773000000000003,False
+박서연,support만 (기준선),q157,q157_D,q157_B,False,False,77,1.8993000000000002,False
+박서연,support−opposite_a1,q158,q158_D,q158_C,False,False,67,0.2261000000000002,False
+박서연,support만 (기준선),q158,q158_D,q158_C,False,False,67,1.5976,False
+박서연,support−opposite_a1,q159,q159_B,q159_C,False,False,65,2.4827000000000004,False
+박서연,support만 (기준선),q159,q159_B,q159_C,False,False,65,2.3875,False
+박서연,support−opposite_a1,q160,q160_D,q160_D,False,True,112,1.9775999999999998,False
+박서연,support만 (기준선),q160,q160_D,q160_D,False,True,112,0.14290000000000092,False
+박서연,support−opposite_a1,q161,q161_B,q161_A,False,False,108,4.2801,False
+박서연,support만 (기준선),q161,q161_B,q161_A,False,False,108,3.8894,False
+박서연,support−opposite_a1,q162,q162_B,q162_B,False,True,63,0.007299999999999862,False
+박서연,support만 (기준선),q162,q162_B,q162_C,False,False,63,0.7505999999999999,False
+박서연,support−opposite_a1,q163,q163_C,q163_B,False,False,86,1.8194999999999997,False
+박서연,support만 (기준선),q163,q163_C,q163_B,False,False,86,1.7356000000000007,False
+박서연,support−opposite_a1,q164,q164_C,q164_C,False,True,110,3.2399,False
+박서연,support만 (기준선),q164,q164_C,q164_C,False,True,110,4.228,False
+박서연,support−opposite_a1,q165,q165_C,q165_D,False,False,123,3.0001999999999995,False
+박서연,support만 (기준선),q165,q165_C,q165_A,False,False,123,0.13710000000000022,False
+박서연,support−opposite_a1,q166,q166_B,q166_A,False,False,121,1.1875999999999998,False
+박서연,support만 (기준선),q166,q166_B,q166_A,False,False,121,2.2864000000000004,False
+박서연,support−opposite_a1,q167,q167_C,q167_B,False,False,76,2.4914999999999985,False
+박서연,support만 (기준선),q167,q167_C,q167_B,False,False,76,3.5787999999999975,False
+박서연,support−opposite_a1,q168,q168_A,q168_D,False,False,112,9.1584,False
+박서연,support만 (기준선),q168,q168_A,q168_D,False,False,112,11.078899999999997,False
+박서연,support−opposite_a1,q169,q169_B,q169_C,False,False,80,0.5054000000000007,False
+박서연,support만 (기준선),q169,q169_B,q169_A,False,False,80,0.13260000000000005,False
+박서연,support−opposite_a1,q170,q170_C,q170_C,False,True,75,1.5891999999999997,False
+박서연,support만 (기준선),q170,q170_C,q170_C,False,True,75,1.701999999999999,False
+박서연,support−opposite_a1,q171,q171_B,q171_A,False,False,91,2.5265,False
+박서연,support만 (기준선),q171,q171_B,q171_A,False,False,91,1.4572000000000003,False
+박서연,support−opposite_a1,q172,q172_B,q172_B,False,True,59,2.8096,False
+박서연,support만 (기준선),q172,q172_B,q172_B,False,True,59,2.1795999999999998,False
+박서연,support−opposite_a1,q173,q173_B,q173_B,False,True,74,5.1357,False
+박서연,support만 (기준선),q173,q173_B,q173_B,False,True,74,2.7940999999999994,False
+박서연,support−opposite_a1,q174,q174_B,q174_B,False,True,135,0.4713000000000003,False
+박서연,support만 (기준선),q174,q174_B,q174_B,False,True,135,2.459500000000002,False
+박서연,support−opposite_a1,q175,q175_B,q175_B,False,True,115,3.423000000000001,False
+박서연,support만 (기준선),q175,q175_B,q175_B,False,True,115,1.4892999999999983,False
+박서연,support−opposite_a1,q176,q176_B,q176_B,False,True,118,7.181100000000002,False
+박서연,support만 (기준선),q176,q176_B,q176_B,False,True,118,4.8742,False
+박서연,support−opposite_a1,q177,q177_D,q177_A,False,False,108,0.34540000000000015,False
+박서연,support만 (기준선),q177,q177_D,q177_B,False,False,108,4.575899999999999,False
+박서연,support−opposite_a1,q178,q178_D,q178_D,False,True,121,1.402699999999999,False
+박서연,support만 (기준선),q178,q178_D,q178_D,False,True,121,0.6860999999999997,False
+박서연,support−opposite_a1,q179,q179_C,q179_C,False,True,67,9.014899999999999,False
+박서연,support만 (기준선),q179,q179_C,q179_C,False,True,67,8.894699999999998,False
+박서연,support−opposite_a1,q180,q180_D,q180_D,False,True,97,6.575799999999998,False
+박서연,support만 (기준선),q180,q180_D,q180_D,False,True,97,4.7936,False
+박서연,support−opposite_a1,q181,q181_D,q181_B,False,False,114,1.543800000000001,False
+박서연,support만 (기준선),q181,q181_D,q181_B,False,False,114,0.42709999999999937,False
+박서연,support−opposite_a1,q182,q182_B,q182_A,False,False,81,0.09879999999999978,False
+박서연,support만 (기준선),q182,q182_B,q182_C,False,False,81,0.05120000000000058,False
+박서연,support−opposite_a1,q183,q183_B,q183_B,False,True,110,0.3544999999999998,False
+박서연,support만 (기준선),q183,q183_B,q183_B,False,True,110,4.024100000000001,False
+박서연,support−opposite_a1,q184,q184_D,q184_D,False,True,120,4.8824999999999985,False
+박서연,support만 (기준선),q184,q184_D,q184_D,False,True,120,4.111899999999999,False
+박서연,support−opposite_a1,q185,q185_B,q185_B,False,True,71,1.5479000000000003,False
+박서연,support만 (기준선),q185,q185_B,q185_B,False,True,71,1.1382000000000003,False
+박서연,support−opposite_a1,q186,q186_B,q186_D,False,False,124,1.6127999999999998,True
+박서연,support만 (기준선),q186,q186_B,q186_A,False,False,124,0.026099999999999568,True
+박서연,support−opposite_a1,q187,q187_C,q187_B,False,False,86,3.2727999999999993,False
+박서연,support만 (기준선),q187,q187_C,q187_B,False,False,86,3.3198,False
+박서연,support−opposite_a1,q188,q188_D,q188_D,False,True,119,1.5929000000000002,False
+박서연,support만 (기준선),q188,q188_D,q188_D,False,True,119,3.5052000000000003,False
+박서연,support−opposite_a1,q189,q189_D,q189_D,False,True,89,3.459900000000001,False
+박서연,support만 (기준선),q189,q189_D,q189_D,False,True,89,1.6933000000000007,False
+박서연,support−opposite_a1,q190,q190_D,q190_B,False,False,86,0.0757000000000001,False
+박서연,support만 (기준선),q190,q190_D,q190_A,False,False,86,1.0833000000000004,False
+박서연,support−opposite_a1,q191,q191_B,q191_C,False,False,76,0.5300000000000004,False
+박서연,support만 (기준선),q191,q191_B,q191_C,False,False,76,0.8846999999999996,False
+박서연,support−opposite_a1,q192,q192_C,q192_C,False,True,63,0.16140000000000043,False
+박서연,support만 (기준선),q192,q192_C,q192_C,False,True,63,0.001700000000000479,False
+박서연,support−opposite_a1,q193,q193_A,q193_A,False,True,102,0.43989999999999974,False
+박서연,support만 (기준선),q193,q193_A,q193_C,False,False,102,0.4886000000000008,False
+박서연,support−opposite_a1,q194,q194_C,q194_D,False,False,74,1.7992,True
+박서연,support만 (기준선),q194,q194_C,q194_D,False,False,74,1.8356000000000012,True
+박서연,support−opposite_a1,q195,q195_D,q195_D,False,True,106,4.082999999999998,False
+박서연,support만 (기준선),q195,q195_D,q195_D,False,True,106,2.7078000000000007,False
+박서연,support−opposite_a1,q196,q196_A,q196_A,False,True,128,8.9208,False
+박서연,support만 (기준선),q196,q196_A,q196_A,False,True,128,1.976700000000001,False
+박서연,support−opposite_a1,q197,q197_D,q197_A,False,False,65,0.3852000000000002,False
+박서연,support만 (기준선),q197,q197_D,q197_C,False,False,65,1.3207999999999998,False
+박서연,support−opposite_a1,q198,q198_C,q198_C,False,True,97,4.4932,False
+박서연,support만 (기준선),q198,q198_C,q198_C,False,True,97,0.7261999999999995,False
+박서연,support−opposite_a1,q199,q199_B,q199_C,False,False,104,1.8002000000000005,False
+박서연,support만 (기준선),q199,q199_B,q199_D,False,False,104,1.5977999999999994,False
+박서연,support−opposite_a1,q200,q200_A,q200_B,False,False,92,4.340000000000002,False
+박서연,support만 (기준선),q200,q200_A,q200_B,False,False,92,5.1676,False
+박서연,support−opposite_a1,q201,q201_B,q201_D,False,False,85,4.0093000000000005,False
+박서연,support만 (기준선),q201,q201_B,q201_D,False,False,85,3.787799999999999,False
+박서연,support−opposite_a1,q202,q202_D,q202_C,False,False,103,1.3211000000000013,False
+박서연,support만 (기준선),q202,q202_D,q202_C,False,False,103,3.3809000000000005,False
+박서연,support−opposite_a1,q203,q203_C,q203_C,False,True,78,6.5699000000000005,False
+박서연,support만 (기준선),q203,q203_C,q203_C,False,True,78,5.4917,False
+박서연,support−opposite_a1,q204,q204_A,q204_B,False,False,100,0.30850000000000044,False
+박서연,support만 (기준선),q204,q204_A,q204_B,False,False,100,2.3243,False
+박서연,support−opposite_a1,q205,q205_D,q205_D,False,True,164,5.7868,False
+박서연,support만 (기준선),q205,q205_D,q205_D,False,True,164,0.1341000000000001,False
+박서연,support−opposite_a1,q206,q206_D,q206_A,False,False,108,6.9287,False
+박서연,support만 (기준선),q206,q206_D,q206_A,False,False,108,3.0931999999999995,False
+박서연,support−opposite_a1,q207,q207_D,q207_D,False,True,93,0.16740000000000066,False
+박서연,support만 (기준선),q207,q207_D,q207_D,False,True,93,1.3914000000000009,False
+박서연,support−opposite_a1,q208,q208_C,q208_A,False,False,121,0.8181000000000007,False
+박서연,support만 (기준선),q208,q208_C,q208_A,False,False,121,4.776399999999999,False
+박서연,support−opposite_a1,q209,q209_D,q209_B,False,False,107,0.8545000000000007,False
+박서연,support만 (기준선),q209,q209_D,q209_C,False,False,107,0.10299999999999976,False
+박서연,support−opposite_a1,q210,q210_A,q210_C,False,False,122,4.381699999999999,False
+박서연,support만 (기준선),q210,q210_A,q210_C,False,False,122,5.364500000000001,False
+박서연,support−opposite_a1,q211,q211_A,q211_B,False,False,110,6.3976,False
+박서연,support만 (기준선),q211,q211_A,q211_B,False,False,110,4.0715,False
+박서연,support−opposite_a1,q212,q212_A,q212_B,False,False,77,1.5946999999999991,False
+박서연,support만 (기준선),q212,q212_A,q212_B,False,False,77,3.5227999999999993,False
+박서연,support−opposite_a1,q213,q213_D,q213_A,False,False,91,4.029999999999998,False
+박서연,support만 (기준선),q213,q213_D,q213_A,False,False,91,6.2449,False
+박서연,support−opposite_a1,q214,q214_C,q214_C,False,True,119,3.191700000000001,False
+박서연,support만 (기준선),q214,q214_C,q214_C,False,True,119,2.1264000000000003,False
+박서연,support−opposite_a1,q215,q215_A,q215_D,False,False,77,2.643100000000001,False
+박서연,support만 (기준선),q215,q215_A,q215_C,False,False,77,0.34529999999999994,False
+박서연,support−opposite_a1,q216,q216_A,q216_A,False,True,90,3.9306,False
+박서연,support만 (기준선),q216,q216_A,q216_A,False,True,90,5.4544999999999995,False
+박서연,support−opposite_a1,q217,q217_A,q217_A,False,True,65,0.877600000000001,False
+박서연,support만 (기준선),q217,q217_A,q217_A,False,True,65,1.9481999999999982,False
+박서연,support−opposite_a1,q218,q218_B,q218_C,False,False,131,1.622399999999999,False
+박서연,support만 (기준선),q218,q218_B,q218_C,False,False,131,2.3676999999999992,False
+박서연,support−opposite_a1,q219,q219_B,q219_D,False,False,85,0.9947000000000008,False
+박서연,support만 (기준선),q219,q219_B,q219_B,False,True,85,3.586800000000001,False
+박서연,support−opposite_a1,q220,q220_B,q220_B,False,True,97,5.418400000000001,False
+박서연,support만 (기준선),q220,q220_B,q220_B,False,True,97,4.553400000000002,False
+박서연,support−opposite_a1,q221,q221_D,q221_D,False,True,115,3.1446999999999994,False
+박서연,support만 (기준선),q221,q221_D,q221_D,False,True,115,2.4034000000000004,False
+박서연,support−opposite_a1,q222,q222_A,q222_B,False,False,76,6.8377,False
+박서연,support만 (기준선),q222,q222_A,q222_B,False,False,76,7.760199999999998,False
+박서연,support−opposite_a1,q223,q223_B,q223_C,False,False,69,4.2889,True
+박서연,support만 (기준선),q223,q223_B,q223_C,False,False,69,2.8031999999999986,True
+박서연,support−opposite_a1,q224,q224_B,q224_C,False,False,87,1.2145999999999995,False
+박서연,support만 (기준선),q224,q224_B,q224_B,False,True,87,0.017799999999999372,False
+박서연,support−opposite_a1,q225,q225_B,q225_C,False,False,73,0.26149999999999896,False
+박서연,support만 (기준선),q225,q225_B,q225_C,False,False,73,1.1716999999999995,False
+박서연,support−opposite_a1,q226,q226_C,q226_C,False,True,87,7.666200000000002,False
+박서연,support만 (기준선),q226,q226_C,q226_C,False,True,87,7.8987,False
+박서연,support−opposite_a1,q227,q227_C,q227_C,False,True,71,2.7955000000000005,False
+박서연,support만 (기준선),q227,q227_C,q227_C,False,True,71,2.6398,False
+박서연,support−opposite_a1,q228,q228_C,q228_C,False,True,132,7.235900000000001,False
+박서연,support만 (기준선),q228,q228_C,q228_C,False,True,132,4.112399999999999,False
+박서연,support−opposite_a1,q229,q229_C,q229_C,False,True,77,8.1193,False
+박서연,support만 (기준선),q229,q229_C,q229_C,False,True,77,4.622,False
+박서연,support−opposite_a1,q230,q230_D,q230_B,False,False,109,2.8980000000000015,False
+박서연,support만 (기준선),q230,q230_D,q230_B,False,False,109,3.2292999999999985,False
+박서연,support−opposite_a1,q231,q231_D,q231_B,False,False,77,0.02979999999999894,False
+박서연,support만 (기준선),q231,q231_D,q231_D,False,True,77,0.8678999999999997,False
+박서연,support−opposite_a1,q232,q232_C,q232_C,False,True,133,4.262400000000001,False
+박서연,support만 (기준선),q232,q232_C,q232_C,False,True,133,2.4954,False
+박서연,support−opposite_a1,q233,q233_D,q233_D,False,True,75,3.5496,False
+박서연,support만 (기준선),q233,q233_D,q233_D,False,True,75,2.6165000000000003,False
+박서연,support−opposite_a1,q234,q234_A,q234_A,False,True,85,0.7434999999999996,False
+박서연,support만 (기준선),q234,q234_A,q234_A,False,True,85,0.8347999999999995,False
+박서연,support−opposite_a1,q235,q235_D,q235_D,False,True,70,1.4989999999999997,False
+박서연,support만 (기준선),q235,q235_D,q235_C,False,False,70,0.22439999999999927,False
+박서연,support−opposite_a1,q236,q236_A,q236_C,False,False,102,1.7013,False
+박서연,support만 (기준선),q236,q236_A,q236_C,False,False,102,0.9090000000000007,False
+박서연,support−opposite_a1,q237,q237_C,q237_D,False,False,82,2.0145,False
+박서연,support만 (기준선),q237,q237_C,q237_D,False,False,82,2.1161000000000003,False
+박서연,support−opposite_a1,q238,q238_B,q238_C,False,False,93,4.9477,False
+박서연,support만 (기준선),q238,q238_B,q238_C,False,False,93,2.3816000000000006,False
+박서연,support−opposite_a1,q239,q239_D,q239_B,False,False,61,1.9930999999999996,False
+박서연,support만 (기준선),q239,q239_D,q239_B,False,False,61,1.7752,False
+박서연,support−opposite_a1,q240,q240_D,q240_B,False,False,58,1.9459000000000004,False
+박서연,support만 (기준선),q240,q240_D,q240_B,False,False,58,1.2713,False
+박서연,support−opposite_a1,q241,q241_B,q241_C,False,False,80,1.6738999999999997,False
+박서연,support만 (기준선),q241,q241_B,q241_C,False,False,80,1.3331999999999997,False
+박서연,support−opposite_a1,q242,q242_C,q242_A,False,False,88,1.3769999999999998,False
+박서연,support만 (기준선),q242,q242_C,q242_D,False,False,88,0.16530000000000022,False
+박서연,support−opposite_a1,q243,q243_D,q243_B,False,False,97,4.443099999999999,False
+박서연,support만 (기준선),q243,q243_D,q243_B,False,False,97,4.029400000000001,False
+박서연,support−opposite_a1,q244,q244_A,q244_D,False,False,96,2.322,False
+박서연,support만 (기준선),q244,q244_A,q244_D,False,False,96,1.1509999999999998,False
+박서연,support−opposite_a1,q245,q245_A,q245_A,False,True,80,1.6196000000000006,False
+박서연,support만 (기준선),q245,q245_A,q245_A,False,True,80,1.0930000000000009,False
+박서연,support−opposite_a1,q246,q246_D,q246_C,False,False,129,8.0441,False
+박서연,support만 (기준선),q246,q246_D,q246_C,False,False,129,2.1861999999999995,False
+박서연,support−opposite_a1,q247,q247_C,q247_B,False,False,92,7.700100000000001,False
+박서연,support만 (기준선),q247,q247_C,q247_B,False,False,92,4.9655000000000005,False
+박서연,support−opposite_a1,q248,q248_B,q248_A,False,False,96,4.4403,False
+박서연,support만 (기준선),q248,q248_B,q248_A,False,False,96,5.8611,False
+박서연,support−opposite_a1,q249,q249_A,q249_B,False,False,67,0.1574000000000002,False
+박서연,support만 (기준선),q249,q249_A,q249_A,False,True,67,0.09899999999999842,False
+박서연,support−opposite_a1,q250,q250_C,q250_D,False,False,71,1.82,False
+박서연,support만 (기준선),q250,q250_C,q250_D,False,False,71,0.5446999999999989,False
+박서연,support−opposite_a1,q251,q251_D,q251_C,False,False,79,0.9874000000000009,False
+박서연,support만 (기준선),q251,q251_D,q251_C,False,False,79,0.2799999999999985,False
+박서연,support−opposite_a1,q252,q252_A,q252_D,False,False,57,2.5002000000000004,False
+박서연,support만 (기준선),q252,q252_A,q252_D,False,False,57,2.019799999999999,False
+박서연,support−opposite_a1,q253,q253_B,q253_B,False,True,109,6.0504999999999995,False
+박서연,support만 (기준선),q253,q253_B,q253_B,False,True,109,3.8918,False
+박서연,support−opposite_a1,q254,q254_A,q254_B,False,False,90,0.6165000000000002,False
+박서연,support만 (기준선),q254,q254_A,q254_C,False,False,90,1.0701999999999998,False
+박서연,support−opposite_a1,q255,q255_D,q255_B,False,False,84,1.0555999999999996,False
+박서연,support만 (기준선),q255,q255_D,q255_A,False,False,84,1.9330999999999996,False
+박서연,support−opposite_a1,q256,q256_B,q256_B,False,True,115,4.986000000000001,False
+박서연,support만 (기준선),q256,q256_B,q256_B,False,True,115,2.9475999999999987,False
+박서연,support−opposite_a1,q257,q257_C,q257_B,False,False,167,1.8644999999999996,False
+박서연,support만 (기준선),q257,q257_C,q257_B,False,False,167,1.489799999999999,False
+박서연,support−opposite_a1,q258,q258_B,q258_B,False,True,83,2.682899999999999,False
+박서연,support만 (기준선),q258,q258_B,q258_B,False,True,83,2.4970999999999997,False
+박서연,support−opposite_a1,q259,q259_D,q259_D,False,True,149,4.776000000000002,False
+박서연,support만 (기준선),q259,q259_D,q259_D,False,True,149,5.748800000000001,False
+박서연,support−opposite_a1,q260,q260_B,q260_B,False,True,104,5.6757,False
+박서연,support만 (기준선),q260,q260_B,q260_B,False,True,104,0.8305000000000007,False
+박서연,support−opposite_a1,q261,q261_C,q261_C,False,True,87,1.3701000000000008,False
+박서연,support만 (기준선),q261,q261_C,q261_C,False,True,87,3.509100000000001,False
+박서연,support−opposite_a1,q262,q262_B,q262_B,False,True,156,0.058100000000000485,False
+박서연,support만 (기준선),q262,q262_B,q262_A,False,False,156,2.247299999999999,False
+박서연,support−opposite_a1,q263,q263_B,q263_B,False,True,81,3.9604999999999997,False
+박서연,support만 (기준선),q263,q263_B,q263_B,False,True,81,3.5516000000000005,False
+박서연,support−opposite_a1,q264,q264_D,q264_B,False,False,76,0.7196000000000005,False
+박서연,support만 (기준선),q264,q264_D,q264_C,False,False,76,0.08399999999999874,False
+박서연,support−opposite_a1,q265,q265_D,q265_C,False,False,80,0.3464000000000005,True
+박서연,support만 (기준선),q265,q265_D,q265_C,False,False,80,1.471799999999999,True
+박서연,support−opposite_a1,q266,q266_B,q266_C,False,False,77,1.9128000000000007,False
+박서연,support만 (기준선),q266,q266_B,q266_D,False,False,77,0.015200000000000102,False
+박서연,support−opposite_a1,q267,q267_A,q267_B,False,False,69,1.5767000000000009,False
+박서연,support만 (기준선),q267,q267_A,q267_B,False,False,69,1.5688000000000022,False
+박서연,support−opposite_a1,q268,q268_D,q268_B,False,False,87,3.3253000000000013,False
+박서연,support만 (기준선),q268,q268_D,q268_B,False,False,87,0.6956000000000024,False
+박서연,support−opposite_a1,q269,q269_C,q269_C,False,True,72,0.5498000000000001,False
+박서연,support만 (기준선),q269,q269_C,q269_D,False,False,72,0.08859999999999957,False
+박서연,support−opposite_a1,q270,q270_A,q270_A,False,True,70,0.817,False
+박서연,support만 (기준선),q270,q270_A,q270_A,False,True,70,1.0901999999999998,False
+박서연,support−opposite_a1,q271,q271_A,q271_B,False,False,66,1.6429000000000005,False
+박서연,support만 (기준선),q271,q271_A,q271_B,False,False,66,1.3931000000000004,False
+박서연,support−opposite_a1,q272,q272_C,q272_B,False,False,81,1.4786000000000006,False
+박서연,support만 (기준선),q272,q272_C,q272_B,False,False,81,1.2397000000000018,False
+박서연,support−opposite_a1,q273,q273_A,q273_A,False,True,75,0.5979000000000001,False
+박서연,support만 (기준선),q273,q273_A,q273_C,False,False,75,1.1619000000000002,False
+박서연,support−opposite_a1,q274,q274_A,q274_B,False,False,74,0.328,False
+박서연,support만 (기준선),q274,q274_A,q274_B,False,False,74,0.05039999999999978,False
+박서연,support−opposite_a1,q275,q275_B,q275_A,False,False,91,3.0825,False
+박서연,support만 (기준선),q275,q275_B,q275_A,False,False,91,0.3955000000000002,False
+박서연,support−opposite_a1,q276,q276_C,q276_B,False,False,68,0.5673999999999997,False
+박서연,support만 (기준선),q276,q276_C,q276_D,False,False,68,0.7901999999999996,False
+박서연,support−opposite_a1,q277,q277_C,q277_B,False,False,59,2.8278000000000003,False
+박서연,support만 (기준선),q277,q277_C,q277_B,False,False,59,2.5993000000000013,False
+박서연,support−opposite_a1,q278,q278_C,q278_C,False,True,68,5.7419,False
+박서연,support만 (기준선),q278,q278_C,q278_C,False,True,68,3.7413,False
+박서연,support−opposite_a1,q279,q279_A,q279_A,False,True,107,0.5480000000000004,True
+박서연,support만 (기준선),q279,q279_A,q279_A,False,True,107,3.7683999999999997,True
+박서연,support−opposite_a1,q280,q280_D,q280_A,False,False,103,0.18900000000000006,False
+박서연,support만 (기준선),q280,q280_D,q280_B,False,False,103,1.5040999999999993,False
+박서연,support−opposite_a1,q281,q281_B,q281_C,False,False,103,1.9384999999999994,False
+박서연,support만 (기준선),q281,q281_B,q281_A,False,False,103,0.8407,False
+박서연,support−opposite_a1,q282,q282_C,q282_D,False,False,85,0.33089999999999975,False
+박서연,support만 (기준선),q282,q282_C,q282_D,False,False,85,0.4042000000000012,False
+박서연,support−opposite_a1,q283,q283_B,q283_B,False,True,74,0.3060999999999998,False
+박서연,support만 (기준선),q283,q283_B,q283_A,False,False,74,0.2571999999999992,False
+박서연,support−opposite_a1,q284,q284_C,q284_B,False,False,71,3.0378000000000007,True
+박서연,support만 (기준선),q284,q284_C,q284_B,False,False,71,3.2127999999999997,True
+박서연,support−opposite_a1,q285,q285_A,q285_A,False,True,212,0.6073000000000022,False
+박서연,support만 (기준선),q285,q285_A,q285_B,False,False,212,0.4919000000000011,False
+박서연,support−opposite_a1,q286,q286_D,q286_A,False,False,91,0.24470000000000036,False
+박서연,support만 (기준선),q286,q286_D,q286_A,False,False,91,1.7917000000000014,False
+박서연,support−opposite_a1,q287,q287_B,q287_C,False,False,112,2.0351000000000004,False
+박서연,support만 (기준선),q287,q287_B,q287_A,False,False,112,1.7409999999999979,False
+박서연,support−opposite_a1,q288,q288_C,q288_D,False,False,105,0.33780000000000143,False
+박서연,support만 (기준선),q288,q288_C,q288_D,False,False,105,0.5384999999999991,False
+박서연,support−opposite_a1,q289,q289_A,q289_B,False,False,122,0.45440000000000036,False
+박서연,support만 (기준선),q289,q289_A,q289_B,False,False,122,4.448599999999999,False
+박서연,support−opposite_a1,q290,q290_C,q290_B,False,False,75,1.7953000000000001,False
+박서연,support만 (기준선),q290,q290_C,q290_A,False,False,75,0.6058999999999992,False
+박서연,support−opposite_a1,q291,q291_C,q291_C,False,True,169,1.2054999999999982,False
+박서연,support만 (기준선),q291,q291_C,q291_C,False,True,169,0.6869000000000014,False
+박서연,support−opposite_a1,q292,q292_B,q292_C,False,False,178,3.244299999999999,False
+박서연,support만 (기준선),q292,q292_B,q292_C,False,False,178,2.2689000000000004,False
+박서연,support−opposite_a1,q293,q293_A,q293_B,False,False,97,0.6471999999999998,False
+박서연,support만 (기준선),q293,q293_A,q293_C,False,False,97,0.5081000000000007,False
+박서연,support−opposite_a1,q294,q294_B,q294_A,False,False,214,3.415300000000001,False
+박서연,support만 (기준선),q294,q294_B,q294_A,False,False,214,1.3141999999999996,False
+박서연,support−opposite_a1,q295,q295_D,q295_D,False,True,102,12.716499999999998,False
+박서연,support만 (기준선),q295,q295_D,q295_D,False,True,102,10.9785,False
+박서연,support−opposite_a1,q296,q296_C,q296_D,False,False,64,1.5587000000000002,False
+박서연,support만 (기준선),q296,q296_C,q296_A,False,False,64,0.3978999999999999,False
+박서연,support−opposite_a1,q297,q297_B,q297_C,False,False,86,3.9369,False
+박서연,support만 (기준선),q297,q297_B,q297_C,False,False,86,1.3073999999999995,False
+박서연,support−opposite_a1,q298,q298_A,q298_A,False,True,113,2.0968999999999998,False
+박서연,support만 (기준선),q298,q298_A,q298_A,False,True,113,1.4637000000000011,False
+박서연,support−opposite_a1,q299,q299_A,q299_B,False,False,92,2.3085000000000004,False
+박서연,support만 (기준선),q299,q299_A,q299_B,False,False,92,2.827799999999998,False
+박서연,support−opposite_a1,q300,q300_D,q300_B,False,False,82,0.6547000000000001,False
+박서연,support만 (기준선),q300,q300_D,q300_C,False,False,82,0.4844999999999988,False
