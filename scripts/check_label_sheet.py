@@ -74,7 +74,7 @@ def main():
     ws = wb.active
     ws.title = "라벨"
     header = ["item_id", "왼쪽 질문", "왼쪽 다른 선택지", "왼쪽 선택지", "오른쪽 질문", "오른쪽 다른 선택지",
-              "오른쪽 선택지", "관련성 (0-4)", "방향", "메모"]
+              "오른쪽 선택지", "관련성 (0-2)", "방향", "메모"]
     ws.append(header)
     for r in sample.itertuples():
         ws.append([r.item_id, info.question[r.left], others(r.left), info.option_text[r.left],
@@ -98,8 +98,8 @@ def main():
     ws.freeze_panes = "B2"
 
     n = len(sample) + 1
-    dv_rel = DataValidation(type="list", formula1='"0,1,2,3,4"', allow_blank=True,
-                            error="0~4 중 하나를 고르세요", showErrorMessage=True)
+    dv_rel = DataValidation(type="list", formula1='"0,1,2"', allow_blank=True,
+                            error="0~2 중 하나를 고르세요", showErrorMessage=True)
     dv_dir = DataValidation(type="list", formula1='"높아짐,낮아짐,판단 불가"', allow_blank=True,
                             error="목록에서 고르세요", showErrorMessage=True)
     ws.add_data_validation(dv_rel)
@@ -110,8 +110,8 @@ def main():
     g = wb.create_sheet("가이드 요약")
     for line in [
         "핵심 질문: 어떤 사람이 '왼쪽 선택지'를 골랐다는 것만 안다면, '오른쪽 선택지'를 고를지 예측하는 데 도움이 되는가?",
-        "관련성(0-4): 예측에 도움이 되는 정도. 높아지든 낮아지든 상관없이 적는다.",
-        "  0 없음 / 1 주제만 비슷 / 2 기준 일부 겹침 / 3 중심 기준이 같음 / 4 사실상 같은 기준",
+        "관련성(0-2): 예측에 도움이 되는 정도. 높아지든 낮아지든 상관없이 적는다.",
+        "  0 무관 (주제만 비슷한 경우 포함) / 1 약간 (기준이 일부 겹침) / 2 뚜렷 (같은 중심 기준으로 둘 다 결정됨)",
         "방향: 왼쪽을 고른 사람이 오른쪽을 고를 가능성이 높아짐 / 낮아짐 / 판단 불가 (관련성 0이면 판단 불가)",
         "규칙: 특정 인물을 떠올리지 않는다 · 질문과 다른 선택지를 함께 읽는다 · 문장이 같다고 높게 주지 않는다",
         "      반대쪽이어도 같은 기준이면 관련성은 높다 · 한 쌍에 30초~1분 · 서로 상의하지 않는다",

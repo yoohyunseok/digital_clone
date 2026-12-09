@@ -36,5 +36,5 @@ There are no tests or linters. Deps: pandas, numpy, httpx, python-dotenv, networ
 
 - `data/raw/Aing_페르소나_답변.csv` (two synthetic personas) is used **only** in check_persona_projection — never in graph building.
 - `data/raw/Aing_답변_채점용_흔들린답.csv` marks intentionally "shaken" answers; it is grading data. Use it only for the check_persona_projection comparison. Do **not** use it (or the persona definition doc) to choose prompts, weights, or thresholds — that leaks the answer key.
-- `data/labels/label_key.csv` holds Jev/cosine values for the labeling items; labelers must not see it, and the labeling guide must not be revised while looking at it. Guide: `docs/labeling_guide.md`.
+- `data/labels/label_key.csv` holds Jev/cosine values for the labeling items; labelers must not see it, and the labeling guide must not be revised while looking at it. Guide: `docs/labeling_guide.md`. Labels use relevance **0–2** (0 unrelated, 1 slight, 2 clear) + direction (높아짐/낮아짐/판단 불가); for comparison with Jev they can be binarized as 0 vs ≥1, and label 2 roughly corresponds to Jev rel 3–4 (`p_relevant`).
 - Design principles from the team deck: unchosen option ≠ dislike (projection uses only chosen nodes); judgments by Jev, prose by an LLM; don't infer things not in the record.
