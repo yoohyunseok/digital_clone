@@ -152,6 +152,7 @@ def main():
     ap.add_argument("--allow-jev", action="store_true", help="Jev 유료 호출 허용")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     if args.rerank:
         sys.exit("Jev 재순위(C)는 비용 승인 전이라 구현·실행하지 않았다." if args.allow_jev
                  else "Jev 재순위는 유료 호출이다. --allow-jev 가 필요하다 (현재는 승인 전이라 구현되어 있지 않음).")
