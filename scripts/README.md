@@ -20,6 +20,11 @@
 | `check_label_agreement.py` | (새 파일) | 사람 정답 라벨과 Jev 판정 비교: 관련성 AUC·카파, 방향 일치, `opposite`/`opposite_a1`/`support` 비교, 크게 어긋난 쌍 | `label_sheet_<이름>.xlsx`, `label_key.csv` → `data/labels/agreement_report.md`, `agreement_pairs.csv` | 라벨이 모두 끝난 뒤. 라벨러가 늘면 시트 경로를 인자로 준다 |
 | `clone_demo.py` | (새 파일) | 데모: 선택지 점수 = Σ[support − opposite_a1] (고른 노드 기준), 근거 엣지 표시, 근거 부족이면 답하지 않음. `--eval`은 두 페르소나 leave-one-out | `option_edges.csv`, 페르소나 답(또는 `question_id,choice` CSV) → `data/processed/demo/loo_results.csv`, `loo_summary.json`, `loo_summary.md` | 엣지나 공식이 바뀔 때. 흔들린답은 결과를 나눠 보는 데만 쓴다 |
 | `clone_chat_demo.py` | (새 파일) | 레퍼런스형 근거 선택 재현(LLM·Jev 없음): bge-m3 검색 상위 20 + 1홉 확장(엣지 ≥0.2, 최대 50) → Σ[support − opposite_a1], 확신 구간, 근거·반대 근거. `--ask`는 가장 가까운 기존 질문으로 대신 답한다. `--eval`은 A 임베딩만 / B +그래프 / 전체 그래프 비교. `--rerank`(Jev, 유료)는 비용 승인 전이라 막혀 있다 | `embeddings*.npy`, `option_edges.csv`, 페르소나 답 → `data/processed/demo/chat_ablation.csv`, `chat_ablation.md` | 엣지나 기준이 바뀔 때 |
+| `build_profile.py` | (새 파일) | 고른 노드 투영 → 성향 군집(support ≥0.5, Louvain, 크기 ≥3)·긴장(opposite_a1 상위 5%)·미확인. 문장 없음, 모든 항목에 질문 번호 | 답(페르소나/CSV) → `data/processed/profile/<이름>/profile.json` | 답이나 엣지가 바뀔 때 |
+| `write_profile_md.py` | (새 파일) | Gemini가 profile.json만 보고 주장 JSON을 쓰고, 인용 검사(최대 2번 재작성) 후 PROFILE.md 렌더링 | `profile.json` → `PROFILE.md`, `profile_claims.json` | profile.json이 바뀔 때 (Gemini 호출) |
+| `verify_profile_claims.py` | (새 파일) | Jev 주장 검증(supported/overgeneralized). 기본은 비용 추정만, 호출은 `--run --allow-jev` | `profile_claims.json` → `claims_verified.json` | 비용 승인 뒤. 참고용 |
+| `eval_profile.py` | (새 파일) | 5-fold 비교: B / B+프로필(규칙) / B+프로필+Gemini. `--no-llm`은 Gemini 없이 | 페르소나 답 → `data/processed/profile/ablation[_no_llm].{csv,md}`, `folds/` | 공식이 바뀔 때 (Gemini 약 610회) |
+| `gemini_client.py` | (새 파일) | Gemini REST 공통 모듈. 구조화 출력, temperature 0, 응답 캐시 `data/interim/gemini_cache.jsonl` | — | 직접 실행하지 않음 |
 
 "예전 이름"은 2026-11-24 작업 기록과 대화에서 쓰던 이름이다. 파일 안 설명의 "n단계"는 처음 작업 지시의 단계 번호를 가리킨다.
 

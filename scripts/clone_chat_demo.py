@@ -75,7 +75,7 @@ def confidence(scores):
     return "높음" if m >= 1.0 else ("보통" if m >= 0.3 else "낮음")
 
 
-def show(spec, qid, ask, g, emb):
+def show(spec, qid, ask, g, emb, answer=False, llm_pick=False):
     nodes, idx, W, S, A, has = g
     answers = load_answers(spec, nodes)
     query_vec = None
@@ -107,6 +107,58 @@ def show(spec, qid, ask, g, emb):
         print("반대 근거 (예측 선택지를 깎은 답):")
         for c in [c for c in contrib[::-1] if W[p, c] < 0][:3]:
             print(f"  {W[p, c]:+.2f} [{src[c]}] {nodes.node_id[c]}: {nodes.question[c][:36]}… → {nodes.option_text[c]}")
+    if answer:
+        final_answer(spec, ask or nodes.question[opts[0]], opts, cand, pick, confidence(sb), llm_pick, g, qid)
+
+
+ANSWER_SCHEMA = {"type": "object", "properties": {
+    "predicted_choice": {"type": "string", "enum": list("ABCD")},
+    "confidence": {"type": "string", "enum": ["높음", "보통", "낮음"]},
+    "answer": {"type": "string"},
+    "evidence": {"type": "array", "items": {"type": "object", "properties": {"qid": {"type": "string"}, "why": {"type": "string"}},
+                                            "required": ["qid", "why"]}},
+    "counterevidence": {"type": "array", "items": {"type": "object", "properties": {"qid": {"type": "string"}, "why": {"type": "string"}},
+                                                   "required": ["qid", "why"]}},
+    "follow_up": {"type": "string"}},
+    "required": ["predicted_choice", "confidence", "answer", "evidence", "counterevidence", "follow_up"]}
+ANSWER_SYSTEM = ("너는 한 사람의 클론이다. 주어진 PROFILE과 '근거 답' 목록에 있는 내용만 써서, 그 사람이라면 어떻게 답할지 한국어 2~4문장으로 말한다. "
+                 "evidence와 counterevidence에는 근거 답 목록의 질문 번호만 쓴다. 기록에 없는 성격·경험·감정을 지어내지 않는다. "
+                 "follow_up에는 판단이 갈릴 만한 조건을 확인하는 짧은 되묻기 질문 하나를 쓴다.")
+N_ANSWER_EVIDENCE = 10
+
+
+def final_answer(spec, question, opts, cand, pick, conf, llm_pick, g, qid):
+    """Gemini가 PROFILE.md + 근거 10개로 짧은 답을 쓴다. 선택은 그래프 점수(기본) 또는 --llm-pick이면 Gemini."""
+    import json
+    from pathlib import Path
+    from gemini_client import Gemini
+    nodes, idx, W = g[0], g[1], g[2]
+    prof = ROOT / "data/processed/profile" / Path(spec).stem / "PROFILE.md"
+    if not prof.exists():
+        sys.exit(f"{prof} 가 없습니다. build_profile.py → write_profile_md.py 를 먼저 실행하세요.")
+    top = cand[np.argsort(-np.abs(W[np.ix_(opts, cand)]).max(axis=0))[:N_ANSWER_EVIDENCE]]
+    ev_ids = {nodes.qid[c] for c in top}
+    lines = [prof.read_text(encoding="utf-8"), "", "## 근거 답"]
+    lines += [f"- {nodes.qid[c]}: {nodes.question[c][:80]} → 고른 선택: {nodes.option_text[c]}" for c in top]
+    lines += ["", "## 질문", question] + [f"{l}. {nodes.option_text[o]}" for l, o in zip("ABCD", opts)]
+    if not llm_pick and pick:
+        lines += ["", f"선택은 이미 정해졌다: {pick[-1]} (확신 {conf}). predicted_choice와 confidence는 이 값을 그대로 쓰고, 그 이유를 근거 답으로 설명하라."]
+    prompt = "\n".join(lines)
+    gem = Gemini()
+    for _ in range(3):
+        out, _ = gem.json(prompt, ANSWER_SCHEMA, system=ANSWER_SYSTEM)
+        bad = [e["qid"] for e in out["evidence"] + out["counterevidence"] if e["qid"] not in ev_ids]
+        if not bad:
+            break
+        prompt += f"\n\n이전 답이 근거 목록에 없는 번호 {bad}를 인용했다. 목록에 있는 번호만 쓰라."
+    else:
+        sys.exit(f"근거 인용 검사 실패: {bad}")
+    if not llm_pick and pick:
+        out["predicted_choice"], out["confidence"] = pick[-1], conf
+    print(f"\n=== 클론 답변 (Gemini {gem.model}, 선택: {'Gemini' if llm_pick else '그래프 점수'}) ===")
+    if qid in load_answers(spec, nodes):
+        print("※ 이 PROFILE.md는 이 질문의 실제 답까지 포함해 만들어졌다(시연용). 평가는 eval_profile.py의 fold 프로필로 한다.")
+    print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 def evaluate(g, emb):
@@ -150,6 +202,8 @@ def main():
     ap.add_argument("--eval", action="store_true", help="A/B/전체 그래프 비교")
     ap.add_argument("--rerank", action="store_true", help="C: Jev 재순위 (아직 막혀 있음)")
     ap.add_argument("--allow-jev", action="store_true", help="Jev 유료 호출 허용")
+    ap.add_argument("--answer", action="store_true", help="Gemini가 PROFILE.md + 근거로 짧은 답을 쓴다")
+    ap.add_argument("--llm-pick", action="store_true", help="--answer에서 선택도 Gemini가 한다 (기본은 그래프 점수)")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
@@ -160,7 +214,7 @@ def main():
     if args.eval:
         evaluate(g, emb)
     elif args.persona and (args.question or args.ask):
-        show(args.persona, args.question, args.ask, g, emb)
+        show(args.persona, args.question, args.ask, g, emb, args.answer, args.llm_pick)
     else:
         ap.error("--eval 또는 --persona 와 (--question 또는 --ask) 를 주세요")
 
