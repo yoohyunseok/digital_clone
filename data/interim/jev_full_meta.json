@@ -1,0 +1,16 @@
+{
+ "model": "jev-1.13.0",
+ "prompt": "v1",
+ "other_options": true,
+ "stub": false,
+ "n_candidates": 58242,
+ "n_done": 58242,
+ "last_run": {
+  "ok": 33547,
+  "fail": 0,
+  "tokens": 35684176,
+  "seconds": 714,
+  "workers": 8,
+  "finished_utc": "2026-11-24T11:51:01+00:00"
+ }
+}

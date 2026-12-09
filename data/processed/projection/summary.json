@@ -1,0 +1,127 @@
+{
+ "support_threshold": 0.5,
+ "tension_threshold": 0.1978,
+ "tension_rule": "opposite >= p95 of all edges",
+ "personas": {
+  "김도윤": {
+   "projection": {
+    "n_edges": 3824,
+    "mean_support": 0.3191050732217573,
+    "n_support_edges": 898,
+    "n_tension_edges": 92,
+    "random_percentile": {
+     "n_edges": 97.89999999999999,
+     "mean_support": 100.0,
+     "n_support_edges": 100.0,
+     "n_tension_edges": 0.0
+    }
+   },
+   "n_clusters_size>=3": 10,
+   "cluster_sizes": [
+    46,
+    45,
+    43,
+    29,
+    26,
+    26,
+    22,
+    21,
+    14,
+    9
+   ],
+   "n_nodes_without_support_edge": 17,
+   "n_isolated": 12,
+   "n_tension_edges": 92,
+   "shaken_vs_other": {
+    "support_degree": {
+     "shaken_mean": 2.357,
+     "other_mean": 6.164,
+     "p_one_sided": 0.0002,
+     "alternative": "less"
+    },
+    "support_strength": {
+     "shaken_mean": 1.584,
+     "other_mean": 4.291,
+     "p_one_sided": 0.0,
+     "alternative": "less"
+    },
+    "tension_count": {
+     "shaken_mean": 0.714,
+     "other_mean": 0.608,
+     "p_one_sided": 0.3757,
+     "alternative": "greater"
+    },
+    "isolated": {
+     "shaken_mean": 0.071,
+     "other_mean": 0.038,
+     "p_one_sided": 0.4431,
+     "alternative": "greater"
+    }
+   }
+  },
+  "박서연": {
+   "projection": {
+    "n_edges": 3590,
+    "mean_support": 0.2864881894150418,
+    "n_support_edges": 736,
+    "n_tension_edges": 154,
+    "random_percentile": {
+     "n_edges": 28.000000000000004,
+     "mean_support": 98.6,
+     "n_support_edges": 98.6,
+     "n_tension_edges": 5.0
+    }
+   },
+   "n_clusters_size>=3": 12,
+   "cluster_sizes": [
+    36,
+    34,
+    33,
+    31,
+    30,
+    20,
+    19,
+    17,
+    16,
+    16,
+    13,
+    12
+   ],
+   "n_nodes_without_support_edge": 17,
+   "n_isolated": 8,
+   "n_tension_edges": 154,
+   "shaken_vs_other": {
+    "support_degree": {
+     "shaken_mean": 2.733,
+     "other_mean": 5.021,
+     "p_one_sided": 0.0081,
+     "alternative": "less"
+    },
+    "support_strength": {
+     "shaken_mean": 1.853,
+     "other_mean": 3.432,
+     "p_one_sided": 0.0084,
+     "alternative": "less"
+    },
+    "tension_count": {
+     "shaken_mean": 1.733,
+     "other_mean": 0.989,
+     "p_one_sided": 0.0293,
+     "alternative": "greater"
+    },
+    "isolated": {
+     "shaken_mean": 0.133,
+     "other_mean": 0.021,
+     "p_one_sided": 0.0579,
+     "alternative": "greater"
+    }
+   }
+  }
+ },
+ "random_baseline_mean": {
+  "n_edges": 3640.334,
+  "mean_support": 0.269,
+  "n_support_edges": 638.534,
+  "n_tension_edges": 182.733
+ }
+}

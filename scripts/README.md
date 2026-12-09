@@ -1,0 +1,25 @@
+# scripts
+
+`scripts/` 폴더 안에서 실행한다. 각 스크립트는 앞 단계가 남긴 파일을 읽으므로, 실패한 단계부터 다시 돌리면 된다.
+
+- `build_*`: 공통 그래프를 만드는 순서대로 번호가 붙어 있다.
+- `check_*`: 그래프를 검증·분석한다. 그래프 생성에는 영향을 주지 않는다.
+
+| 파일 | 예전 이름 | 하는 일 | 입력 → 출력 | 다시 돌릴 때 |
+|---|---|---|---|---|
+| `jev_client.py` | (같음) | Jev API 호출 공통 모듈. 프롬프트(v0/v1/v2), 재시도, 키가 없을 때 stub | — | 직접 실행하지 않음 |
+| `build_1_nodes.py` | `s2_build_option_nodes.py` | 선택지 노드 1,200개와 노드 문서("질문: … / 선택지: …") 생성 | `data/raw/Aing_최종_질문.csv` → `data/interim/option_nodes.csv` | 질문지가 바뀌었을 때 |
+| `build_2_embed.py` | `s3a_embed.py` | bge-m3로 노드 문서와 선택지 문장을 각각 임베딩 | `option_nodes.csv` → `embeddings.npy`, `embeddings_option.npy`, `embeddings_meta.json` | 노드가 바뀌었거나 임베딩 모델을 바꿀 때 (CPU 몇 분) |
+| `build_3_candidates.py` | `s3b_candidates.py` | 노드마다 비슷한 후보를 뽑아 합치고 중복 제거 (문서 기준 top-50 + 선택지 기준 top-25) | 임베딩 → `candidate_pairs.csv`, `candidates_diagnostics.json` | 임베딩이나 K 값이 바뀌었을 때 |
+| `build_4_jev_run.py` | `s4b_full_run.py` | 후보 쌍 전체를 Jev로 판정 (v1 문구 + 다른 선택지). 끊겨도 이어서 실행됨 | `candidate_pairs.csv` → `jev_full_raw.jsonl`, `jev_full_failures.jsonl`, `jev_full_meta.json` | 후보가 바뀌었거나 실패한 쌍이 있을 때. **API 비용 발생** (전체 약 $2.6) |
+| `build_5_edges.py` | `s5_build_edges.py` | Jev 판정으로 엣지 가중치(support / opposite / mixed / opposite_a1) 계산 | `candidate_pairs.csv`, `jev_full_raw.jsonl` → `data/processed/option_edges.csv` | 4단계 뒤, 또는 가중치 계산식을 바꿀 때 (API 호출 없음) |
+| `check_jev_prompts.py` | `s4a_validation.py` | Jev 프롬프트 검증 배치: 50쌍 × 문구 조건 4개 + 재현성 재호출. 이미 끝난 실험 | `candidate_pairs.csv` → `jev_validation_*.csv/jsonl` | 새 문구를 시험할 때. **API 비용 발생** (1센트 미만) |
+| `check_persona_projection.py` | `s6_projection.py` | 페르소나 선택을 그래프에 투영해 support 군집, 긴장 관계, 흔들린 문항 비교 | `option_edges.csv`, 페르소나 답변, 흔들린답 → `data/processed/projection/` | 엣지가 바뀌었을 때 |
+| `check_label_sheet.py` | `s7_label_sheet.py` | 정답 라벨링용 100쌍 시트와 비교용 키 생성 (가이드: `docs/labeling_guide.md`) | `option_edges.csv` → `data/labels/label_sheet_template.xlsx`, `label_key.csv` | 표본을 다시 뽑을 때. **라벨을 매기기 시작한 뒤에는 다시 돌리지 말 것** |
+
+"예전 이름"은 2026-11-24 작업 기록과 대화에서 쓰던 이름이다. 파일 안 설명의 "n단계"는 처음 작업 지시의 단계 번호를 가리킨다.
+
+## 데이터 사용 규칙
+- 페르소나 답변과 흔들린답 파일은 `check_persona_projection.py`에서만 쓴다. 그래프 생성이나 프롬프트·가중치 선택에 쓰지 않는다.
+- `label_key.csv`는 라벨러에게 주지 않는다.
+- Jev API 키는 `.env`의 `TYPESAFE_API_KEY`에서 읽는다. 키가 없으면 `model="STUB"`인 가짜 응답이 기록되므로 결과의 `model` 값을 확인한다.

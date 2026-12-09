@@ -1,0 +1,40 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project
+
+Team "digital clone" project. Users answer 300 four-option questions; a clone should then judge like that person. This repo currently holds **Phase 2: the shared option graph** — 1,200 nodes (300 questions × 4 options) and Jev-judged edges between them. The graph is common to all users; per-user work only marks which nodes a user chose (never recompute relations per user). Communication with the user is in Korean.
+
+## Pipeline (run from `scripts/`, each step reads the previous step's files)
+
+`build_*` scripts build the graph in order; `check_*` scripts validate/analyze and never feed back into the graph. `scripts/README.md` has the full table (inputs/outputs, when to rerun, and each file's old `sN_` name used in earlier notes).
+
+```
+python build_1_nodes.py           # data/raw/Aing_최종_질문.csv → data/interim/option_nodes.csv (q001_A … q300_D)
+python build_2_embed.py           # bge-m3 embeddings: doc ("질문: … / 선택지: …") and option-text-only
+python build_3_candidates.py      # union of doc top-50 + option top-25 per node, same-question pairs excluded → candidate_pairs.csv (58,242)
+python build_4_jev_run.py --workers 8   # Jev on every candidate pair; resumable, appends to jev_full_raw.jsonl (costs ~$2.6)
+python build_5_edges.py           # → data/processed/option_edges.csv (fails if any candidate lacks a judgment)
+python check_jev_prompts.py       # Jev prompt validation batch (50 pairs × prompt conditions + 10 repeat calls), resumable
+python check_persona_projection.py   # persona projection check → data/processed/projection/
+python check_label_sheet.py       # 100-pair gold-label sheet → data/labels/
+```
+
+There are no tests or linters. Deps: pandas, numpy, httpx, python-dotenv, networkx, openpyxl; build_2_embed also needs torch (CPU) + sentence-transformers. On Windows set `PYTHONIOENCODING=utf-8` for Korean console output. All CSVs are UTF-8 with BOM (`encoding="utf-8-sig"`).
+
+## Architecture notes
+
+- `scripts/jev_client.py` is the only place that talks to TypeSafe Jev (`POST https://api.typesafe.ai/v1/systemone`, model pinned to `jev-1.13.0`). It holds the prompt versions (`RELEVANCE`/`DIRECTION` dicts: v0 = presentation wording, v1 = descriptive levels, v2 = "same judgment axis" — rejected), `build_payload`, `edge_weights`, retry/backoff (429/529/5xx, honors `retry-after`), and a **stub mode** that returns same-shape fake answers with `model="STUB"` when no key is present. Key comes from `TYPESAFE_API_KEY` or `.env` (gitignored); never write it anywhere.
+- Production edges use **v1 + `other_options`** (the other three options of each question are included in `state`). Weights: `p_relevant = P(rel=3)+P(rel=4)`; `support/opposite/mixed = p_relevant × P(SAME/OPPOSITE/MIXED)`.
+- `opposite_a1 = P(rel≥2) × P(OPPOSITE)` is an **experimental** column: v1 relevance under-scores opposite-direction pairs (OPPOSITE pairs mean p_relevant 0.21 vs SAME 0.45), so `opposite` is tiny. Which column to use is to be decided with the gold labels, not yet settled.
+- Jev is **not deterministic** (same payload → probabilities differ by up to ~0.1); a pinned version does not reproduce the same graph.
+- Resumability: build_4_jev_run / check_jev_prompts skip pairs already present in their `.jsonl`; build_4 writes unrecoverable failures to `jev_full_failures.jsonl` and a rerun retries them. Don't run build_4 on two machines at once (the folder is OneDrive-synced).
+- Embedding model is pinned by HF commit in `embeddings_meta.json`; build_3_candidates asserts node order matches it.
+
+## Data-use rules (important)
+
+- `data/raw/Aing_페르소나_답변.csv` (two synthetic personas) is used **only** in check_persona_projection — never in graph building.
+- `data/raw/Aing_답변_채점용_흔들린답.csv` marks intentionally "shaken" answers; it is grading data. Use it only for the check_persona_projection comparison. Do **not** use it (or the persona definition doc) to choose prompts, weights, or thresholds — that leaks the answer key.
+- `data/labels/label_key.csv` holds Jev/cosine values for the labeling items; labelers must not see it, and the labeling guide must not be revised while looking at it. Guide: `docs/labeling_guide.md`.
+- Design principles from the team deck: unchosen option ≠ dislike (projection uses only chosen nodes); judgments by Jev, prose by an LLM; don't infer things not in the record.

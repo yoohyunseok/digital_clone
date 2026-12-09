@@ -1,0 +1,101 @@
+{
+ "embedding_model": "BAAI/bge-m3@5617a9f61b028005a4858fdac845db406aefb181",
+ "k_doc": 50,
+ "k_option": 25,
+ "n_nodes": 1200,
+ "n_candidate_pairs": 58242,
+ "by_source": {
+  "doc": 35269,
+  "option": 14169,
+  "both": 8804
+ },
+ "cosine_doc": {
+  "same_question_mean": 0.8812,
+  "cross_question_mean": 0.5143
+ },
+ "cosine_option": {
+  "same_question_mean": 0.6212,
+  "cross_question_mean": 0.5173
+ },
+ "candidate_cosine_doc": {
+  "5": 0.519,
+  "25": 0.5804,
+  "50": 0.6186,
+  "75": 0.651,
+  "95": 0.6984
+ },
+ "same_category_share": 0.2254,
+ "same_category_share_by_source": {
+  "both": 0.2634,
+  "doc": 0.2697,
+  "option": 0.0917
+ },
+ "question_pairs_with_candidates": 17303,
+ "combos_per_question_pair": {
+  "1": 7794,
+  "2": 3090,
+  "3": 1611,
+  "4": 1063,
+  "5": 659,
+  "6": 507,
+  "7": 410,
+  "8": 307,
+  "9": 268,
+  "10": 242,
+  "11": 211,
+  "12": 227,
+  "13": 178,
+  "14": 142,
+  "15": 163,
+  "16": 431
+ },
+ "candidate_degree": {
+  "5": 66.0,
+  "25": 74.0,
+  "50": 87.0,
+  "75": 107.0,
+  "95": 169.05
+ },
+ "same_option_text_pairs": [
+  {
+   "text": "제안을 받아들인다.",
+   "left": "q040_C",
+   "right": "q261_C",
+   "cosine": 0.712745,
+   "cosine_option": 1.0,
+   "source": "both"
+  },
+  {
+   "text": "모두 똑같이 나눈다.",
+   "left": "q045_B",
+   "right": "q199_A",
+   "cosine": 0.740159,
+   "cosine_option": 1.0,
+   "source": "both"
+  },
+  {
+   "text": "부모님께 알린다.",
+   "left": "q059_D",
+   "right": "q245_D",
+   "cosine": 0.75034,
+   "cosine_option": 1.0,
+   "source": "both"
+  },
+  {
+   "text": "가벼운 운동을 한다.",
+   "left": "q106_C",
+   "right": "q298_C",
+   "cosine": 0.769648,
+   "cosine_option": 1.0,
+   "source": "both"
+  },
+  {
+   "text": "좋아하는 취미에 몰입한다.",
+   "left": "q165_C",
+   "right": "q174_B",
+   "cosine": 0.830142,
+   "cosine_option": 1.0,
+   "source": "both"
+  }
+ ]
+}
