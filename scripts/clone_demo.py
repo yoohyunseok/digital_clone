@@ -2,7 +2,8 @@
 
 점수: 대상 질문의 선택지 o마다  Σ_c [support(c,o) − opposite_a1(c,o)]  (c = 그 사람이 다른 질문에서 고른 노드)
   - 엣지는 option_edges.csv의 쌍(left < right, 방향 없음)을 그대로 쓴다. 엣지가 없으면 0.
-  - opposite_a1을 쓰는 이유: data/labels/agreement_report.md (사람 '낮아짐' 검출 AUC 0.74 대 opposite 0.65).
+  - opposite_a1을 쓰는 이유: 처음엔 예비 라벨(agreement_report.md, 낮아짐 AUC 0.74 대 0.65)로 골랐다. 데모 성능으로는
+    opposite와 차이가 잡음 수준이라(check_opposite_choice.py) 잠정적으로 그대로 둔다.
   - 고른 노드만 쓴다(미선택 ≠ 비선호). 같은 질문끼리는 엣지가 없으므로 대상 질문의 답은 자동으로 빠진다.
   - 네 선택지 모두 엣지가 없거나 1·2위 점수가 같으면 "근거 부족"으로 답하지 않는다.
 공식은 고정이다. 페르소나·흔들린답으로 조정하지 않는다(흔들린답은 평가 결과를 나눠 보는 데만 쓴다).

@@ -130,6 +130,7 @@ def main():
     d["jev_dir"] = d[["dir_SAME", "dir_OPPOSITE", "dir_MIXED"]].idxmax(axis=1).str.replace("dir_", "")
 
     md = ["# 정답 라벨 ↔ Jev 비교", "",
+          '> **예비 라벨 (2026-12-10):** 라벨러 1명이 가이드 기준을 충분히 익히기 전에 매겼고, 라벨러 본인이 기준이 흔들렸다고 판단했다. 신뢰도가 낮으므로 아래 Jev 일치 수치는 참고용이다. 반대 엣지 선택은 데모 성능으로 다시 확인했다(`data/processed/demo/opposite_choice.md`).', "",
           f"라벨: `{SHEET.name}` (라벨러 1명). 사람 관련성 분포 {d.human_rel.value_counts().sort_index().to_dict()}, "
           f"방향 분포 {d.human_dir.value_counts().to_dict()}.",
           "파일럿 P01–P20은 가이드 2절 문장(넓은 성향이 아니라 가르는 기준을 본다)을 넣기 전에 매겼다. 그래서 본 라벨 80쌍만 따로도 본다.",

@@ -1,0 +1,1801 @@
+﻿persona,qid,method,actual,top1,top2
+김도윤,q001,support − opposite,q001_B,True,True
+김도윤,q001,support − opposite_a1,q001_B,True,True
+김도윤,q001,support만,q001_B,True,True
+김도윤,q002,support − opposite,q002_C,False,True
+김도윤,q002,support − opposite_a1,q002_C,False,True
+김도윤,q002,support만,q002_C,False,True
+김도윤,q003,support − opposite,q003_D,True,True
+김도윤,q003,support − opposite_a1,q003_D,True,True
+김도윤,q003,support만,q003_D,True,True
+김도윤,q004,support − opposite,q004_C,True,True
+김도윤,q004,support − opposite_a1,q004_C,True,True
+김도윤,q004,support만,q004_C,True,True
+김도윤,q005,support − opposite,q005_C,False,True
+김도윤,q005,support − opposite_a1,q005_C,False,True
+김도윤,q005,support만,q005_C,True,True
+김도윤,q006,support − opposite,q006_D,True,True
+김도윤,q006,support − opposite_a1,q006_D,True,True
+김도윤,q006,support만,q006_D,True,True
+김도윤,q007,support − opposite,q007_C,False,True
+김도윤,q007,support − opposite_a1,q007_C,False,False
+김도윤,q007,support만,q007_C,False,False
+김도윤,q008,support − opposite,q008_D,False,True
+김도윤,q008,support − opposite_a1,q008_D,False,True
+김도윤,q008,support만,q008_D,False,True
+김도윤,q009,support − opposite,q009_B,False,True
+김도윤,q009,support − opposite_a1,q009_B,False,True
+김도윤,q009,support만,q009_B,False,False
+김도윤,q010,support − opposite,q010_A,True,True
+김도윤,q010,support − opposite_a1,q010_A,True,True
+김도윤,q010,support만,q010_A,True,True
+김도윤,q011,support − opposite,q011_A,False,False
+김도윤,q011,support − opposite_a1,q011_A,False,False
+김도윤,q011,support만,q011_A,False,False
+김도윤,q012,support − opposite,q012_D,False,False
+김도윤,q012,support − opposite_a1,q012_D,False,False
+김도윤,q012,support만,q012_D,False,False
+김도윤,q013,support − opposite,q013_D,False,False
+김도윤,q013,support − opposite_a1,q013_D,False,False
+김도윤,q013,support만,q013_D,False,False
+김도윤,q014,support − opposite,q014_A,False,True
+김도윤,q014,support − opposite_a1,q014_A,False,True
+김도윤,q014,support만,q014_A,False,False
+김도윤,q015,support − opposite,q015_D,True,True
+김도윤,q015,support − opposite_a1,q015_D,True,True
+김도윤,q015,support만,q015_D,True,True
+김도윤,q016,support − opposite,q016_C,True,True
+김도윤,q016,support − opposite_a1,q016_C,True,True
+김도윤,q016,support만,q016_C,True,True
+김도윤,q017,support − opposite,q017_A,False,False
+김도윤,q017,support − opposite_a1,q017_A,False,False
+김도윤,q017,support만,q017_A,False,False
+김도윤,q018,support − opposite,q018_A,False,True
+김도윤,q018,support − opposite_a1,q018_A,False,True
+김도윤,q018,support만,q018_A,False,True
+김도윤,q019,support − opposite,q019_B,False,True
+김도윤,q019,support − opposite_a1,q019_B,False,True
+김도윤,q019,support만,q019_B,False,True
+김도윤,q020,support − opposite,q020_D,False,False
+김도윤,q020,support − opposite_a1,q020_D,False,False
+김도윤,q020,support만,q020_D,False,False
+김도윤,q021,support − opposite,q021_A,False,False
+김도윤,q021,support − opposite_a1,q021_A,False,False
+김도윤,q021,support만,q021_A,False,False
+김도윤,q022,support − opposite,q022_B,True,True
+김도윤,q022,support − opposite_a1,q022_B,True,True
+김도윤,q022,support만,q022_B,True,True
+김도윤,q023,support − opposite,q023_A,True,True
+김도윤,q023,support − opposite_a1,q023_A,True,True
+김도윤,q023,support만,q023_A,True,True
+김도윤,q024,support − opposite,q024_D,True,True
+김도윤,q024,support − opposite_a1,q024_D,True,True
+김도윤,q024,support만,q024_D,True,True
+김도윤,q025,support − opposite,q025_D,True,True
+김도윤,q025,support − opposite_a1,q025_D,True,True
+김도윤,q025,support만,q025_D,True,True
+김도윤,q026,support − opposite,q026_A,True,True
+김도윤,q026,support − opposite_a1,q026_A,True,True
+김도윤,q026,support만,q026_A,True,True
+김도윤,q027,support − opposite,q027_B,True,True
+김도윤,q027,support − opposite_a1,q027_B,True,True
+김도윤,q027,support만,q027_B,True,True
+김도윤,q028,support − opposite,q028_B,True,True
+김도윤,q028,support − opposite_a1,q028_B,True,True
+김도윤,q028,support만,q028_B,True,True
+김도윤,q029,support − opposite,q029_C,True,True
+김도윤,q029,support − opposite_a1,q029_C,False,False
+김도윤,q029,support만,q029_C,True,True
+김도윤,q030,support − opposite,q030_B,False,False
+김도윤,q030,support − opposite_a1,q030_B,False,False
+김도윤,q030,support만,q030_B,False,False
+김도윤,q031,support − opposite,q031_C,True,True
+김도윤,q031,support − opposite_a1,q031_C,True,True
+김도윤,q031,support만,q031_C,True,True
+김도윤,q032,support − opposite,q032_A,False,False
+김도윤,q032,support − opposite_a1,q032_A,False,True
+김도윤,q032,support만,q032_A,False,False
+김도윤,q033,support − opposite,q033_B,True,True
+김도윤,q033,support − opposite_a1,q033_B,True,True
+김도윤,q033,support만,q033_B,False,True
+김도윤,q034,support − opposite,q034_A,True,True
+김도윤,q034,support − opposite_a1,q034_A,True,True
+김도윤,q034,support만,q034_A,True,True
+김도윤,q035,support − opposite,q035_C,False,False
+김도윤,q035,support − opposite_a1,q035_C,False,False
+김도윤,q035,support만,q035_C,False,False
+김도윤,q036,support − opposite,q036_B,False,True
+김도윤,q036,support − opposite_a1,q036_B,False,True
+김도윤,q036,support만,q036_B,False,True
+김도윤,q037,support − opposite,q037_C,True,True
+김도윤,q037,support − opposite_a1,q037_C,True,True
+김도윤,q037,support만,q037_C,False,True
+김도윤,q038,support − opposite,q038_C,True,True
+김도윤,q038,support − opposite_a1,q038_C,True,True
+김도윤,q038,support만,q038_C,True,True
+김도윤,q039,support − opposite,q039_A,True,True
+김도윤,q039,support − opposite_a1,q039_A,True,True
+김도윤,q039,support만,q039_A,True,True
+김도윤,q040,support − opposite,q040_B,False,True
+김도윤,q040,support − opposite_a1,q040_B,False,True
+김도윤,q040,support만,q040_B,False,True
+김도윤,q041,support − opposite,q041_C,False,False
+김도윤,q041,support − opposite_a1,q041_C,False,False
+김도윤,q041,support만,q041_C,False,False
+김도윤,q042,support − opposite,q042_A,False,False
+김도윤,q042,support − opposite_a1,q042_A,False,False
+김도윤,q042,support만,q042_A,False,False
+김도윤,q043,support − opposite,q043_B,True,True
+김도윤,q043,support − opposite_a1,q043_B,False,True
+김도윤,q043,support만,q043_B,True,True
+김도윤,q044,support − opposite,q044_A,False,True
+김도윤,q044,support − opposite_a1,q044_A,False,True
+김도윤,q044,support만,q044_A,False,True
+김도윤,q045,support − opposite,q045_A,True,True
+김도윤,q045,support − opposite_a1,q045_A,True,True
+김도윤,q045,support만,q045_A,True,True
+김도윤,q046,support − opposite,q046_B,True,True
+김도윤,q046,support − opposite_a1,q046_B,True,True
+김도윤,q046,support만,q046_B,True,True
+김도윤,q047,support − opposite,q047_C,False,False
+김도윤,q047,support − opposite_a1,q047_C,False,False
+김도윤,q047,support만,q047_C,False,False
+김도윤,q048,support − opposite,q048_A,True,True
+김도윤,q048,support − opposite_a1,q048_A,True,True
+김도윤,q048,support만,q048_A,True,True
+김도윤,q049,support − opposite,q049_A,True,True
+김도윤,q049,support − opposite_a1,q049_A,True,True
+김도윤,q049,support만,q049_A,True,True
+김도윤,q050,support − opposite,q050_A,True,True
+김도윤,q050,support − opposite_a1,q050_A,True,True
+김도윤,q050,support만,q050_A,True,True
+김도윤,q051,support − opposite,q051_A,False,False
+김도윤,q051,support − opposite_a1,q051_A,False,False
+김도윤,q051,support만,q051_A,False,False
+김도윤,q052,support − opposite,q052_C,True,True
+김도윤,q052,support − opposite_a1,q052_C,True,True
+김도윤,q052,support만,q052_C,True,True
+김도윤,q053,support − opposite,q053_C,True,True
+김도윤,q053,support − opposite_a1,q053_C,True,True
+김도윤,q053,support만,q053_C,True,True
+김도윤,q054,support − opposite,q054_D,False,True
+김도윤,q054,support − opposite_a1,q054_D,False,True
+김도윤,q054,support만,q054_D,False,True
+김도윤,q055,support − opposite,q055_A,True,True
+김도윤,q055,support − opposite_a1,q055_A,True,True
+김도윤,q055,support만,q055_A,False,True
+김도윤,q056,support − opposite,q056_A,True,True
+김도윤,q056,support − opposite_a1,q056_A,True,True
+김도윤,q056,support만,q056_A,True,True
+김도윤,q057,support − opposite,q057_B,False,False
+김도윤,q057,support − opposite_a1,q057_B,False,True
+김도윤,q057,support만,q057_B,False,False
+김도윤,q058,support − opposite,q058_A,True,True
+김도윤,q058,support − opposite_a1,q058_A,True,True
+김도윤,q058,support만,q058_A,True,True
+김도윤,q059,support − opposite,q059_A,True,True
+김도윤,q059,support − opposite_a1,q059_A,True,True
+김도윤,q059,support만,q059_A,True,True
+김도윤,q060,support − opposite,q060_A,False,False
+김도윤,q060,support − opposite_a1,q060_A,False,True
+김도윤,q060,support만,q060_A,False,False
+김도윤,q061,support − opposite,q061_C,True,True
+김도윤,q061,support − opposite_a1,q061_C,True,True
+김도윤,q061,support만,q061_C,True,True
+김도윤,q062,support − opposite,q062_A,False,False
+김도윤,q062,support − opposite_a1,q062_A,False,False
+김도윤,q062,support만,q062_A,False,False
+김도윤,q063,support − opposite,q063_B,True,True
+김도윤,q063,support − opposite_a1,q063_B,True,True
+김도윤,q063,support만,q063_B,True,True
+김도윤,q064,support − opposite,q064_C,True,True
+김도윤,q064,support − opposite_a1,q064_C,True,True
+김도윤,q064,support만,q064_C,True,True
+김도윤,q065,support − opposite,q065_C,True,True
+김도윤,q065,support − opposite_a1,q065_C,True,True
+김도윤,q065,support만,q065_C,True,True
+김도윤,q066,support − opposite,q066_B,False,False
+김도윤,q066,support − opposite_a1,q066_B,False,True
+김도윤,q066,support만,q066_B,False,False
+김도윤,q067,support − opposite,q067_C,False,False
+김도윤,q067,support − opposite_a1,q067_C,False,False
+김도윤,q067,support만,q067_C,False,False
+김도윤,q068,support − opposite,q068_B,False,True
+김도윤,q068,support − opposite_a1,q068_B,False,True
+김도윤,q068,support만,q068_B,False,True
+김도윤,q069,support − opposite,q069_C,False,True
+김도윤,q069,support − opposite_a1,q069_C,True,True
+김도윤,q069,support만,q069_C,False,True
+김도윤,q070,support − opposite,q070_C,True,True
+김도윤,q070,support − opposite_a1,q070_C,True,True
+김도윤,q070,support만,q070_C,False,True
+김도윤,q071,support − opposite,q071_D,True,True
+김도윤,q071,support − opposite_a1,q071_D,True,True
+김도윤,q071,support만,q071_D,True,True
+김도윤,q072,support − opposite,q072_B,False,True
+김도윤,q072,support − opposite_a1,q072_B,True,True
+김도윤,q072,support만,q072_B,False,True
+김도윤,q073,support − opposite,q073_A,False,False
+김도윤,q073,support − opposite_a1,q073_A,False,False
+김도윤,q073,support만,q073_A,False,False
+김도윤,q074,support − opposite,q074_B,False,False
+김도윤,q074,support − opposite_a1,q074_B,False,False
+김도윤,q074,support만,q074_B,False,False
+김도윤,q075,support − opposite,q075_C,True,True
+김도윤,q075,support − opposite_a1,q075_C,True,True
+김도윤,q075,support만,q075_C,True,True
+김도윤,q076,support − opposite,q076_C,False,True
+김도윤,q076,support − opposite_a1,q076_C,False,True
+김도윤,q076,support만,q076_C,True,True
+김도윤,q077,support − opposite,q077_D,False,False
+김도윤,q077,support − opposite_a1,q077_D,False,False
+김도윤,q077,support만,q077_D,False,False
+김도윤,q078,support − opposite,q078_A,False,False
+김도윤,q078,support − opposite_a1,q078_A,False,False
+김도윤,q078,support만,q078_A,False,False
+김도윤,q079,support − opposite,q079_A,False,False
+김도윤,q079,support − opposite_a1,q079_A,False,False
+김도윤,q079,support만,q079_A,True,True
+김도윤,q080,support − opposite,q080_D,False,True
+김도윤,q080,support − opposite_a1,q080_D,False,True
+김도윤,q080,support만,q080_D,False,True
+김도윤,q081,support − opposite,q081_C,False,True
+김도윤,q081,support − opposite_a1,q081_C,False,True
+김도윤,q081,support만,q081_C,False,True
+김도윤,q082,support − opposite,q082_A,True,True
+김도윤,q082,support − opposite_a1,q082_A,True,True
+김도윤,q082,support만,q082_A,True,True
+김도윤,q083,support − opposite,q083_B,True,True
+김도윤,q083,support − opposite_a1,q083_B,True,True
+김도윤,q083,support만,q083_B,True,True
+김도윤,q084,support − opposite,q084_A,True,True
+김도윤,q084,support − opposite_a1,q084_A,True,True
+김도윤,q084,support만,q084_A,True,True
+김도윤,q085,support − opposite,q085_D,False,True
+김도윤,q085,support − opposite_a1,q085_D,True,True
+김도윤,q085,support만,q085_D,False,True
+김도윤,q086,support − opposite,q086_B,False,False
+김도윤,q086,support − opposite_a1,q086_B,False,False
+김도윤,q086,support만,q086_B,False,True
+김도윤,q087,support − opposite,q087_C,False,True
+김도윤,q087,support − opposite_a1,q087_C,False,True
+김도윤,q087,support만,q087_C,False,True
+김도윤,q088,support − opposite,q088_C,False,False
+김도윤,q088,support − opposite_a1,q088_C,False,False
+김도윤,q088,support만,q088_C,False,False
+김도윤,q089,support − opposite,q089_C,False,False
+김도윤,q089,support − opposite_a1,q089_C,False,False
+김도윤,q089,support만,q089_C,False,False
+김도윤,q090,support − opposite,q090_B,True,True
+김도윤,q090,support − opposite_a1,q090_B,True,True
+김도윤,q090,support만,q090_B,True,True
+김도윤,q091,support − opposite,q091_B,False,False
+김도윤,q091,support − opposite_a1,q091_B,False,False
+김도윤,q091,support만,q091_B,False,False
+김도윤,q092,support − opposite,q092_C,True,True
+김도윤,q092,support − opposite_a1,q092_C,True,True
+김도윤,q092,support만,q092_C,True,True
+김도윤,q093,support − opposite,q093_C,True,True
+김도윤,q093,support − opposite_a1,q093_C,True,True
+김도윤,q093,support만,q093_C,True,True
+김도윤,q094,support − opposite,q094_C,True,True
+김도윤,q094,support − opposite_a1,q094_C,True,True
+김도윤,q094,support만,q094_C,True,True
+김도윤,q095,support − opposite,q095_B,False,False
+김도윤,q095,support − opposite_a1,q095_B,False,False
+김도윤,q095,support만,q095_B,False,False
+김도윤,q096,support − opposite,q096_D,False,False
+김도윤,q096,support − opposite_a1,q096_D,False,False
+김도윤,q096,support만,q096_D,False,False
+김도윤,q097,support − opposite,q097_B,True,True
+김도윤,q097,support − opposite_a1,q097_B,True,True
+김도윤,q097,support만,q097_B,True,True
+김도윤,q098,support − opposite,q098_B,False,False
+김도윤,q098,support − opposite_a1,q098_B,False,True
+김도윤,q098,support만,q098_B,False,False
+김도윤,q099,support − opposite,q099_A,False,False
+김도윤,q099,support − opposite_a1,q099_A,False,False
+김도윤,q099,support만,q099_A,False,False
+김도윤,q100,support − opposite,q100_B,False,False
+김도윤,q100,support − opposite_a1,q100_B,False,False
+김도윤,q100,support만,q100_B,False,False
+김도윤,q101,support − opposite,q101_B,True,True
+김도윤,q101,support − opposite_a1,q101_B,True,True
+김도윤,q101,support만,q101_B,True,True
+김도윤,q102,support − opposite,q102_C,False,True
+김도윤,q102,support − opposite_a1,q102_C,False,True
+김도윤,q102,support만,q102_C,False,False
+김도윤,q103,support − opposite,q103_A,True,True
+김도윤,q103,support − opposite_a1,q103_A,True,True
+김도윤,q103,support만,q103_A,True,True
+김도윤,q104,support − opposite,q104_A,False,False
+김도윤,q104,support − opposite_a1,q104_A,False,False
+김도윤,q104,support만,q104_A,False,False
+김도윤,q105,support − opposite,q105_A,True,True
+김도윤,q105,support − opposite_a1,q105_A,True,True
+김도윤,q105,support만,q105_A,True,True
+김도윤,q106,support − opposite,q106_B,True,True
+김도윤,q106,support − opposite_a1,q106_B,True,True
+김도윤,q106,support만,q106_B,True,True
+김도윤,q107,support − opposite,q107_B,True,True
+김도윤,q107,support − opposite_a1,q107_B,True,True
+김도윤,q107,support만,q107_B,True,True
+김도윤,q108,support − opposite,q108_A,True,True
+김도윤,q108,support − opposite_a1,q108_A,True,True
+김도윤,q108,support만,q108_A,True,True
+김도윤,q109,support − opposite,q109_B,True,True
+김도윤,q109,support − opposite_a1,q109_B,False,True
+김도윤,q109,support만,q109_B,False,True
+김도윤,q110,support − opposite,q110_A,True,True
+김도윤,q110,support − opposite_a1,q110_A,True,True
+김도윤,q110,support만,q110_A,True,True
+김도윤,q111,support − opposite,q111_D,False,False
+김도윤,q111,support − opposite_a1,q111_D,False,False
+김도윤,q111,support만,q111_D,False,False
+김도윤,q112,support − opposite,q112_B,True,True
+김도윤,q112,support − opposite_a1,q112_B,True,True
+김도윤,q112,support만,q112_B,True,True
+김도윤,q113,support − opposite,q113_A,False,False
+김도윤,q113,support − opposite_a1,q113_A,False,False
+김도윤,q113,support만,q113_A,False,False
+김도윤,q114,support − opposite,q114_C,True,True
+김도윤,q114,support − opposite_a1,q114_C,True,True
+김도윤,q114,support만,q114_C,True,True
+김도윤,q115,support − opposite,q115_C,True,True
+김도윤,q115,support − opposite_a1,q115_C,True,True
+김도윤,q115,support만,q115_C,True,True
+김도윤,q116,support − opposite,q116_D,True,True
+김도윤,q116,support − opposite_a1,q116_D,True,True
+김도윤,q116,support만,q116_D,False,True
+김도윤,q117,support − opposite,q117_B,True,True
+김도윤,q117,support − opposite_a1,q117_B,True,True
+김도윤,q117,support만,q117_B,True,True
+김도윤,q118,support − opposite,q118_C,True,True
+김도윤,q118,support − opposite_a1,q118_C,True,True
+김도윤,q118,support만,q118_C,False,True
+김도윤,q119,support − opposite,q119_B,True,True
+김도윤,q119,support − opposite_a1,q119_B,True,True
+김도윤,q119,support만,q119_B,True,True
+김도윤,q120,support − opposite,q120_A,False,False
+김도윤,q120,support − opposite_a1,q120_A,False,False
+김도윤,q120,support만,q120_A,False,False
+김도윤,q121,support − opposite,q121_B,False,False
+김도윤,q121,support − opposite_a1,q121_B,False,True
+김도윤,q121,support만,q121_B,False,False
+김도윤,q122,support − opposite,q122_B,True,True
+김도윤,q122,support − opposite_a1,q122_B,True,True
+김도윤,q122,support만,q122_B,False,True
+김도윤,q123,support − opposite,q123_D,False,True
+김도윤,q123,support − opposite_a1,q123_D,False,True
+김도윤,q123,support만,q123_D,False,True
+김도윤,q124,support − opposite,q124_A,False,False
+김도윤,q124,support − opposite_a1,q124_A,False,False
+김도윤,q124,support만,q124_A,False,False
+김도윤,q125,support − opposite,q125_C,False,True
+김도윤,q125,support − opposite_a1,q125_C,True,True
+김도윤,q125,support만,q125_C,False,True
+김도윤,q126,support − opposite,q126_B,False,False
+김도윤,q126,support − opposite_a1,q126_B,False,False
+김도윤,q126,support만,q126_B,False,False
+김도윤,q127,support − opposite,q127_B,False,False
+김도윤,q127,support − opposite_a1,q127_B,False,False
+김도윤,q127,support만,q127_B,False,False
+김도윤,q128,support − opposite,q128_B,True,True
+김도윤,q128,support − opposite_a1,q128_B,True,True
+김도윤,q128,support만,q128_B,True,True
+김도윤,q129,support − opposite,q129_D,True,True
+김도윤,q129,support − opposite_a1,q129_D,True,True
+김도윤,q129,support만,q129_D,True,True
+김도윤,q130,support − opposite,q130_B,True,True
+김도윤,q130,support − opposite_a1,q130_B,True,True
+김도윤,q130,support만,q130_B,False,False
+김도윤,q131,support − opposite,q131_A,False,True
+김도윤,q131,support − opposite_a1,q131_A,False,True
+김도윤,q131,support만,q131_A,False,True
+김도윤,q132,support − opposite,q132_D,False,False
+김도윤,q132,support − opposite_a1,q132_D,False,False
+김도윤,q132,support만,q132_D,False,False
+김도윤,q133,support − opposite,q133_A,False,False
+김도윤,q133,support − opposite_a1,q133_A,False,False
+김도윤,q133,support만,q133_A,False,False
+김도윤,q134,support − opposite,q134_A,False,True
+김도윤,q134,support − opposite_a1,q134_A,False,True
+김도윤,q134,support만,q134_A,False,True
+김도윤,q135,support − opposite,q135_B,True,True
+김도윤,q135,support − opposite_a1,q135_B,True,True
+김도윤,q135,support만,q135_B,True,True
+김도윤,q136,support − opposite,q136_B,False,True
+김도윤,q136,support − opposite_a1,q136_B,False,True
+김도윤,q136,support만,q136_B,False,True
+김도윤,q137,support − opposite,q137_C,False,True
+김도윤,q137,support − opposite_a1,q137_C,False,True
+김도윤,q137,support만,q137_C,False,True
+김도윤,q138,support − opposite,q138_B,True,True
+김도윤,q138,support − opposite_a1,q138_B,True,True
+김도윤,q138,support만,q138_B,False,True
+김도윤,q139,support − opposite,q139_C,False,True
+김도윤,q139,support − opposite_a1,q139_C,False,True
+김도윤,q139,support만,q139_C,False,True
+김도윤,q140,support − opposite,q140_B,True,True
+김도윤,q140,support − opposite_a1,q140_B,True,True
+김도윤,q140,support만,q140_B,True,True
+김도윤,q141,support − opposite,q141_B,False,False
+김도윤,q141,support − opposite_a1,q141_B,False,False
+김도윤,q141,support만,q141_B,False,True
+김도윤,q142,support − opposite,q142_C,False,False
+김도윤,q142,support − opposite_a1,q142_C,False,True
+김도윤,q142,support만,q142_C,True,True
+김도윤,q143,support − opposite,q143_B,False,True
+김도윤,q143,support − opposite_a1,q143_B,False,True
+김도윤,q143,support만,q143_B,True,True
+김도윤,q144,support − opposite,q144_C,False,True
+김도윤,q144,support − opposite_a1,q144_C,False,True
+김도윤,q144,support만,q144_C,False,True
+김도윤,q145,support − opposite,q145_D,True,True
+김도윤,q145,support − opposite_a1,q145_D,True,True
+김도윤,q145,support만,q145_D,True,True
+김도윤,q146,support − opposite,q146_C,True,True
+김도윤,q146,support − opposite_a1,q146_C,True,True
+김도윤,q146,support만,q146_C,True,True
+김도윤,q147,support − opposite,q147_D,True,True
+김도윤,q147,support − opposite_a1,q147_D,True,True
+김도윤,q147,support만,q147_D,True,True
+김도윤,q148,support − opposite,q148_A,True,True
+김도윤,q148,support − opposite_a1,q148_A,True,True
+김도윤,q148,support만,q148_A,True,True
+김도윤,q149,support − opposite,q149_C,False,True
+김도윤,q149,support − opposite_a1,q149_C,False,True
+김도윤,q149,support만,q149_C,False,True
+김도윤,q150,support − opposite,q150_B,True,True
+김도윤,q150,support − opposite_a1,q150_B,True,True
+김도윤,q150,support만,q150_B,True,True
+김도윤,q151,support − opposite,q151_C,False,True
+김도윤,q151,support − opposite_a1,q151_C,False,True
+김도윤,q151,support만,q151_C,False,True
+김도윤,q152,support − opposite,q152_A,True,True
+김도윤,q152,support − opposite_a1,q152_A,True,True
+김도윤,q152,support만,q152_A,False,True
+김도윤,q153,support − opposite,q153_A,True,True
+김도윤,q153,support − opposite_a1,q153_A,True,True
+김도윤,q153,support만,q153_A,True,True
+김도윤,q154,support − opposite,q154_D,False,True
+김도윤,q154,support − opposite_a1,q154_D,False,True
+김도윤,q154,support만,q154_D,False,True
+김도윤,q155,support − opposite,q155_D,True,True
+김도윤,q155,support − opposite_a1,q155_D,True,True
+김도윤,q155,support만,q155_D,True,True
+김도윤,q156,support − opposite,q156_A,False,True
+김도윤,q156,support − opposite_a1,q156_A,False,True
+김도윤,q156,support만,q156_A,False,False
+김도윤,q157,support − opposite,q157_B,True,True
+김도윤,q157,support − opposite_a1,q157_B,True,True
+김도윤,q157,support만,q157_B,True,True
+김도윤,q158,support − opposite,q158_A,False,True
+김도윤,q158,support − opposite_a1,q158_A,False,True
+김도윤,q158,support만,q158_A,False,True
+김도윤,q159,support − opposite,q159_D,False,True
+김도윤,q159,support − opposite_a1,q159_D,False,True
+김도윤,q159,support만,q159_D,False,True
+김도윤,q160,support − opposite,q160_B,False,True
+김도윤,q160,support − opposite_a1,q160_B,False,True
+김도윤,q160,support만,q160_B,False,True
+김도윤,q161,support − opposite,q161_B,False,False
+김도윤,q161,support − opposite_a1,q161_B,False,False
+김도윤,q161,support만,q161_B,False,False
+김도윤,q162,support − opposite,q162_A,True,True
+김도윤,q162,support − opposite_a1,q162_A,True,True
+김도윤,q162,support만,q162_A,True,True
+김도윤,q163,support − opposite,q163_B,True,True
+김도윤,q163,support − opposite_a1,q163_B,True,True
+김도윤,q163,support만,q163_B,True,True
+김도윤,q164,support − opposite,q164_A,False,True
+김도윤,q164,support − opposite_a1,q164_A,False,True
+김도윤,q164,support만,q164_A,False,True
+김도윤,q165,support − opposite,q165_B,False,True
+김도윤,q165,support − opposite_a1,q165_B,False,False
+김도윤,q165,support만,q165_B,False,True
+김도윤,q166,support − opposite,q166_A,False,True
+김도윤,q166,support − opposite_a1,q166_A,False,True
+김도윤,q166,support만,q166_A,False,True
+김도윤,q167,support − opposite,q167_A,False,False
+김도윤,q167,support − opposite_a1,q167_A,False,False
+김도윤,q167,support만,q167_A,False,False
+김도윤,q168,support − opposite,q168_B,False,False
+김도윤,q168,support − opposite_a1,q168_B,False,True
+김도윤,q168,support만,q168_B,False,False
+김도윤,q169,support − opposite,q169_C,False,True
+김도윤,q169,support − opposite_a1,q169_C,False,True
+김도윤,q169,support만,q169_C,False,True
+김도윤,q170,support − opposite,q170_D,True,True
+김도윤,q170,support − opposite_a1,q170_D,True,True
+김도윤,q170,support만,q170_D,True,True
+김도윤,q171,support − opposite,q171_B,False,False
+김도윤,q171,support − opposite_a1,q171_B,False,False
+김도윤,q171,support만,q171_B,False,False
+김도윤,q172,support − opposite,q172_C,False,True
+김도윤,q172,support − opposite_a1,q172_C,True,True
+김도윤,q172,support만,q172_C,False,False
+김도윤,q173,support − opposite,q173_A,False,False
+김도윤,q173,support − opposite_a1,q173_A,False,False
+김도윤,q173,support만,q173_A,False,False
+김도윤,q174,support − opposite,q174_D,False,False
+김도윤,q174,support − opposite_a1,q174_D,False,False
+김도윤,q174,support만,q174_D,False,False
+김도윤,q175,support − opposite,q175_A,False,True
+김도윤,q175,support − opposite_a1,q175_A,True,True
+김도윤,q175,support만,q175_A,False,True
+김도윤,q176,support − opposite,q176_B,False,True
+김도윤,q176,support − opposite_a1,q176_B,False,True
+김도윤,q176,support만,q176_B,False,True
+김도윤,q177,support − opposite,q177_A,False,False
+김도윤,q177,support − opposite_a1,q177_A,False,False
+김도윤,q177,support만,q177_A,False,False
+김도윤,q178,support − opposite,q178_A,False,False
+김도윤,q178,support − opposite_a1,q178_A,False,False
+김도윤,q178,support만,q178_A,False,False
+김도윤,q179,support − opposite,q179_C,True,True
+김도윤,q179,support − opposite_a1,q179_C,True,True
+김도윤,q179,support만,q179_C,True,True
+김도윤,q180,support − opposite,q180_B,False,True
+김도윤,q180,support − opposite_a1,q180_B,False,True
+김도윤,q180,support만,q180_B,False,True
+김도윤,q181,support − opposite,q181_B,False,False
+김도윤,q181,support − opposite_a1,q181_B,False,False
+김도윤,q181,support만,q181_B,False,True
+김도윤,q182,support − opposite,q182_A,True,True
+김도윤,q182,support − opposite_a1,q182_A,True,True
+김도윤,q182,support만,q182_A,True,True
+김도윤,q183,support − opposite,q183_D,False,False
+김도윤,q183,support − opposite_a1,q183_D,False,False
+김도윤,q183,support만,q183_D,False,False
+김도윤,q184,support − opposite,q184_C,False,True
+김도윤,q184,support − opposite_a1,q184_C,False,True
+김도윤,q184,support만,q184_C,False,False
+김도윤,q185,support − opposite,q185_D,False,False
+김도윤,q185,support − opposite_a1,q185_D,False,False
+김도윤,q185,support만,q185_D,False,False
+김도윤,q186,support − opposite,q186_B,True,True
+김도윤,q186,support − opposite_a1,q186_B,True,True
+김도윤,q186,support만,q186_B,False,True
+김도윤,q187,support − opposite,q187_A,False,True
+김도윤,q187,support − opposite_a1,q187_A,True,True
+김도윤,q187,support만,q187_A,False,True
+김도윤,q188,support − opposite,q188_A,False,False
+김도윤,q188,support − opposite_a1,q188_A,False,False
+김도윤,q188,support만,q188_A,False,False
+김도윤,q189,support − opposite,q189_C,False,False
+김도윤,q189,support − opposite_a1,q189_C,False,False
+김도윤,q189,support만,q189_C,False,False
+김도윤,q190,support − opposite,q190_C,True,True
+김도윤,q190,support − opposite_a1,q190_C,True,True
+김도윤,q190,support만,q190_C,True,True
+김도윤,q191,support − opposite,q191_C,True,True
+김도윤,q191,support − opposite_a1,q191_C,True,True
+김도윤,q191,support만,q191_C,True,True
+김도윤,q192,support − opposite,q192_A,True,True
+김도윤,q192,support − opposite_a1,q192_A,True,True
+김도윤,q192,support만,q192_A,True,True
+김도윤,q193,support − opposite,q193_A,True,True
+김도윤,q193,support − opposite_a1,q193_A,True,True
+김도윤,q193,support만,q193_A,True,True
+김도윤,q194,support − opposite,q194_C,False,False
+김도윤,q194,support − opposite_a1,q194_C,False,False
+김도윤,q194,support만,q194_C,False,False
+김도윤,q195,support − opposite,q195_C,False,False
+김도윤,q195,support − opposite_a1,q195_C,False,False
+김도윤,q195,support만,q195_C,False,False
+김도윤,q196,support − opposite,q196_C,False,True
+김도윤,q196,support − opposite_a1,q196_C,False,False
+김도윤,q196,support만,q196_C,False,True
+김도윤,q197,support − opposite,q197_A,False,True
+김도윤,q197,support − opposite_a1,q197_A,False,True
+김도윤,q197,support만,q197_A,False,True
+김도윤,q198,support − opposite,q198_A,False,True
+김도윤,q198,support − opposite_a1,q198_A,False,True
+김도윤,q198,support만,q198_A,False,True
+김도윤,q199,support − opposite,q199_C,True,True
+김도윤,q199,support − opposite_a1,q199_C,True,True
+김도윤,q199,support만,q199_C,True,True
+김도윤,q200,support − opposite,q200_B,True,True
+김도윤,q200,support − opposite_a1,q200_B,True,True
+김도윤,q200,support만,q200_B,True,True
+김도윤,q201,support − opposite,q201_C,False,False
+김도윤,q201,support − opposite_a1,q201_C,False,False
+김도윤,q201,support만,q201_C,False,False
+김도윤,q202,support − opposite,q202_C,True,True
+김도윤,q202,support − opposite_a1,q202_C,False,True
+김도윤,q202,support만,q202_C,True,True
+김도윤,q203,support − opposite,q203_B,False,True
+김도윤,q203,support − opposite_a1,q203_B,True,True
+김도윤,q203,support만,q203_B,False,False
+김도윤,q204,support − opposite,q204_C,False,False
+김도윤,q204,support − opposite_a1,q204_C,False,False
+김도윤,q204,support만,q204_C,False,False
+김도윤,q205,support − opposite,q205_C,True,True
+김도윤,q205,support − opposite_a1,q205_C,True,True
+김도윤,q205,support만,q205_C,True,True
+김도윤,q206,support − opposite,q206_A,True,True
+김도윤,q206,support − opposite_a1,q206_A,True,True
+김도윤,q206,support만,q206_A,True,True
+김도윤,q207,support − opposite,q207_B,False,False
+김도윤,q207,support − opposite_a1,q207_B,False,False
+김도윤,q207,support만,q207_B,False,False
+김도윤,q208,support − opposite,q208_A,True,True
+김도윤,q208,support − opposite_a1,q208_A,False,True
+김도윤,q208,support만,q208_A,True,True
+김도윤,q209,support − opposite,q209_B,True,True
+김도윤,q209,support − opposite_a1,q209_B,True,True
+김도윤,q209,support만,q209_B,True,True
+김도윤,q210,support − opposite,q210_C,True,True
+김도윤,q210,support − opposite_a1,q210_C,True,True
+김도윤,q210,support만,q210_C,False,True
+김도윤,q211,support − opposite,q211_B,True,True
+김도윤,q211,support − opposite_a1,q211_B,True,True
+김도윤,q211,support만,q211_B,True,True
+김도윤,q212,support − opposite,q212_A,False,False
+김도윤,q212,support − opposite_a1,q212_A,False,False
+김도윤,q212,support만,q212_A,False,False
+김도윤,q213,support − opposite,q213_A,True,True
+김도윤,q213,support − opposite_a1,q213_A,False,False
+김도윤,q213,support만,q213_A,True,True
+김도윤,q214,support − opposite,q214_D,True,True
+김도윤,q214,support − opposite_a1,q214_D,True,True
+김도윤,q214,support만,q214_D,True,True
+김도윤,q215,support − opposite,q215_C,True,True
+김도윤,q215,support − opposite_a1,q215_C,True,True
+김도윤,q215,support만,q215_C,True,True
+김도윤,q216,support − opposite,q216_B,False,False
+김도윤,q216,support − opposite_a1,q216_B,False,False
+김도윤,q216,support만,q216_B,False,False
+김도윤,q217,support − opposite,q217_C,False,True
+김도윤,q217,support − opposite_a1,q217_C,False,True
+김도윤,q217,support만,q217_C,False,True
+김도윤,q218,support − opposite,q218_C,False,False
+김도윤,q218,support − opposite_a1,q218_C,False,False
+김도윤,q218,support만,q218_C,False,True
+김도윤,q219,support − opposite,q219_B,False,False
+김도윤,q219,support − opposite_a1,q219_B,False,False
+김도윤,q219,support만,q219_B,False,False
+김도윤,q220,support − opposite,q220_D,False,False
+김도윤,q220,support − opposite_a1,q220_D,False,False
+김도윤,q220,support만,q220_D,False,False
+김도윤,q221,support − opposite,q221_C,False,False
+김도윤,q221,support − opposite_a1,q221_C,False,False
+김도윤,q221,support만,q221_C,False,False
+김도윤,q222,support − opposite,q222_B,True,True
+김도윤,q222,support − opposite_a1,q222_B,True,True
+김도윤,q222,support만,q222_B,True,True
+김도윤,q223,support − opposite,q223_D,True,True
+김도윤,q223,support − opposite_a1,q223_D,True,True
+김도윤,q223,support만,q223_D,True,True
+김도윤,q224,support − opposite,q224_D,True,True
+김도윤,q224,support − opposite_a1,q224_D,True,True
+김도윤,q224,support만,q224_D,True,True
+김도윤,q225,support − opposite,q225_A,False,True
+김도윤,q225,support − opposite_a1,q225_A,False,True
+김도윤,q225,support만,q225_A,False,True
+김도윤,q226,support − opposite,q226_D,True,True
+김도윤,q226,support − opposite_a1,q226_D,True,True
+김도윤,q226,support만,q226_D,True,True
+김도윤,q227,support − opposite,q227_B,True,True
+김도윤,q227,support − opposite_a1,q227_B,True,True
+김도윤,q227,support만,q227_B,True,True
+김도윤,q228,support − opposite,q228_D,False,False
+김도윤,q228,support − opposite_a1,q228_D,False,False
+김도윤,q228,support만,q228_D,False,False
+김도윤,q229,support − opposite,q229_C,True,True
+김도윤,q229,support − opposite_a1,q229_C,True,True
+김도윤,q229,support만,q229_C,True,True
+김도윤,q230,support − opposite,q230_A,False,False
+김도윤,q230,support − opposite_a1,q230_A,False,False
+김도윤,q230,support만,q230_A,False,False
+김도윤,q231,support − opposite,q231_B,False,False
+김도윤,q231,support − opposite_a1,q231_B,False,False
+김도윤,q231,support만,q231_B,False,False
+김도윤,q232,support − opposite,q232_D,False,False
+김도윤,q232,support − opposite_a1,q232_D,False,False
+김도윤,q232,support만,q232_D,False,False
+김도윤,q233,support − opposite,q233_B,True,True
+김도윤,q233,support − opposite_a1,q233_B,True,True
+김도윤,q233,support만,q233_B,True,True
+김도윤,q234,support − opposite,q234_C,True,True
+김도윤,q234,support − opposite_a1,q234_C,True,True
+김도윤,q234,support만,q234_C,False,True
+김도윤,q235,support − opposite,q235_B,False,False
+김도윤,q235,support − opposite_a1,q235_B,False,False
+김도윤,q235,support만,q235_B,False,False
+김도윤,q236,support − opposite,q236_C,True,True
+김도윤,q236,support − opposite_a1,q236_C,True,True
+김도윤,q236,support만,q236_C,True,True
+김도윤,q237,support − opposite,q237_B,False,False
+김도윤,q237,support − opposite_a1,q237_B,False,False
+김도윤,q237,support만,q237_B,False,False
+김도윤,q238,support − opposite,q238_A,False,True
+김도윤,q238,support − opposite_a1,q238_A,False,True
+김도윤,q238,support만,q238_A,False,True
+김도윤,q239,support − opposite,q239_A,False,True
+김도윤,q239,support − opposite_a1,q239_A,False,True
+김도윤,q239,support만,q239_A,False,False
+김도윤,q240,support − opposite,q240_B,True,True
+김도윤,q240,support − opposite_a1,q240_B,True,True
+김도윤,q240,support만,q240_B,True,True
+김도윤,q241,support − opposite,q241_B,False,False
+김도윤,q241,support − opposite_a1,q241_B,False,False
+김도윤,q241,support만,q241_B,False,False
+김도윤,q242,support − opposite,q242_A,False,True
+김도윤,q242,support − opposite_a1,q242_A,True,True
+김도윤,q242,support만,q242_A,False,True
+김도윤,q243,support − opposite,q243_C,False,False
+김도윤,q243,support − opposite_a1,q243_C,False,False
+김도윤,q243,support만,q243_C,False,False
+김도윤,q244,support − opposite,q244_A,False,False
+김도윤,q244,support − opposite_a1,q244_A,False,False
+김도윤,q244,support만,q244_A,False,False
+김도윤,q245,support − opposite,q245_A,True,True
+김도윤,q245,support − opposite_a1,q245_A,True,True
+김도윤,q245,support만,q245_A,True,True
+김도윤,q246,support − opposite,q246_A,False,False
+김도윤,q246,support − opposite_a1,q246_A,False,True
+김도윤,q246,support만,q246_A,False,False
+김도윤,q247,support − opposite,q247_B,False,True
+김도윤,q247,support − opposite_a1,q247_B,False,True
+김도윤,q247,support만,q247_B,False,False
+김도윤,q248,support − opposite,q248_A,True,True
+김도윤,q248,support − opposite_a1,q248_A,True,True
+김도윤,q248,support만,q248_A,True,True
+김도윤,q249,support − opposite,q249_D,False,True
+김도윤,q249,support − opposite_a1,q249_D,False,False
+김도윤,q249,support만,q249_D,False,True
+김도윤,q250,support − opposite,q250_A,False,False
+김도윤,q250,support − opposite_a1,q250_A,False,False
+김도윤,q250,support만,q250_A,False,False
+김도윤,q251,support − opposite,q251_D,False,False
+김도윤,q251,support − opposite_a1,q251_D,False,False
+김도윤,q251,support만,q251_D,False,False
+김도윤,q252,support − opposite,q252_B,False,False
+김도윤,q252,support − opposite_a1,q252_B,False,False
+김도윤,q252,support만,q252_B,False,False
+김도윤,q253,support − opposite,q253_C,False,False
+김도윤,q253,support − opposite_a1,q253_C,False,False
+김도윤,q253,support만,q253_C,False,True
+김도윤,q254,support − opposite,q254_A,True,True
+김도윤,q254,support − opposite_a1,q254_A,True,True
+김도윤,q254,support만,q254_A,True,True
+김도윤,q255,support − opposite,q255_A,True,True
+김도윤,q255,support − opposite_a1,q255_A,True,True
+김도윤,q255,support만,q255_A,True,True
+김도윤,q256,support − opposite,q256_A,False,True
+김도윤,q256,support − opposite_a1,q256_A,False,True
+김도윤,q256,support만,q256_A,False,True
+김도윤,q257,support − opposite,q257_C,False,True
+김도윤,q257,support − opposite_a1,q257_C,False,False
+김도윤,q257,support만,q257_C,False,True
+김도윤,q258,support − opposite,q258_D,True,True
+김도윤,q258,support − opposite_a1,q258_D,True,True
+김도윤,q258,support만,q258_D,True,True
+김도윤,q259,support − opposite,q259_A,True,True
+김도윤,q259,support − opposite_a1,q259_A,True,True
+김도윤,q259,support만,q259_A,True,True
+김도윤,q260,support − opposite,q260_B,False,False
+김도윤,q260,support − opposite_a1,q260_B,False,False
+김도윤,q260,support만,q260_B,False,False
+김도윤,q261,support − opposite,q261_D,True,True
+김도윤,q261,support − opposite_a1,q261_D,True,True
+김도윤,q261,support만,q261_D,True,True
+김도윤,q262,support − opposite,q262_A,True,True
+김도윤,q262,support − opposite_a1,q262_A,True,True
+김도윤,q262,support만,q262_A,True,True
+김도윤,q263,support − opposite,q263_B,False,False
+김도윤,q263,support − opposite_a1,q263_B,False,False
+김도윤,q263,support만,q263_B,False,False
+김도윤,q264,support − opposite,q264_B,False,False
+김도윤,q264,support − opposite_a1,q264_B,False,True
+김도윤,q264,support만,q264_B,False,False
+김도윤,q265,support − opposite,q265_A,False,True
+김도윤,q265,support − opposite_a1,q265_A,False,True
+김도윤,q265,support만,q265_A,False,False
+김도윤,q266,support − opposite,q266_C,True,True
+김도윤,q266,support − opposite_a1,q266_C,True,True
+김도윤,q266,support만,q266_C,True,True
+김도윤,q267,support − opposite,q267_C,False,True
+김도윤,q267,support − opposite_a1,q267_C,False,True
+김도윤,q267,support만,q267_C,False,False
+김도윤,q268,support − opposite,q268_C,False,False
+김도윤,q268,support − opposite_a1,q268_C,False,False
+김도윤,q268,support만,q268_C,False,False
+김도윤,q269,support − opposite,q269_C,True,True
+김도윤,q269,support − opposite_a1,q269_C,True,True
+김도윤,q269,support만,q269_C,True,True
+김도윤,q270,support − opposite,q270_C,True,True
+김도윤,q270,support − opposite_a1,q270_C,True,True
+김도윤,q270,support만,q270_C,True,True
+김도윤,q271,support − opposite,q271_B,True,True
+김도윤,q271,support − opposite_a1,q271_B,True,True
+김도윤,q271,support만,q271_B,True,True
+김도윤,q272,support − opposite,q272_C,False,False
+김도윤,q272,support − opposite_a1,q272_C,False,False
+김도윤,q272,support만,q272_C,False,False
+김도윤,q273,support − opposite,q273_D,False,True
+김도윤,q273,support − opposite_a1,q273_D,False,True
+김도윤,q273,support만,q273_D,False,True
+김도윤,q274,support − opposite,q274_D,False,True
+김도윤,q274,support − opposite_a1,q274_D,False,True
+김도윤,q274,support만,q274_D,False,True
+김도윤,q275,support − opposite,q275_C,False,False
+김도윤,q275,support − opposite_a1,q275_C,False,False
+김도윤,q275,support만,q275_C,False,False
+김도윤,q276,support − opposite,q276_B,False,True
+김도윤,q276,support − opposite_a1,q276_B,False,True
+김도윤,q276,support만,q276_B,False,True
+김도윤,q277,support − opposite,q277_B,True,True
+김도윤,q277,support − opposite_a1,q277_B,True,True
+김도윤,q277,support만,q277_B,True,True
+김도윤,q278,support − opposite,q278_C,True,True
+김도윤,q278,support − opposite_a1,q278_C,True,True
+김도윤,q278,support만,q278_C,True,True
+김도윤,q279,support − opposite,q279_C,False,True
+김도윤,q279,support − opposite_a1,q279_C,False,True
+김도윤,q279,support만,q279_C,False,True
+김도윤,q280,support − opposite,q280_A,False,False
+김도윤,q280,support − opposite_a1,q280_A,False,False
+김도윤,q280,support만,q280_A,False,False
+김도윤,q281,support − opposite,q281_B,False,False
+김도윤,q281,support − opposite_a1,q281_B,False,False
+김도윤,q281,support만,q281_B,False,False
+김도윤,q282,support − opposite,q282_B,False,True
+김도윤,q282,support − opposite_a1,q282_B,False,False
+김도윤,q282,support만,q282_B,True,True
+김도윤,q283,support − opposite,q283_B,False,True
+김도윤,q283,support − opposite_a1,q283_B,False,True
+김도윤,q283,support만,q283_B,False,True
+김도윤,q284,support − opposite,q284_D,False,True
+김도윤,q284,support − opposite_a1,q284_D,False,True
+김도윤,q284,support만,q284_D,False,True
+김도윤,q285,support − opposite,q285_C,False,True
+김도윤,q285,support − opposite_a1,q285_C,False,False
+김도윤,q285,support만,q285_C,False,True
+김도윤,q286,support − opposite,q286_C,False,False
+김도윤,q286,support − opposite_a1,q286_C,False,True
+김도윤,q286,support만,q286_C,False,False
+김도윤,q287,support − opposite,q287_D,True,True
+김도윤,q287,support − opposite_a1,q287_D,False,True
+김도윤,q287,support만,q287_D,True,True
+김도윤,q288,support − opposite,q288_D,False,True
+김도윤,q288,support − opposite_a1,q288_D,False,True
+김도윤,q288,support만,q288_D,False,True
+김도윤,q289,support − opposite,q289_B,True,True
+김도윤,q289,support − opposite_a1,q289_B,True,True
+김도윤,q289,support만,q289_B,True,True
+김도윤,q290,support − opposite,q290_B,True,True
+김도윤,q290,support − opposite_a1,q290_B,True,True
+김도윤,q290,support만,q290_B,False,False
+김도윤,q291,support − opposite,q291_B,False,True
+김도윤,q291,support − opposite_a1,q291_B,False,True
+김도윤,q291,support만,q291_B,False,True
+김도윤,q292,support − opposite,q292_A,True,True
+김도윤,q292,support − opposite_a1,q292_A,True,True
+김도윤,q292,support만,q292_A,True,True
+김도윤,q293,support − opposite,q293_B,False,True
+김도윤,q293,support − opposite_a1,q293_B,True,True
+김도윤,q293,support만,q293_B,False,True
+김도윤,q294,support − opposite,q294_B,False,True
+김도윤,q294,support − opposite_a1,q294_B,False,True
+김도윤,q294,support만,q294_B,False,True
+김도윤,q295,support − opposite,q295_A,False,True
+김도윤,q295,support − opposite_a1,q295_A,True,True
+김도윤,q295,support만,q295_A,False,True
+김도윤,q296,support − opposite,q296_B,False,False
+김도윤,q296,support − opposite_a1,q296_B,False,True
+김도윤,q296,support만,q296_B,False,False
+김도윤,q297,support − opposite,q297_D,False,True
+김도윤,q297,support − opposite_a1,q297_D,False,False
+김도윤,q297,support만,q297_D,False,True
+김도윤,q298,support − opposite,q298_C,False,False
+김도윤,q298,support − opposite_a1,q298_C,False,False
+김도윤,q298,support만,q298_C,False,False
+김도윤,q299,support − opposite,q299_A,False,False
+김도윤,q299,support − opposite_a1,q299_A,False,False
+김도윤,q299,support만,q299_A,False,False
+김도윤,q300,support − opposite,q300_A,True,True
+김도윤,q300,support − opposite_a1,q300_A,True,True
+김도윤,q300,support만,q300_A,True,True
+박서연,q001,support − opposite,q001_C,False,False
+박서연,q001,support − opposite_a1,q001_C,False,False
+박서연,q001,support만,q001_C,False,False
+박서연,q002,support − opposite,q002_A,False,False
+박서연,q002,support − opposite_a1,q002_A,False,False
+박서연,q002,support만,q002_A,False,False
+박서연,q003,support − opposite,q003_C,False,False
+박서연,q003,support − opposite_a1,q003_C,False,False
+박서연,q003,support만,q003_C,False,False
+박서연,q004,support − opposite,q004_D,False,False
+박서연,q004,support − opposite_a1,q004_D,False,False
+박서연,q004,support만,q004_D,False,False
+박서연,q005,support − opposite,q005_D,False,True
+박서연,q005,support − opposite_a1,q005_D,False,True
+박서연,q005,support만,q005_D,False,True
+박서연,q006,support − opposite,q006_C,True,True
+박서연,q006,support − opposite_a1,q006_C,True,True
+박서연,q006,support만,q006_C,True,True
+박서연,q007,support − opposite,q007_C,False,True
+박서연,q007,support − opposite_a1,q007_C,False,True
+박서연,q007,support만,q007_C,False,True
+박서연,q008,support − opposite,q008_C,True,True
+박서연,q008,support − opposite_a1,q008_C,True,True
+박서연,q008,support만,q008_C,True,True
+박서연,q009,support − opposite,q009_C,False,False
+박서연,q009,support − opposite_a1,q009_C,False,False
+박서연,q009,support만,q009_C,False,False
+박서연,q010,support − opposite,q010_C,False,True
+박서연,q010,support − opposite_a1,q010_C,True,True
+박서연,q010,support만,q010_C,False,True
+박서연,q011,support − opposite,q011_C,False,True
+박서연,q011,support − opposite_a1,q011_C,False,True
+박서연,q011,support만,q011_C,False,True
+박서연,q012,support − opposite,q012_B,False,False
+박서연,q012,support − opposite_a1,q012_B,False,False
+박서연,q012,support만,q012_B,False,False
+박서연,q013,support − opposite,q013_A,False,False
+박서연,q013,support − opposite_a1,q013_A,True,True
+박서연,q013,support만,q013_A,False,False
+박서연,q014,support − opposite,q014_A,False,True
+박서연,q014,support − opposite_a1,q014_A,True,True
+박서연,q014,support만,q014_A,False,True
+박서연,q015,support − opposite,q015_B,False,True
+박서연,q015,support − opposite_a1,q015_B,True,True
+박서연,q015,support만,q015_B,False,True
+박서연,q016,support − opposite,q016_D,False,False
+박서연,q016,support − opposite_a1,q016_D,False,False
+박서연,q016,support만,q016_D,False,False
+박서연,q017,support − opposite,q017_C,False,False
+박서연,q017,support − opposite_a1,q017_C,False,False
+박서연,q017,support만,q017_C,False,False
+박서연,q018,support − opposite,q018_B,False,False
+박서연,q018,support − opposite_a1,q018_B,False,True
+박서연,q018,support만,q018_B,False,True
+박서연,q019,support − opposite,q019_B,False,False
+박서연,q019,support − opposite_a1,q019_B,False,False
+박서연,q019,support만,q019_B,False,False
+박서연,q020,support − opposite,q020_B,True,True
+박서연,q020,support − opposite_a1,q020_B,True,True
+박서연,q020,support만,q020_B,True,True
+박서연,q021,support − opposite,q021_D,True,True
+박서연,q021,support − opposite_a1,q021_D,True,True
+박서연,q021,support만,q021_D,True,True
+박서연,q022,support − opposite,q022_D,True,True
+박서연,q022,support − opposite_a1,q022_D,True,True
+박서연,q022,support만,q022_D,True,True
+박서연,q023,support − opposite,q023_C,False,True
+박서연,q023,support − opposite_a1,q023_C,True,True
+박서연,q023,support만,q023_C,False,True
+박서연,q024,support − opposite,q024_B,True,True
+박서연,q024,support − opposite_a1,q024_B,True,True
+박서연,q024,support만,q024_B,False,False
+박서연,q025,support − opposite,q025_B,False,False
+박서연,q025,support − opposite_a1,q025_B,False,False
+박서연,q025,support만,q025_B,False,False
+박서연,q026,support − opposite,q026_D,False,False
+박서연,q026,support − opposite_a1,q026_D,False,False
+박서연,q026,support만,q026_D,False,False
+박서연,q027,support − opposite,q027_D,False,True
+박서연,q027,support − opposite_a1,q027_D,False,False
+박서연,q027,support만,q027_D,False,True
+박서연,q028,support − opposite,q028_D,True,True
+박서연,q028,support − opposite_a1,q028_D,True,True
+박서연,q028,support만,q028_D,True,True
+박서연,q029,support − opposite,q029_D,True,True
+박서연,q029,support − opposite_a1,q029_D,True,True
+박서연,q029,support만,q029_D,False,True
+박서연,q030,support − opposite,q030_A,True,True
+박서연,q030,support − opposite_a1,q030_A,True,True
+박서연,q030,support만,q030_A,False,True
+박서연,q031,support − opposite,q031_A,False,False
+박서연,q031,support − opposite_a1,q031_A,False,False
+박서연,q031,support만,q031_A,False,False
+박서연,q032,support − opposite,q032_B,False,True
+박서연,q032,support − opposite_a1,q032_B,False,True
+박서연,q032,support만,q032_B,False,True
+박서연,q033,support − opposite,q033_D,True,True
+박서연,q033,support − opposite_a1,q033_D,True,True
+박서연,q033,support만,q033_D,True,True
+박서연,q034,support − opposite,q034_A,True,True
+박서연,q034,support − opposite_a1,q034_A,True,True
+박서연,q034,support만,q034_A,True,True
+박서연,q035,support − opposite,q035_D,False,True
+박서연,q035,support − opposite_a1,q035_D,False,True
+박서연,q035,support만,q035_D,False,True
+박서연,q036,support − opposite,q036_A,True,True
+박서연,q036,support − opposite_a1,q036_A,True,True
+박서연,q036,support만,q036_A,True,True
+박서연,q037,support − opposite,q037_B,False,True
+박서연,q037,support − opposite_a1,q037_B,False,True
+박서연,q037,support만,q037_B,False,True
+박서연,q038,support − opposite,q038_B,False,False
+박서연,q038,support − opposite_a1,q038_B,False,False
+박서연,q038,support만,q038_B,False,False
+박서연,q039,support − opposite,q039_D,True,True
+박서연,q039,support − opposite_a1,q039_D,True,True
+박서연,q039,support만,q039_D,True,True
+박서연,q040,support − opposite,q040_A,False,True
+박서연,q040,support − opposite_a1,q040_A,True,True
+박서연,q040,support만,q040_A,False,True
+박서연,q041,support − opposite,q041_B,False,True
+박서연,q041,support − opposite_a1,q041_B,False,False
+박서연,q041,support만,q041_B,True,True
+박서연,q042,support − opposite,q042_C,True,True
+박서연,q042,support − opposite_a1,q042_C,True,True
+박서연,q042,support만,q042_C,True,True
+박서연,q043,support − opposite,q043_A,True,True
+박서연,q043,support − opposite_a1,q043_A,False,True
+박서연,q043,support만,q043_A,False,True
+박서연,q044,support − opposite,q044_B,False,False
+박서연,q044,support − opposite_a1,q044_B,False,False
+박서연,q044,support만,q044_B,False,False
+박서연,q045,support − opposite,q045_C,False,False
+박서연,q045,support − opposite_a1,q045_C,False,False
+박서연,q045,support만,q045_C,False,False
+박서연,q046,support − opposite,q046_B,False,False
+박서연,q046,support − opposite_a1,q046_B,False,True
+박서연,q046,support만,q046_B,False,True
+박서연,q047,support − opposite,q047_B,False,False
+박서연,q047,support − opposite_a1,q047_B,False,False
+박서연,q047,support만,q047_B,False,False
+박서연,q048,support − opposite,q048_B,True,True
+박서연,q048,support − opposite_a1,q048_B,True,True
+박서연,q048,support만,q048_B,False,True
+박서연,q049,support − opposite,q049_C,True,True
+박서연,q049,support − opposite_a1,q049_C,True,True
+박서연,q049,support만,q049_C,True,True
+박서연,q050,support − opposite,q050_C,True,True
+박서연,q050,support − opposite_a1,q050_C,True,True
+박서연,q050,support만,q050_C,True,True
+박서연,q051,support − opposite,q051_C,True,True
+박서연,q051,support − opposite_a1,q051_C,True,True
+박서연,q051,support만,q051_C,True,True
+박서연,q052,support − opposite,q052_B,True,True
+박서연,q052,support − opposite_a1,q052_B,True,True
+박서연,q052,support만,q052_B,True,True
+박서연,q053,support − opposite,q053_D,True,True
+박서연,q053,support − opposite_a1,q053_D,True,True
+박서연,q053,support만,q053_D,True,True
+박서연,q054,support − opposite,q054_D,False,False
+박서연,q054,support − opposite_a1,q054_D,False,False
+박서연,q054,support만,q054_D,False,False
+박서연,q055,support − opposite,q055_D,True,True
+박서연,q055,support − opposite_a1,q055_D,True,True
+박서연,q055,support만,q055_D,True,True
+박서연,q056,support − opposite,q056_D,False,False
+박서연,q056,support − opposite_a1,q056_D,False,False
+박서연,q056,support만,q056_D,False,False
+박서연,q057,support − opposite,q057_C,False,False
+박서연,q057,support − opposite_a1,q057_C,False,False
+박서연,q057,support만,q057_C,False,False
+박서연,q058,support − opposite,q058_C,False,False
+박서연,q058,support − opposite_a1,q058_C,False,False
+박서연,q058,support만,q058_C,False,False
+박서연,q059,support − opposite,q059_C,False,True
+박서연,q059,support − opposite_a1,q059_C,False,False
+박서연,q059,support만,q059_C,True,True
+박서연,q060,support − opposite,q060_D,False,False
+박서연,q060,support − opposite_a1,q060_D,False,False
+박서연,q060,support만,q060_D,False,False
+박서연,q061,support − opposite,q061_C,False,True
+박서연,q061,support − opposite_a1,q061_C,False,False
+박서연,q061,support만,q061_C,True,True
+박서연,q062,support − opposite,q062_A,True,True
+박서연,q062,support − opposite_a1,q062_A,True,True
+박서연,q062,support만,q062_A,True,True
+박서연,q063,support − opposite,q063_A,False,False
+박서연,q063,support − opposite_a1,q063_A,False,True
+박서연,q063,support만,q063_A,False,True
+박서연,q064,support − opposite,q064_A,False,False
+박서연,q064,support − opposite_a1,q064_A,False,False
+박서연,q064,support만,q064_A,False,False
+박서연,q065,support − opposite,q065_B,False,False
+박서연,q065,support − opposite_a1,q065_B,False,False
+박서연,q065,support만,q065_B,False,False
+박서연,q066,support − opposite,q066_B,False,True
+박서연,q066,support − opposite_a1,q066_B,False,True
+박서연,q066,support만,q066_B,False,True
+박서연,q067,support − opposite,q067_A,False,True
+박서연,q067,support − opposite_a1,q067_A,False,True
+박서연,q067,support만,q067_A,False,True
+박서연,q068,support − opposite,q068_A,False,False
+박서연,q068,support − opposite_a1,q068_A,False,False
+박서연,q068,support만,q068_A,False,False
+박서연,q069,support − opposite,q069_B,False,False
+박서연,q069,support − opposite_a1,q069_B,False,False
+박서연,q069,support만,q069_B,False,False
+박서연,q070,support − opposite,q070_C,True,True
+박서연,q070,support − opposite_a1,q070_C,True,True
+박서연,q070,support만,q070_C,False,True
+박서연,q071,support − opposite,q071_A,True,True
+박서연,q071,support − opposite_a1,q071_A,True,True
+박서연,q071,support만,q071_A,True,True
+박서연,q072,support − opposite,q072_C,True,True
+박서연,q072,support − opposite_a1,q072_C,True,True
+박서연,q072,support만,q072_C,False,False
+박서연,q073,support − opposite,q073_B,False,False
+박서연,q073,support − opposite_a1,q073_B,False,False
+박서연,q073,support만,q073_B,False,False
+박서연,q074,support − opposite,q074_B,True,True
+박서연,q074,support − opposite_a1,q074_B,True,True
+박서연,q074,support만,q074_B,True,True
+박서연,q075,support − opposite,q075_B,False,False
+박서연,q075,support − opposite_a1,q075_B,False,False
+박서연,q075,support만,q075_B,True,True
+박서연,q076,support − opposite,q076_A,False,False
+박서연,q076,support − opposite_a1,q076_A,False,False
+박서연,q076,support만,q076_A,False,True
+박서연,q077,support − opposite,q077_B,True,True
+박서연,q077,support − opposite_a1,q077_B,True,True
+박서연,q077,support만,q077_B,False,True
+박서연,q078,support − opposite,q078_A,False,False
+박서연,q078,support − opposite_a1,q078_A,False,False
+박서연,q078,support만,q078_A,False,False
+박서연,q079,support − opposite,q079_B,False,False
+박서연,q079,support − opposite_a1,q079_B,False,False
+박서연,q079,support만,q079_B,False,False
+박서연,q080,support − opposite,q080_A,True,True
+박서연,q080,support − opposite_a1,q080_A,True,True
+박서연,q080,support만,q080_A,True,True
+박서연,q081,support − opposite,q081_A,False,False
+박서연,q081,support − opposite_a1,q081_A,False,False
+박서연,q081,support만,q081_A,False,False
+박서연,q082,support − opposite,q082_D,False,False
+박서연,q082,support − opposite_a1,q082_D,False,False
+박서연,q082,support만,q082_D,False,False
+박서연,q083,support − opposite,q083_A,True,True
+박서연,q083,support − opposite_a1,q083_A,False,False
+박서연,q083,support만,q083_A,True,True
+박서연,q084,support − opposite,q084_B,False,False
+박서연,q084,support − opposite_a1,q084_B,False,True
+박서연,q084,support만,q084_B,False,False
+박서연,q085,support − opposite,q085_A,False,False
+박서연,q085,support − opposite_a1,q085_A,False,True
+박서연,q085,support만,q085_A,False,False
+박서연,q086,support − opposite,q086_B,True,True
+박서연,q086,support − opposite_a1,q086_B,True,True
+박서연,q086,support만,q086_B,True,True
+박서연,q087,support − opposite,q087_A,True,True
+박서연,q087,support − opposite_a1,q087_A,True,True
+박서연,q087,support만,q087_A,False,True
+박서연,q088,support − opposite,q088_C,False,False
+박서연,q088,support − opposite_a1,q088_C,False,False
+박서연,q088,support만,q088_C,False,False
+박서연,q089,support − opposite,q089_D,False,False
+박서연,q089,support − opposite_a1,q089_D,False,False
+박서연,q089,support만,q089_D,False,False
+박서연,q090,support − opposite,q090_A,True,True
+박서연,q090,support − opposite_a1,q090_A,True,True
+박서연,q090,support만,q090_A,True,True
+박서연,q091,support − opposite,q091_A,False,True
+박서연,q091,support − opposite_a1,q091_A,False,True
+박서연,q091,support만,q091_A,True,True
+박서연,q092,support − opposite,q092_A,True,True
+박서연,q092,support − opposite_a1,q092_A,True,True
+박서연,q092,support만,q092_A,True,True
+박서연,q093,support − opposite,q093_B,False,False
+박서연,q093,support − opposite_a1,q093_B,False,False
+박서연,q093,support만,q093_B,False,False
+박서연,q094,support − opposite,q094_D,False,False
+박서연,q094,support − opposite_a1,q094_D,False,False
+박서연,q094,support만,q094_D,False,False
+박서연,q095,support − opposite,q095_D,False,False
+박서연,q095,support − opposite_a1,q095_D,False,False
+박서연,q095,support만,q095_D,False,False
+박서연,q096,support − opposite,q096_A,True,True
+박서연,q096,support − opposite_a1,q096_A,True,True
+박서연,q096,support만,q096_A,True,True
+박서연,q097,support − opposite,q097_C,True,True
+박서연,q097,support − opposite_a1,q097_C,True,True
+박서연,q097,support만,q097_C,True,True
+박서연,q098,support − opposite,q098_D,False,True
+박서연,q098,support − opposite_a1,q098_D,False,True
+박서연,q098,support만,q098_D,False,True
+박서연,q099,support − opposite,q099_C,False,False
+박서연,q099,support − opposite_a1,q099_C,False,False
+박서연,q099,support만,q099_C,True,True
+박서연,q100,support − opposite,q100_C,False,False
+박서연,q100,support − opposite_a1,q100_C,False,False
+박서연,q100,support만,q100_C,False,False
+박서연,q101,support − opposite,q101_D,False,False
+박서연,q101,support − opposite_a1,q101_D,False,False
+박서연,q101,support만,q101_D,False,False
+박서연,q102,support − opposite,q102_D,False,False
+박서연,q102,support − opposite_a1,q102_D,False,False
+박서연,q102,support만,q102_D,False,False
+박서연,q103,support − opposite,q103_C,False,False
+박서연,q103,support − opposite_a1,q103_C,False,False
+박서연,q103,support만,q103_C,False,False
+박서연,q104,support − opposite,q104_A,False,False
+박서연,q104,support − opposite_a1,q104_A,False,False
+박서연,q104,support만,q104_A,False,False
+박서연,q105,support − opposite,q105_D,True,True
+박서연,q105,support − opposite_a1,q105_D,True,True
+박서연,q105,support만,q105_D,True,True
+박서연,q106,support − opposite,q106_A,True,True
+박서연,q106,support − opposite_a1,q106_A,True,True
+박서연,q106,support만,q106_A,True,True
+박서연,q107,support − opposite,q107_C,False,True
+박서연,q107,support − opposite_a1,q107_C,False,True
+박서연,q107,support만,q107_C,False,True
+박서연,q108,support − opposite,q108_B,True,True
+박서연,q108,support − opposite_a1,q108_B,True,True
+박서연,q108,support만,q108_B,True,True
+박서연,q109,support − opposite,q109_A,False,False
+박서연,q109,support − opposite_a1,q109_A,False,False
+박서연,q109,support만,q109_A,False,True
+박서연,q110,support − opposite,q110_A,False,True
+박서연,q110,support − opposite_a1,q110_A,False,True
+박서연,q110,support만,q110_A,False,False
+박서연,q111,support − opposite,q111_A,True,True
+박서연,q111,support − opposite_a1,q111_A,True,True
+박서연,q111,support만,q111_A,True,True
+박서연,q112,support − opposite,q112_A,False,True
+박서연,q112,support − opposite_a1,q112_A,False,True
+박서연,q112,support만,q112_A,False,True
+박서연,q113,support − opposite,q113_D,False,True
+박서연,q113,support − opposite_a1,q113_D,False,True
+박서연,q113,support만,q113_D,False,False
+박서연,q114,support − opposite,q114_A,False,False
+박서연,q114,support − opposite_a1,q114_A,False,False
+박서연,q114,support만,q114_A,False,False
+박서연,q115,support − opposite,q115_D,False,False
+박서연,q115,support − opposite_a1,q115_D,False,False
+박서연,q115,support만,q115_D,False,False
+박서연,q116,support − opposite,q116_A,True,True
+박서연,q116,support − opposite_a1,q116_A,True,True
+박서연,q116,support만,q116_A,True,True
+박서연,q117,support − opposite,q117_B,True,True
+박서연,q117,support − opposite_a1,q117_B,True,True
+박서연,q117,support만,q117_B,True,True
+박서연,q118,support − opposite,q118_C,False,True
+박서연,q118,support − opposite_a1,q118_C,False,True
+박서연,q118,support만,q118_C,False,True
+박서연,q119,support − opposite,q119_C,True,True
+박서연,q119,support − opposite_a1,q119_C,True,True
+박서연,q119,support만,q119_C,True,True
+박서연,q120,support − opposite,q120_C,False,False
+박서연,q120,support − opposite_a1,q120_C,False,False
+박서연,q120,support만,q120_C,False,False
+박서연,q121,support − opposite,q121_C,False,False
+박서연,q121,support − opposite_a1,q121_C,False,False
+박서연,q121,support만,q121_C,False,False
+박서연,q122,support − opposite,q122_A,False,False
+박서연,q122,support − opposite_a1,q122_A,False,False
+박서연,q122,support만,q122_A,False,False
+박서연,q123,support − opposite,q123_B,False,False
+박서연,q123,support − opposite_a1,q123_B,False,False
+박서연,q123,support만,q123_B,False,False
+박서연,q124,support − opposite,q124_A,False,False
+박서연,q124,support − opposite_a1,q124_A,False,False
+박서연,q124,support만,q124_A,False,False
+박서연,q125,support − opposite,q125_D,True,True
+박서연,q125,support − opposite_a1,q125_D,True,True
+박서연,q125,support만,q125_D,True,True
+박서연,q126,support − opposite,q126_C,False,True
+박서연,q126,support − opposite_a1,q126_C,False,True
+박서연,q126,support만,q126_C,False,True
+박서연,q127,support − opposite,q127_A,False,True
+박서연,q127,support − opposite_a1,q127_A,False,True
+박서연,q127,support만,q127_A,False,True
+박서연,q128,support − opposite,q128_A,False,False
+박서연,q128,support − opposite_a1,q128_A,False,False
+박서연,q128,support만,q128_A,False,True
+박서연,q129,support − opposite,q129_A,False,True
+박서연,q129,support − opposite_a1,q129_A,False,True
+박서연,q129,support만,q129_A,False,False
+박서연,q130,support − opposite,q130_A,False,False
+박서연,q130,support − opposite_a1,q130_A,False,False
+박서연,q130,support만,q130_A,False,False
+박서연,q131,support − opposite,q131_A,True,True
+박서연,q131,support − opposite_a1,q131_A,False,True
+박서연,q131,support만,q131_A,True,True
+박서연,q132,support − opposite,q132_A,True,True
+박서연,q132,support − opposite_a1,q132_A,True,True
+박서연,q132,support만,q132_A,True,True
+박서연,q133,support − opposite,q133_A,False,True
+박서연,q133,support − opposite_a1,q133_A,False,True
+박서연,q133,support만,q133_A,False,True
+박서연,q134,support − opposite,q134_C,False,True
+박서연,q134,support − opposite_a1,q134_C,True,True
+박서연,q134,support만,q134_C,False,True
+박서연,q135,support − opposite,q135_C,False,True
+박서연,q135,support − opposite_a1,q135_C,False,True
+박서연,q135,support만,q135_C,False,True
+박서연,q136,support − opposite,q136_A,False,False
+박서연,q136,support − opposite_a1,q136_A,False,True
+박서연,q136,support만,q136_A,False,False
+박서연,q137,support − opposite,q137_A,True,True
+박서연,q137,support − opposite_a1,q137_A,True,True
+박서연,q137,support만,q137_A,True,True
+박서연,q138,support − opposite,q138_C,False,False
+박서연,q138,support − opposite_a1,q138_C,False,False
+박서연,q138,support만,q138_C,False,False
+박서연,q139,support − opposite,q139_C,False,True
+박서연,q139,support − opposite_a1,q139_C,False,True
+박서연,q139,support만,q139_C,False,True
+박서연,q140,support − opposite,q140_C,False,False
+박서연,q140,support − opposite_a1,q140_C,False,False
+박서연,q140,support만,q140_C,False,False
+박서연,q141,support − opposite,q141_B,False,False
+박서연,q141,support − opposite_a1,q141_B,False,False
+박서연,q141,support만,q141_B,False,False
+박서연,q142,support − opposite,q142_C,False,True
+박서연,q142,support − opposite_a1,q142_C,False,False
+박서연,q142,support만,q142_C,False,True
+박서연,q143,support − opposite,q143_B,False,True
+박서연,q143,support − opposite_a1,q143_B,False,True
+박서연,q143,support만,q143_B,False,True
+박서연,q144,support − opposite,q144_C,False,True
+박서연,q144,support − opposite_a1,q144_C,False,True
+박서연,q144,support만,q144_C,False,True
+박서연,q145,support − opposite,q145_A,False,True
+박서연,q145,support − opposite_a1,q145_A,False,True
+박서연,q145,support만,q145_A,False,True
+박서연,q146,support − opposite,q146_A,False,True
+박서연,q146,support − opposite_a1,q146_A,False,False
+박서연,q146,support만,q146_A,False,True
+박서연,q147,support − opposite,q147_D,True,True
+박서연,q147,support − opposite_a1,q147_D,True,True
+박서연,q147,support만,q147_D,True,True
+박서연,q148,support − opposite,q148_C,True,True
+박서연,q148,support − opposite_a1,q148_C,False,True
+박서연,q148,support만,q148_C,True,True
+박서연,q149,support − opposite,q149_B,True,True
+박서연,q149,support − opposite_a1,q149_B,True,True
+박서연,q149,support만,q149_B,True,True
+박서연,q150,support − opposite,q150_C,False,True
+박서연,q150,support − opposite_a1,q150_C,False,True
+박서연,q150,support만,q150_C,True,True
+박서연,q151,support − opposite,q151_D,True,True
+박서연,q151,support − opposite_a1,q151_D,True,True
+박서연,q151,support만,q151_D,False,True
+박서연,q152,support − opposite,q152_A,True,True
+박서연,q152,support − opposite_a1,q152_A,True,True
+박서연,q152,support만,q152_A,True,True
+박서연,q153,support − opposite,q153_B,True,True
+박서연,q153,support − opposite_a1,q153_B,False,True
+박서연,q153,support만,q153_B,True,True
+박서연,q154,support − opposite,q154_C,True,True
+박서연,q154,support − opposite_a1,q154_C,True,True
+박서연,q154,support만,q154_C,True,True
+박서연,q155,support − opposite,q155_C,False,True
+박서연,q155,support − opposite_a1,q155_C,False,True
+박서연,q155,support만,q155_C,False,True
+박서연,q156,support − opposite,q156_B,False,True
+박서연,q156,support − opposite_a1,q156_B,False,True
+박서연,q156,support만,q156_B,False,True
+박서연,q157,support − opposite,q157_D,False,True
+박서연,q157,support − opposite_a1,q157_D,False,True
+박서연,q157,support만,q157_D,False,True
+박서연,q158,support − opposite,q158_D,False,True
+박서연,q158,support − opposite_a1,q158_D,False,True
+박서연,q158,support만,q158_D,False,False
+박서연,q159,support − opposite,q159_B,False,False
+박서연,q159,support − opposite_a1,q159_B,False,False
+박서연,q159,support만,q159_B,False,False
+박서연,q160,support − opposite,q160_D,True,True
+박서연,q160,support − opposite_a1,q160_D,True,True
+박서연,q160,support만,q160_D,True,True
+박서연,q161,support − opposite,q161_B,False,True
+박서연,q161,support − opposite_a1,q161_B,False,True
+박서연,q161,support만,q161_B,False,True
+박서연,q162,support − opposite,q162_B,False,True
+박서연,q162,support − opposite_a1,q162_B,True,True
+박서연,q162,support만,q162_B,False,True
+박서연,q163,support − opposite,q163_C,False,True
+박서연,q163,support − opposite_a1,q163_C,False,True
+박서연,q163,support만,q163_C,False,True
+박서연,q164,support − opposite,q164_C,True,True
+박서연,q164,support − opposite_a1,q164_C,True,True
+박서연,q164,support만,q164_C,True,True
+박서연,q165,support − opposite,q165_C,False,False
+박서연,q165,support − opposite_a1,q165_C,False,True
+박서연,q165,support만,q165_C,False,False
+박서연,q166,support − opposite,q166_B,False,False
+박서연,q166,support − opposite_a1,q166_B,False,False
+박서연,q166,support만,q166_B,False,False
+박서연,q167,support − opposite,q167_C,False,False
+박서연,q167,support − opposite_a1,q167_C,False,False
+박서연,q167,support만,q167_C,False,False
+박서연,q168,support − opposite,q168_A,False,False
+박서연,q168,support − opposite_a1,q168_A,False,False
+박서연,q168,support만,q168_A,False,False
+박서연,q169,support − opposite,q169_B,False,True
+박서연,q169,support − opposite_a1,q169_B,False,True
+박서연,q169,support만,q169_B,False,True
+박서연,q170,support − opposite,q170_C,True,True
+박서연,q170,support − opposite_a1,q170_C,True,True
+박서연,q170,support만,q170_C,True,True
+박서연,q171,support − opposite,q171_B,False,True
+박서연,q171,support − opposite_a1,q171_B,False,True
+박서연,q171,support만,q171_B,False,True
+박서연,q172,support − opposite,q172_B,True,True
+박서연,q172,support − opposite_a1,q172_B,True,True
+박서연,q172,support만,q172_B,True,True
+박서연,q173,support − opposite,q173_B,True,True
+박서연,q173,support − opposite_a1,q173_B,True,True
+박서연,q173,support만,q173_B,True,True
+박서연,q174,support − opposite,q174_B,True,True
+박서연,q174,support − opposite_a1,q174_B,True,True
+박서연,q174,support만,q174_B,True,True
+박서연,q175,support − opposite,q175_B,True,True
+박서연,q175,support − opposite_a1,q175_B,True,True
+박서연,q175,support만,q175_B,True,True
+박서연,q176,support − opposite,q176_B,True,True
+박서연,q176,support − opposite_a1,q176_B,True,True
+박서연,q176,support만,q176_B,True,True
+박서연,q177,support − opposite,q177_D,False,True
+박서연,q177,support − opposite_a1,q177_D,False,False
+박서연,q177,support만,q177_D,False,True
+박서연,q178,support − opposite,q178_D,True,True
+박서연,q178,support − opposite_a1,q178_D,True,True
+박서연,q178,support만,q178_D,True,True
+박서연,q179,support − opposite,q179_C,True,True
+박서연,q179,support − opposite_a1,q179_C,True,True
+박서연,q179,support만,q179_C,True,True
+박서연,q180,support − opposite,q180_D,True,True
+박서연,q180,support − opposite_a1,q180_D,True,True
+박서연,q180,support만,q180_D,True,True
+박서연,q181,support − opposite,q181_D,False,True
+박서연,q181,support − opposite_a1,q181_D,False,False
+박서연,q181,support만,q181_D,False,True
+박서연,q182,support − opposite,q182_B,False,False
+박서연,q182,support − opposite_a1,q182_B,False,False
+박서연,q182,support만,q182_B,False,False
+박서연,q183,support − opposite,q183_B,True,True
+박서연,q183,support − opposite_a1,q183_B,True,True
+박서연,q183,support만,q183_B,True,True
+박서연,q184,support − opposite,q184_D,True,True
+박서연,q184,support − opposite_a1,q184_D,True,True
+박서연,q184,support만,q184_D,True,True
+박서연,q185,support − opposite,q185_B,True,True
+박서연,q185,support − opposite_a1,q185_B,True,True
+박서연,q185,support만,q185_B,True,True
+박서연,q186,support − opposite,q186_B,False,False
+박서연,q186,support − opposite_a1,q186_B,False,False
+박서연,q186,support만,q186_B,False,False
+박서연,q187,support − opposite,q187_C,False,True
+박서연,q187,support − opposite_a1,q187_C,False,True
+박서연,q187,support만,q187_C,False,True
+박서연,q188,support − opposite,q188_D,True,True
+박서연,q188,support − opposite_a1,q188_D,True,True
+박서연,q188,support만,q188_D,True,True
+박서연,q189,support − opposite,q189_D,True,True
+박서연,q189,support − opposite_a1,q189_D,True,True
+박서연,q189,support만,q189_D,True,True
+박서연,q190,support − opposite,q190_D,False,True
+박서연,q190,support − opposite_a1,q190_D,False,True
+박서연,q190,support만,q190_D,False,False
+박서연,q191,support − opposite,q191_B,False,False
+박서연,q191,support − opposite_a1,q191_B,False,False
+박서연,q191,support만,q191_B,False,True
+박서연,q192,support − opposite,q192_C,True,True
+박서연,q192,support − opposite_a1,q192_C,True,True
+박서연,q192,support만,q192_C,True,True
+박서연,q193,support − opposite,q193_A,False,True
+박서연,q193,support − opposite_a1,q193_A,True,True
+박서연,q193,support만,q193_A,False,True
+박서연,q194,support − opposite,q194_C,False,False
+박서연,q194,support − opposite_a1,q194_C,False,False
+박서연,q194,support만,q194_C,False,False
+박서연,q195,support − opposite,q195_D,True,True
+박서연,q195,support − opposite_a1,q195_D,True,True
+박서연,q195,support만,q195_D,True,True
+박서연,q196,support − opposite,q196_A,True,True
+박서연,q196,support − opposite_a1,q196_A,True,True
+박서연,q196,support만,q196_A,True,True
+박서연,q197,support − opposite,q197_D,False,False
+박서연,q197,support − opposite_a1,q197_D,False,False
+박서연,q197,support만,q197_D,False,False
+박서연,q198,support − opposite,q198_C,True,True
+박서연,q198,support − opposite_a1,q198_C,True,True
+박서연,q198,support만,q198_C,True,True
+박서연,q199,support − opposite,q199_B,False,False
+박서연,q199,support − opposite_a1,q199_B,False,True
+박서연,q199,support만,q199_B,False,False
+박서연,q200,support − opposite,q200_A,False,True
+박서연,q200,support − opposite_a1,q200_A,False,True
+박서연,q200,support만,q200_A,False,False
+박서연,q201,support − opposite,q201_B,False,True
+박서연,q201,support − opposite_a1,q201_B,False,True
+박서연,q201,support만,q201_B,False,True
+박서연,q202,support − opposite,q202_D,False,False
+박서연,q202,support − opposite_a1,q202_D,False,False
+박서연,q202,support만,q202_D,False,False
+박서연,q203,support − opposite,q203_C,True,True
+박서연,q203,support − opposite_a1,q203_C,True,True
+박서연,q203,support만,q203_C,True,True
+박서연,q204,support − opposite,q204_A,False,True
+박서연,q204,support − opposite_a1,q204_A,False,True
+박서연,q204,support만,q204_A,False,True
+박서연,q205,support − opposite,q205_D,True,True
+박서연,q205,support − opposite_a1,q205_D,True,True
+박서연,q205,support만,q205_D,True,True
+박서연,q206,support − opposite,q206_D,False,True
+박서연,q206,support − opposite_a1,q206_D,False,True
+박서연,q206,support만,q206_D,False,True
+박서연,q207,support − opposite,q207_D,True,True
+박서연,q207,support − opposite_a1,q207_D,True,True
+박서연,q207,support만,q207_D,True,True
+박서연,q208,support − opposite,q208_C,False,True
+박서연,q208,support − opposite_a1,q208_C,False,True
+박서연,q208,support만,q208_C,False,True
+박서연,q209,support − opposite,q209_D,False,False
+박서연,q209,support − opposite_a1,q209_D,False,False
+박서연,q209,support만,q209_D,False,False
+박서연,q210,support − opposite,q210_A,False,False
+박서연,q210,support − opposite_a1,q210_A,False,False
+박서연,q210,support만,q210_A,False,False
+박서연,q211,support − opposite,q211_A,False,False
+박서연,q211,support − opposite_a1,q211_A,False,True
+박서연,q211,support만,q211_A,False,False
+박서연,q212,support − opposite,q212_A,False,False
+박서연,q212,support − opposite_a1,q212_A,False,False
+박서연,q212,support만,q212_A,False,False
+박서연,q213,support − opposite,q213_D,False,True
+박서연,q213,support − opposite_a1,q213_D,False,True
+박서연,q213,support만,q213_D,False,True
+박서연,q214,support − opposite,q214_C,True,True
+박서연,q214,support − opposite_a1,q214_C,True,True
+박서연,q214,support만,q214_C,True,True
+박서연,q215,support − opposite,q215_A,False,False
+박서연,q215,support − opposite_a1,q215_A,False,False
+박서연,q215,support만,q215_A,False,False
+박서연,q216,support − opposite,q216_A,True,True
+박서연,q216,support − opposite_a1,q216_A,True,True
+박서연,q216,support만,q216_A,True,True
+박서연,q217,support − opposite,q217_A,True,True
+박서연,q217,support − opposite_a1,q217_A,True,True
+박서연,q217,support만,q217_A,True,True
+박서연,q218,support − opposite,q218_B,False,True
+박서연,q218,support − opposite_a1,q218_B,False,True
+박서연,q218,support만,q218_B,False,True
+박서연,q219,support − opposite,q219_B,True,True
+박서연,q219,support − opposite_a1,q219_B,False,True
+박서연,q219,support만,q219_B,True,True
+박서연,q220,support − opposite,q220_B,True,True
+박서연,q220,support − opposite_a1,q220_B,True,True
+박서연,q220,support만,q220_B,True,True
+박서연,q221,support − opposite,q221_D,True,True
+박서연,q221,support − opposite_a1,q221_D,True,True
+박서연,q221,support만,q221_D,True,True
+박서연,q222,support − opposite,q222_A,False,True
+박서연,q222,support − opposite_a1,q222_A,False,True
+박서연,q222,support만,q222_A,False,True
+박서연,q223,support − opposite,q223_B,False,False
+박서연,q223,support − opposite_a1,q223_B,False,False
+박서연,q223,support만,q223_B,False,False
+박서연,q224,support − opposite,q224_B,False,True
+박서연,q224,support − opposite_a1,q224_B,False,True
+박서연,q224,support만,q224_B,True,True
+박서연,q225,support − opposite,q225_B,False,False
+박서연,q225,support − opposite_a1,q225_B,False,False
+박서연,q225,support만,q225_B,False,False
+박서연,q226,support − opposite,q226_C,True,True
+박서연,q226,support − opposite_a1,q226_C,True,True
+박서연,q226,support만,q226_C,True,True
+박서연,q227,support − opposite,q227_C,True,True
+박서연,q227,support − opposite_a1,q227_C,True,True
+박서연,q227,support만,q227_C,True,True
+박서연,q228,support − opposite,q228_C,True,True
+박서연,q228,support − opposite_a1,q228_C,True,True
+박서연,q228,support만,q228_C,True,True
+박서연,q229,support − opposite,q229_C,True,True
+박서연,q229,support − opposite_a1,q229_C,True,True
+박서연,q229,support만,q229_C,True,True
+박서연,q230,support − opposite,q230_D,False,True
+박서연,q230,support − opposite_a1,q230_D,False,True
+박서연,q230,support만,q230_D,False,False
+박서연,q231,support − opposite,q231_D,True,True
+박서연,q231,support − opposite_a1,q231_D,False,True
+박서연,q231,support만,q231_D,True,True
+박서연,q232,support − opposite,q232_C,True,True
+박서연,q232,support − opposite_a1,q232_C,True,True
+박서연,q232,support만,q232_C,True,True
+박서연,q233,support − opposite,q233_D,True,True
+박서연,q233,support − opposite_a1,q233_D,True,True
+박서연,q233,support만,q233_D,True,True
+박서연,q234,support − opposite,q234_A,True,True
+박서연,q234,support − opposite_a1,q234_A,True,True
+박서연,q234,support만,q234_A,True,True
+박서연,q235,support − opposite,q235_D,True,True
+박서연,q235,support − opposite_a1,q235_D,True,True
+박서연,q235,support만,q235_D,False,True
+박서연,q236,support − opposite,q236_A,False,False
+박서연,q236,support − opposite_a1,q236_A,False,False
+박서연,q236,support만,q236_A,False,False
+박서연,q237,support − opposite,q237_C,False,False
+박서연,q237,support − opposite_a1,q237_C,False,False
+박서연,q237,support만,q237_C,False,False
+박서연,q238,support − opposite,q238_B,False,True
+박서연,q238,support − opposite_a1,q238_B,False,False
+박서연,q238,support만,q238_B,False,True
+박서연,q239,support − opposite,q239_D,False,False
+박서연,q239,support − opposite_a1,q239_D,False,True
+박서연,q239,support만,q239_D,False,False
+박서연,q240,support − opposite,q240_D,False,True
+박서연,q240,support − opposite_a1,q240_D,False,True
+박서연,q240,support만,q240_D,False,True
+박서연,q241,support − opposite,q241_B,False,False
+박서연,q241,support − opposite_a1,q241_B,False,False
+박서연,q241,support만,q241_B,False,False
+박서연,q242,support − opposite,q242_C,False,False
+박서연,q242,support − opposite_a1,q242_C,False,False
+박서연,q242,support만,q242_C,False,False
+박서연,q243,support − opposite,q243_D,False,False
+박서연,q243,support − opposite_a1,q243_D,False,False
+박서연,q243,support만,q243_D,False,False
+박서연,q244,support − opposite,q244_A,False,True
+박서연,q244,support − opposite_a1,q244_A,False,True
+박서연,q244,support만,q244_A,False,True
+박서연,q245,support − opposite,q245_A,True,True
+박서연,q245,support − opposite_a1,q245_A,True,True
+박서연,q245,support만,q245_A,True,True
+박서연,q246,support − opposite,q246_D,False,False
+박서연,q246,support − opposite_a1,q246_D,False,True
+박서연,q246,support만,q246_D,False,False
+박서연,q247,support − opposite,q247_C,False,False
+박서연,q247,support − opposite_a1,q247_C,False,False
+박서연,q247,support만,q247_C,False,False
+박서연,q248,support − opposite,q248_B,False,False
+박서연,q248,support − opposite_a1,q248_B,False,False
+박서연,q248,support만,q248_B,False,True
+박서연,q249,support − opposite,q249_A,False,True
+박서연,q249,support − opposite_a1,q249_A,False,True
+박서연,q249,support만,q249_A,True,True
+박서연,q250,support − opposite,q250_C,False,True
+박서연,q250,support − opposite_a1,q250_C,False,True
+박서연,q250,support만,q250_C,False,True
+박서연,q251,support − opposite,q251_D,False,False
+박서연,q251,support − opposite_a1,q251_D,False,False
+박서연,q251,support만,q251_D,False,False
+박서연,q252,support − opposite,q252_A,False,False
+박서연,q252,support − opposite_a1,q252_A,False,False
+박서연,q252,support만,q252_A,False,False
+박서연,q253,support − opposite,q253_B,True,True
+박서연,q253,support − opposite_a1,q253_B,True,True
+박서연,q253,support만,q253_B,True,True
+박서연,q254,support − opposite,q254_A,False,False
+박서연,q254,support − opposite_a1,q254_A,False,False
+박서연,q254,support만,q254_A,False,False
+박서연,q255,support − opposite,q255_D,False,False
+박서연,q255,support − opposite_a1,q255_D,False,False
+박서연,q255,support만,q255_D,False,False
+박서연,q256,support − opposite,q256_B,True,True
+박서연,q256,support − opposite_a1,q256_B,True,True
+박서연,q256,support만,q256_B,True,True
+박서연,q257,support − opposite,q257_C,False,True
+박서연,q257,support − opposite_a1,q257_C,False,False
+박서연,q257,support만,q257_C,False,True
+박서연,q258,support − opposite,q258_B,True,True
+박서연,q258,support − opposite_a1,q258_B,True,True
+박서연,q258,support만,q258_B,True,True
+박서연,q259,support − opposite,q259_D,True,True
+박서연,q259,support − opposite_a1,q259_D,True,True
+박서연,q259,support만,q259_D,True,True
+박서연,q260,support − opposite,q260_B,True,True
+박서연,q260,support − opposite_a1,q260_B,True,True
+박서연,q260,support만,q260_B,True,True
+박서연,q261,support − opposite,q261_C,True,True
+박서연,q261,support − opposite_a1,q261_C,True,True
+박서연,q261,support만,q261_C,True,True
+박서연,q262,support − opposite,q262_B,False,True
+박서연,q262,support − opposite_a1,q262_B,True,True
+박서연,q262,support만,q262_B,False,True
+박서연,q263,support − opposite,q263_B,True,True
+박서연,q263,support − opposite_a1,q263_B,True,True
+박서연,q263,support만,q263_B,True,True
+박서연,q264,support − opposite,q264_D,False,True
+박서연,q264,support − opposite_a1,q264_D,False,True
+박서연,q264,support만,q264_D,False,False
+박서연,q265,support − opposite,q265_D,False,False
+박서연,q265,support − opposite_a1,q265_D,False,False
+박서연,q265,support만,q265_D,False,False
+박서연,q266,support − opposite,q266_B,False,False
+박서연,q266,support − opposite_a1,q266_B,False,False
+박서연,q266,support만,q266_B,False,False
+박서연,q267,support − opposite,q267_A,False,False
+박서연,q267,support − opposite_a1,q267_A,False,False
+박서연,q267,support만,q267_A,False,False
+박서연,q268,support − opposite,q268_D,False,False
+박서연,q268,support − opposite_a1,q268_D,False,False
+박서연,q268,support만,q268_D,False,False
+박서연,q269,support − opposite,q269_C,True,True
+박서연,q269,support − opposite_a1,q269_C,True,True
+박서연,q269,support만,q269_C,False,True
+박서연,q270,support − opposite,q270_A,True,True
+박서연,q270,support − opposite_a1,q270_A,True,True
+박서연,q270,support만,q270_A,True,True
+박서연,q271,support − opposite,q271_A,False,False
+박서연,q271,support − opposite_a1,q271_A,False,False
+박서연,q271,support만,q271_A,False,False
+박서연,q272,support − opposite,q272_C,False,False
+박서연,q272,support − opposite_a1,q272_C,False,False
+박서연,q272,support만,q272_C,False,False
+박서연,q273,support − opposite,q273_A,False,True
+박서연,q273,support − opposite_a1,q273_A,True,True
+박서연,q273,support만,q273_A,False,True
+박서연,q274,support − opposite,q274_A,False,False
+박서연,q274,support − opposite_a1,q274_A,False,False
+박서연,q274,support만,q274_A,False,False
+박서연,q275,support − opposite,q275_B,False,False
+박서연,q275,support − opposite_a1,q275_B,False,True
+박서연,q275,support만,q275_B,False,False
+박서연,q276,support − opposite,q276_C,False,False
+박서연,q276,support − opposite_a1,q276_C,False,False
+박서연,q276,support만,q276_C,False,False
+박서연,q277,support − opposite,q277_C,False,False
+박서연,q277,support − opposite_a1,q277_C,False,False
+박서연,q277,support만,q277_C,False,False
+박서연,q278,support − opposite,q278_C,True,True
+박서연,q278,support − opposite_a1,q278_C,True,True
+박서연,q278,support만,q278_C,True,True
+박서연,q279,support − opposite,q279_A,True,True
+박서연,q279,support − opposite_a1,q279_A,True,True
+박서연,q279,support만,q279_A,True,True
+박서연,q280,support − opposite,q280_D,False,False
+박서연,q280,support − opposite_a1,q280_D,False,False
+박서연,q280,support만,q280_D,False,False
+박서연,q281,support − opposite,q281_B,False,False
+박서연,q281,support − opposite_a1,q281_B,False,False
+박서연,q281,support만,q281_B,False,False
+박서연,q282,support − opposite,q282_C,False,True
+박서연,q282,support − opposite_a1,q282_C,False,True
+박서연,q282,support만,q282_C,False,True
+박서연,q283,support − opposite,q283_B,True,True
+박서연,q283,support − opposite_a1,q283_B,True,True
+박서연,q283,support만,q283_B,False,True
+박서연,q284,support − opposite,q284_C,False,False
+박서연,q284,support − opposite_a1,q284_C,False,False
+박서연,q284,support만,q284_C,False,False
+박서연,q285,support − opposite,q285_A,True,True
+박서연,q285,support − opposite_a1,q285_A,True,True
+박서연,q285,support만,q285_A,False,False
+박서연,q286,support − opposite,q286_D,False,True
+박서연,q286,support − opposite_a1,q286_D,False,True
+박서연,q286,support만,q286_D,False,True
+박서연,q287,support − opposite,q287_B,False,False
+박서연,q287,support − opposite_a1,q287_B,False,False
+박서연,q287,support만,q287_B,False,False
+박서연,q288,support − opposite,q288_C,False,False
+박서연,q288,support − opposite_a1,q288_C,False,False
+박서연,q288,support만,q288_C,False,False
+박서연,q289,support − opposite,q289_A,False,False
+박서연,q289,support − opposite_a1,q289_A,False,False
+박서연,q289,support만,q289_A,False,False
+박서연,q290,support − opposite,q290_C,False,True
+박서연,q290,support − opposite_a1,q290_C,False,True
+박서연,q290,support만,q290_C,False,True
+박서연,q291,support − opposite,q291_C,True,True
+박서연,q291,support − opposite_a1,q291_C,True,True
+박서연,q291,support만,q291_C,True,True
+박서연,q292,support − opposite,q292_B,False,True
+박서연,q292,support − opposite_a1,q292_B,False,False
+박서연,q292,support만,q292_B,False,True
+박서연,q293,support − opposite,q293_A,False,False
+박서연,q293,support − opposite_a1,q293_A,False,True
+박서연,q293,support만,q293_A,False,False
+박서연,q294,support − opposite,q294_B,False,True
+박서연,q294,support − opposite_a1,q294_B,False,True
+박서연,q294,support만,q294_B,False,True
+박서연,q295,support − opposite,q295_D,True,True
+박서연,q295,support − opposite_a1,q295_D,True,True
+박서연,q295,support만,q295_D,True,True
+박서연,q296,support − opposite,q296_C,False,False
+박서연,q296,support − opposite_a1,q296_C,False,False
+박서연,q296,support만,q296_C,False,False
+박서연,q297,support − opposite,q297_B,False,True
+박서연,q297,support − opposite_a1,q297_B,False,True
+박서연,q297,support만,q297_B,False,False
+박서연,q298,support − opposite,q298_A,True,True
+박서연,q298,support − opposite_a1,q298_A,True,True
+박서연,q298,support만,q298_A,True,True
+박서연,q299,support − opposite,q299_A,False,True
+박서연,q299,support − opposite_a1,q299_A,False,True
+박서연,q299,support만,q299_A,False,False
+박서연,q300,support − opposite,q300_D,False,False
+박서연,q300,support − opposite_a1,q300_D,False,False
+박서연,q300,support만,q300_D,False,False
