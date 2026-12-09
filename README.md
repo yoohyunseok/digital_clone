@@ -16,7 +16,7 @@
 | 검증 1 | 페르소나 2명 투영 (`check_persona_projection.py`) | 완료 |
 | 검증 2 | 정답 라벨 100쌍과 Jev 비교 (`check_label_agreement.py`) | 완료 |
 | 데모 | 고른 답으로 다른 질문의 답을 예측 (`clone_demo.py`) | 최소 버전 |
-| 프로필 | 그래프 → profile.json → Gemini PROFILE.md (인용 검사), Jev 검증은 구현만 | 생성 완료, Gemini 비교는 한도 대기 |
+| 프로필 | 그래프 → profile.json → LLM PROFILE.md (인용 검사), Jev 검증은 구현만 | 생성 완료, Groq로 5-fold 비교(부분집합) 완료 |
 | 데모 2 | 레퍼런스형 근거 선택(검색 + 1홉), LLM·Jev 없음 (`clone_chat_demo.py`) | A/B 비교 완료, C(Jev 재순위)는 대기 |
 | 다음 | 실제 사용자 데이터, 피드백 학습, 가치관 요약, 웹 UI | 미착수 |
 
@@ -82,23 +82,29 @@ python scripts/clone_demo.py --eval                                 # 두 페르
    - 조건 후보: opposite_a1 상위 5% 쌍
    - 미확인: 연결이 없는 선택
    - 모든 항목에 질문 번호가 붙는다.
-2. `write_profile_md.py` (Gemini): `profile.json`에 든 질문·선택만 보고 주장 목록(JSON)을 쓴다. 각 주장은 `kind`, `text`, `evidence_ids`, `counter_ids`를 갖는다.
+2. `write_profile_md.py` (LLM: `--llm gemini|groq|local`): `profile.json`에 든 질문·선택만 보고 주장 목록(JSON)을 쓴다. 각 주장은 `kind`, `text`, `evidence_ids`, `counter_ids`를 갖는다.
    - 다음 조건 중 하나라도 어기면 다시 쓰게 한다(최대 2번): 근거 번호가 없음, 프로필에 없는 번호를 인용함, 본문에 번호를 씀, 성격 유형·심리 상태 표현을 씀.
    - 통과한 주장을 요약 / 판단 원칙 / 조건 / 미확인 순서로 `PROFILE.md`에 쓴다.
 3. `verify_profile_claims.py` (Jev): 레퍼런스의 주장 검증(supported ≥ 0.75, overgeneralized ≤ 0.25)을 구현했다. **유료라 실행하지 않았다.** 두 페르소나 46개 주장 기준 예상 비용은 약 $0.002다. Jev 관련성이 사람 판단과 거의 맞지 않았으므로(AUC 0.55) 실행하더라도 참고용이다.
 
 결과물: [김도윤](data/processed/profile/김도윤/PROFILE.md), [박서연](data/processed/profile/박서연/PROFILE.md)
 
-**프로필이 예측을 돕는가** (5-fold: 240개 답으로 프로필을 만들고 가린 60개를 예측, top-1 / top-2, [전체](data/processed/profile/ablation_no_llm.md))
+**프로필이 예측을 돕는가** (5-fold: 240개 답으로 프로필을 만들고 가린 답을 예측, top-1 / top-2)
 
-| 페르소나 | B (검색 + 그래프) | B + 프로필(규칙) | B + 프로필 + Gemini |
+LLM은 무료 Groq API(`qwen/qwen3.8-27b`, temperature 0)로 돌렸다. 하루 토큰 한도 때문에 fold마다 **미리 정한 16문항**(섞인 순서의 앞 16개)만 평가했고, 세 방법 모두 같은 문항이다(페르소나당 n=80). 괄호는 Wilson 95% CI. 전체: [ablation_groq_k16.md](data/processed/profile/ablation_groq_k16.md)
+
+| 페르소나 | B (검색 + 그래프) | B + 프로필(규칙) | B + 프로필 + LLM |
 |---|---|---|---|
-| 김도윤 | 0.42 / 0.69 | 0.43 / 0.70 | 미실행 |
-| 박서연 | 0.39 / 0.64 | 0.37 / 0.64 | 미실행 |
+| 김도윤 top-1 | 0.44 (0.33–0.55) | 0.48 (0.37–0.58) | 0.51 (0.40–0.62) |
+| 김도윤 top-2 | 0.69 (0.58–0.78) | 0.71 (0.61–0.80) | 0.81 (0.71–0.88) |
+| 박서연 top-1 | 0.43 (0.32–0.53) | 0.41 (0.31–0.52) | 0.40 (0.30–0.51) |
+| 박서연 top-2 | 0.71 (0.61–0.80) | 0.73 (0.62–0.81) | 0.60 (0.49–0.70) |
 
-- 규칙 방식(성향 군집 근거 노드와의 support를 더함)은 차이가 없다. 같은 그래프 정보를 한 번 더 더하는 셈이라 예상된 결과다.
-- Gemini 방식은 `eval_profile.py`에 구현되어 있지만, Gemini **무료 등급 한도(모델당 하루 20회)**에 걸려 멈췄다. 약 610회 호출이 필요하고, 결제를 켠 키로 `python eval_profile.py`를 실행하면 된다.
-- 최종 답변: `clone_chat_demo.py --answer`는 Gemini가 PROFILE.md와 근거 10개로 짧은 답을 쓴다(predicted_choice, confidence, evidence, counterevidence, follow_up). 선택은 그래프 점수로 하고, `--llm-pick`을 주면 Gemini가 고른다. 인용은 주어진 근거 번호만 허용한다.
+- **LLM이 일관되게 낫지 않다.** 김도윤은 top-2가 0.69 → 0.81로 올랐지만(짝지은 부호 검정 p=0.03), 박서연은 top-2가 0.71 → 0.60으로 떨어졌다(p=0.11). top-1은 두 사람 모두 차이가 유의하지 않다(p=0.31, 0.83). 표본이 작고 두 페르소나 방향이 반대라 "LLM 프로필이 예측을 돕는다"고 말할 근거는 아직 없다.
+- 규칙 방식(성향 군집 근거 노드와의 support를 더함)은 차이가 없다. 같은 그래프 정보를 한 번 더 더하는 셈이라 예상된 결과다. 전체 300문항으로도 같다(김도윤 0.42/0.69 → 0.43/0.70, 박서연 0.39/0.64 → 0.37/0.64, [ablation_no_llm.md](data/processed/profile/ablation_no_llm.md)).
+- 흔들린 답은 분석용으로만 나눠 봤다(문항 4·6개라 해석하지 않는다).
+- 사용량: Groq 호출 30회, 입력 약 11.2만 토큰, 출력 약 1.1만 토큰(무료). 응답은 `data/interim/llm_cache.jsonl`에 저장되어 다시 실행하면 이어서 한다. 전체 60문항/fold는 약 45만 토큰이라 무료 하루 한도로는 이틀 이상 걸린다.
+- 최종 답변: `clone_chat_demo.py --answer [--llm groq]`는 LLM이 PROFILE.md와 근거 10개로 짧은 답을 쓴다(predicted_choice, confidence, evidence, counterevidence, follow_up). 선택은 그래프 점수로 하고, `--llm-pick`을 주면 LLM이 고른다. 인용은 주어진 근거 번호만 허용한다. 예: 김도윤 q123은 C(덜 중요한 범위를 버린다)를 "높음"으로 예측했고 근거로 q129·q299·q085를 들었지만, 실제 답은 D였다. 이 시연용 PROFILE.md는 그 질문의 답까지 포함해 만든 것이라 평가에는 쓰지 않는다.
 
 ## 레퍼런스 설계와 비교
 
@@ -143,7 +149,8 @@ python scripts/clone_demo.py --eval                                 # 두 페르
 - 엣지의 관련성 판정이 사람 기준과 거의 맞지 않는다 (위 표).
 - 페르소나는 일관되게 만든 가상 인물이라, 실제 사람보다 예측이 쉬울 수 있다.
 - 데모 점수는 연결 수가 많은 선택지에 `opposite_a1`이 누적되어 불리해지는 경향이 있다(공식은 고정, 조정하지 않음).
-- Gemini 무료 등급은 모델당 하루 20회라 평가를 다 돌리지 못했다. `.env`의 `GEMINI_MODEL=gemini-2.5-flash`는 새 사용자에게 막혀 있어 `gemini-3.5-flash`로 돌렸다.
+- LLM 평가는 무료 API 한도 때문에 fold당 16문항 부분집합만 했다(페르소나당 80문항). Gemini 무료 등급은 모델당 하루 20회라 Groq로 바꿨다. 전체 데이터 PROFILE.md는 Gemini(`gemini-3.5-flash`; `gemini-2.5-flash`는 새 사용자에게 막힘)로, fold 프로필은 Groq로 써서 모델이 다르다.
+- Groq는 JSON 형식만 강제하고 스키마는 강제하지 않는다. 빠진 칸은 검사에서 다시 쓰게 한다.
 - 새 자유 질문은 `clone_chat_demo.py --ask`가 가장 가까운 기존 질문으로 대신 답할 뿐이다. 진짜 질문 정규화와 새 질문의 Jev 판정은 없다.
 
 ## 다음 단계

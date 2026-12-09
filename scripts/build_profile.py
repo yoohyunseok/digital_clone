@@ -49,14 +49,15 @@ def build_profile(answers, nodes, edges, exclude=()):
     G = nx.Graph()
     G.add_nodes_from(chosen)
     G.add_weighted_edges_from(pe.loc[pe.support >= SUPPORT_T, ["left", "right", "support"]].itertuples(index=False))
-    comms = sorted(nx.community.louvain_communities(G, weight="weight", seed=SEED), key=len, reverse=True)
+    comms = sorted(nx.community.louvain_communities(G, weight="weight", seed=SEED), key=lambda c: (-len(c), min(c)))
     tendencies = []
     for c in comms:
         if len(c) < MIN_CLUSTER:
             continue
+        c = sorted(c)  # 집합 순서(해시)에 따라 동점 순서가 바뀌지 않게
         sub = G.subgraph(c)
-        ranked = sorted(c, key=lambda n: -sub.degree(n, weight="weight"))
-        cats = pd.Series([info.category[n] for n in c]).value_counts()
+        ranked = sorted(c, key=lambda n: (-sub.degree(n, weight="weight"), n))
+        cats = pd.Series([info.category[n] for n in c]).value_counts().sort_index().sort_values(ascending=False, kind="stable")
         tendencies.append({"id": f"T{len(tendencies) + 1}", "size": len(c),
                            "categories": cats.head(3).to_dict(),
                            "evidence": [dict(item(n, info), internal_support=round(sub.degree(n, weight="weight"), 2))

@@ -75,7 +75,7 @@ def confidence(scores):
     return "높음" if m >= 1.0 else ("보통" if m >= 0.3 else "낮음")
 
 
-def show(spec, qid, ask, g, emb, answer=False, llm_pick=False):
+def show(spec, qid, ask, g, emb, answer=False, llm_pick=False, llm_backend=None):
     nodes, idx, W, S, A, has = g
     answers = load_answers(spec, nodes)
     query_vec = None
@@ -108,7 +108,7 @@ def show(spec, qid, ask, g, emb, answer=False, llm_pick=False):
         for c in [c for c in contrib[::-1] if W[p, c] < 0][:3]:
             print(f"  {W[p, c]:+.2f} [{src[c]}] {nodes.node_id[c]}: {nodes.question[c][:36]}… → {nodes.option_text[c]}")
     if answer:
-        final_answer(spec, ask or nodes.question[opts[0]], opts, cand, pick, confidence(sb), llm_pick, g, qid)
+        final_answer(spec, ask or nodes.question[opts[0]], opts, cand, pick, confidence(sb), llm_pick, g, qid, llm_backend)
 
 
 ANSWER_SCHEMA = {"type": "object", "properties": {
@@ -127,11 +127,11 @@ ANSWER_SYSTEM = ("너는 한 사람의 클론이다. 주어진 PROFILE과 '근�
 N_ANSWER_EVIDENCE = 10
 
 
-def final_answer(spec, question, opts, cand, pick, conf, llm_pick, g, qid):
+def final_answer(spec, question, opts, cand, pick, conf, llm_pick, g, qid, llm_backend=None):
     """Gemini가 PROFILE.md + 근거 10개로 짧은 답을 쓴다. 선택은 그래프 점수(기본) 또는 --llm-pick이면 Gemini."""
     import json
     from pathlib import Path
-    from gemini_client import Gemini
+    from llm_client import get_llm
     nodes, idx, W = g[0], g[1], g[2]
     prof = ROOT / "data/processed/profile" / Path(spec).stem / "PROFILE.md"
     if not prof.exists():
@@ -144,7 +144,7 @@ def final_answer(spec, question, opts, cand, pick, conf, llm_pick, g, qid):
     if not llm_pick and pick:
         lines += ["", f"선택은 이미 정해졌다: {pick[-1]} (확신 {conf}). predicted_choice와 confidence는 이 값을 그대로 쓰고, 그 이유를 근거 답으로 설명하라."]
     prompt = "\n".join(lines)
-    gem = Gemini()
+    gem = get_llm(llm_backend)
     for _ in range(3):
         out, _ = gem.json(prompt, ANSWER_SCHEMA, system=ANSWER_SYSTEM)
         bad = [e["qid"] for e in out["evidence"] + out["counterevidence"] if e["qid"] not in ev_ids]
@@ -155,7 +155,7 @@ def final_answer(spec, question, opts, cand, pick, conf, llm_pick, g, qid):
         sys.exit(f"근거 인용 검사 실패: {bad}")
     if not llm_pick and pick:
         out["predicted_choice"], out["confidence"] = pick[-1], conf
-    print(f"\n=== 클론 답변 (Gemini {gem.model}, 선택: {'Gemini' if llm_pick else '그래프 점수'}) ===")
+    print(f"\n=== 클론 답변 (LLM {gem.model}, 선택: {'LLM' if llm_pick else '그래프 점수'}) ===")
     if qid in load_answers(spec, nodes):
         print("※ 이 PROFILE.md는 이 질문의 실제 답까지 포함해 만들어졌다(시연용). 평가는 eval_profile.py의 fold 프로필로 한다.")
     print(json.dumps(out, ensure_ascii=False, indent=1))
@@ -203,6 +203,7 @@ def main():
     ap.add_argument("--rerank", action="store_true", help="C: Jev 재순위 (아직 막혀 있음)")
     ap.add_argument("--allow-jev", action="store_true", help="Jev 유료 호출 허용")
     ap.add_argument("--answer", action="store_true", help="Gemini가 PROFILE.md + 근거로 짧은 답을 쓴다")
+    ap.add_argument("--llm", help="gemini | local (기본: .env의 LLM_BACKEND)")
     ap.add_argument("--llm-pick", action="store_true", help="--answer에서 선택도 Gemini가 한다 (기본은 그래프 점수)")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
@@ -214,7 +215,7 @@ def main():
     if args.eval:
         evaluate(g, emb)
     elif args.persona and (args.question or args.ask):
-        show(args.persona, args.question, args.ask, g, emb, args.answer, args.llm_pick)
+        show(args.persona, args.question, args.ask, g, emb, args.answer, args.llm_pick, args.llm)
     else:
         ap.error("--eval 또는 --persona 와 (--question 또는 --ask) 를 주세요")
 
