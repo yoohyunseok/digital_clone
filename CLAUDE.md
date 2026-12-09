@@ -19,6 +19,7 @@ python build_5_edges.py           # → data/processed/option_edges.csv (fails i
 python check_jev_prompts.py       # Jev prompt validation batch (50 pairs × prompt conditions + 10 repeat calls), resumable
 python check_persona_projection.py   # persona projection check → data/processed/projection/
 python check_label_sheet.py       # 100-pair gold-label sheet → data/labels/
+python check_label_agreement.py   # human labels vs Jev → data/labels/agreement_report.md (only after all 100 pairs are labeled)
 ```
 
 There are no tests or linters. Deps: pandas, numpy, httpx, python-dotenv, networkx, openpyxl; build_2_embed also needs torch (CPU) + sentence-transformers. On Windows set `PYTHONIOENCODING=utf-8` for Korean console output. All CSVs are UTF-8 with BOM (`encoding="utf-8-sig"`).
@@ -27,7 +28,7 @@ There are no tests or linters. Deps: pandas, numpy, httpx, python-dotenv, networ
 
 - `scripts/jev_client.py` is the only place that talks to TypeSafe Jev (`POST https://api.typesafe.ai/v1/systemone`, model pinned to `jev-1.13.0`). It holds the prompt versions (`RELEVANCE`/`DIRECTION` dicts: v0 = presentation wording, v1 = descriptive levels, v2 = "same judgment axis" — rejected), `build_payload`, `edge_weights`, retry/backoff (429/529/5xx, honors `retry-after`), and a **stub mode** that returns same-shape fake answers with `model="STUB"` when no key is present. Key comes from `TYPESAFE_API_KEY` or `.env` (gitignored); never write it anywhere.
 - Production edges use **v1 + `other_options`** (the other three options of each question are included in `state`). Weights: `p_relevant = P(rel=3)+P(rel=4)`; `support/opposite/mixed = p_relevant × P(SAME/OPPOSITE/MIXED)`.
-- `opposite_a1 = P(rel≥2) × P(OPPOSITE)` is an **experimental** column: v1 relevance under-scores opposite-direction pairs (OPPOSITE pairs mean p_relevant 0.21 vs SAME 0.45), so `opposite` is tiny. Which column to use is to be decided with the gold labels, not yet settled.
+- `opposite_a1 = P(rel≥2) × P(OPPOSITE)` is an **experimental** column: v1 relevance under-scores opposite-direction pairs (OPPOSITE pairs mean p_relevant 0.21 vs SAME 0.45), so `opposite` is tiny. **Decision (2026-12-09, `data/labels/agreement_report.md`): use `opposite_a1`** for opposite edges — it ranks the human 낮아짐 pairs better (AUC 0.74 vs 0.66 on 100 pairs; 0.71 vs 0.61 on the 80 main pairs) and catches 16 of 20 at ≥0.2 vs 8 for `opposite`, but it fires on many unrelated pairs, so use it as a ranking or with a stricter threshold. Caveats: one labeler, n=100, CIs overlap. The same report shows Jev relevance barely tracks the human relevance label (AUC ~0.55, Spearman ~0.11), while direction agrees fairly (~70%, κ≈0.4); edge weights and prompts were not changed.
 - Jev is **not deterministic** (same payload → probabilities differ by up to ~0.1); a pinned version does not reproduce the same graph.
 - Resumability: build_4_jev_run / check_jev_prompts skip pairs already present in their `.jsonl`; build_4 writes unrecoverable failures to `jev_full_failures.jsonl` and a rerun retries them. Don't run build_4 on two machines at once (the folder is OneDrive-synced).
 - Embedding model is pinned by HF commit in `embeddings_meta.json`; build_3_candidates asserts node order matches it.
