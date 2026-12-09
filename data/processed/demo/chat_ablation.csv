@@ -1,0 +1,1801 @@
+﻿persona,qid,in_sample60,shaken,method,actual,pick,top1,top2,n_candidates
+김도윤,q001,False,False,A 임베딩만,q001_B,q001_A,False,False,48
+김도윤,q001,False,False,B A+그래프,q001_B,q001_B,True,True,48
+김도윤,q001,False,False,전체 그래프 (참고),q001_B,q001_B,True,True,48
+김도윤,q002,False,False,A 임베딩만,q002_C,q002_B,False,False,33
+김도윤,q002,False,False,B A+그래프,q002_C,q002_B,False,True,33
+김도윤,q002,False,False,전체 그래프 (참고),q002_C,q002_B,False,True,33
+김도윤,q003,False,False,A 임베딩만,q003_D,q003_C,False,False,50
+김도윤,q003,False,False,B A+그래프,q003_D,q003_D,True,True,50
+김도윤,q003,False,False,전체 그래프 (참고),q003_D,q003_D,True,True,50
+김도윤,q004,False,False,A 임베딩만,q004_C,q004_B,False,False,50
+김도윤,q004,False,False,B A+그래프,q004_C,q004_C,True,True,50
+김도윤,q004,False,False,전체 그래프 (참고),q004_C,q004_C,True,True,50
+김도윤,q005,False,False,A 임베딩만,q005_C,q005_B,False,True,50
+김도윤,q005,False,False,B A+그래프,q005_C,q005_B,False,True,50
+김도윤,q005,False,False,전체 그래프 (참고),q005_C,q005_B,False,True,50
+김도윤,q006,False,False,A 임베딩만,q006_D,q006_C,False,False,50
+김도윤,q006,False,False,B A+그래프,q006_D,q006_D,True,True,50
+김도윤,q006,False,False,전체 그래프 (참고),q006_D,q006_D,True,True,50
+김도윤,q007,False,False,A 임베딩만,q007_C,q007_A,False,False,50
+김도윤,q007,False,False,B A+그래프,q007_C,q007_A,False,False,50
+김도윤,q007,False,False,전체 그래프 (참고),q007_C,q007_A,False,False,50
+김도윤,q008,False,False,A 임베딩만,q008_D,q008_C,False,False,28
+김도윤,q008,False,False,B A+그래프,q008_D,q008_C,False,True,28
+김도윤,q008,False,False,전체 그래프 (참고),q008_D,q008_C,False,True,28
+김도윤,q009,False,False,A 임베딩만,q009_B,q009_B,True,True,50
+김도윤,q009,False,False,B A+그래프,q009_B,q009_D,False,True,50
+김도윤,q009,False,False,전체 그래프 (참고),q009_B,q009_D,False,True,50
+김도윤,q010,False,False,A 임베딩만,q010_A,q010_A,True,True,50
+김도윤,q010,False,False,B A+그래프,q010_A,q010_A,True,True,50
+김도윤,q010,False,False,전체 그래프 (참고),q010_A,q010_A,True,True,50
+김도윤,q011,False,False,A 임베딩만,q011_A,q011_B,False,False,50
+김도윤,q011,False,False,B A+그래프,q011_A,q011_C,False,False,50
+김도윤,q011,False,False,전체 그래프 (참고),q011_A,q011_C,False,False,50
+김도윤,q012,False,False,A 임베딩만,q012_D,q012_D,True,True,29
+김도윤,q012,False,False,B A+그래프,q012_D,q012_A,False,False,29
+김도윤,q012,False,False,전체 그래프 (참고),q012_D,q012_A,False,False,29
+김도윤,q013,True,False,A 임베딩만,q013_D,q013_C,False,True,50
+김도윤,q013,True,False,B A+그래프,q013_D,q013_C,False,False,50
+김도윤,q013,True,False,전체 그래프 (참고),q013_D,q013_C,False,False,50
+김도윤,q014,False,False,A 임베딩만,q014_A,q014_D,False,True,50
+김도윤,q014,False,False,B A+그래프,q014_A,q014_D,False,True,50
+김도윤,q014,False,False,전체 그래프 (참고),q014_A,q014_D,False,True,50
+김도윤,q015,False,False,A 임베딩만,q015_D,q015_D,True,True,50
+김도윤,q015,False,False,B A+그래프,q015_D,q015_D,True,True,50
+김도윤,q015,False,False,전체 그래프 (참고),q015_D,q015_D,True,True,50
+김도윤,q016,False,False,A 임베딩만,q016_C,q016_D,False,False,41
+김도윤,q016,False,False,B A+그래프,q016_C,q016_C,True,True,41
+김도윤,q016,False,False,전체 그래프 (참고),q016_C,q016_C,True,True,41
+김도윤,q017,False,False,A 임베딩만,q017_A,q017_C,False,True,40
+김도윤,q017,False,False,B A+그래프,q017_A,q017_C,False,False,40
+김도윤,q017,False,False,전체 그래프 (참고),q017_A,q017_C,False,False,40
+김도윤,q018,True,False,A 임베딩만,q018_A,q018_A,True,True,26
+김도윤,q018,True,False,B A+그래프,q018_A,q018_D,False,True,26
+김도윤,q018,True,False,전체 그래프 (참고),q018_A,q018_D,False,True,26
+김도윤,q019,False,False,A 임베딩만,q019_B,q019_B,True,True,32
+김도윤,q019,False,False,B A+그래프,q019_B,q019_C,False,True,32
+김도윤,q019,False,False,전체 그래프 (참고),q019_B,q019_C,False,True,32
+김도윤,q020,True,False,A 임베딩만,q020_D,q020_B,False,False,26
+김도윤,q020,True,False,B A+그래프,q020_D,q020_B,False,False,26
+김도윤,q020,True,False,전체 그래프 (참고),q020_D,q020_B,False,False,26
+김도윤,q021,False,True,A 임베딩만,q021_A,q021_A,True,True,35
+김도윤,q021,False,True,B A+그래프,q021_A,q021_B,False,False,35
+김도윤,q021,False,True,전체 그래프 (참고),q021_A,q021_B,False,False,35
+김도윤,q022,True,False,A 임베딩만,q022_B,q022_D,False,False,33
+김도윤,q022,True,False,B A+그래프,q022_B,q022_B,True,True,33
+김도윤,q022,True,False,전체 그래프 (참고),q022_B,q022_B,True,True,33
+김도윤,q023,False,False,A 임베딩만,q023_A,q023_A,True,True,50
+김도윤,q023,False,False,B A+그래프,q023_A,q023_A,True,True,50
+김도윤,q023,False,False,전체 그래프 (참고),q023_A,q023_A,True,True,50
+김도윤,q024,True,False,A 임베딩만,q024_D,q024_A,False,False,41
+김도윤,q024,True,False,B A+그래프,q024_D,q024_D,True,True,41
+김도윤,q024,True,False,전체 그래프 (참고),q024_D,q024_D,True,True,41
+김도윤,q025,False,False,A 임베딩만,q025_D,q025_C,False,True,40
+김도윤,q025,False,False,B A+그래프,q025_D,q025_D,True,True,40
+김도윤,q025,False,False,전체 그래프 (참고),q025_D,q025_D,True,True,40
+김도윤,q026,True,False,A 임베딩만,q026_A,q026_B,False,True,50
+김도윤,q026,True,False,B A+그래프,q026_A,q026_A,True,True,50
+김도윤,q026,True,False,전체 그래프 (참고),q026_A,q026_A,True,True,50
+김도윤,q027,False,False,A 임베딩만,q027_B,q027_C,False,True,39
+김도윤,q027,False,False,B A+그래프,q027_B,q027_B,True,True,39
+김도윤,q027,False,False,전체 그래프 (참고),q027_B,q027_B,True,True,39
+김도윤,q028,False,False,A 임베딩만,q028_B,q028_B,True,True,50
+김도윤,q028,False,False,B A+그래프,q028_B,q028_B,True,True,50
+김도윤,q028,False,False,전체 그래프 (참고),q028_B,q028_B,True,True,50
+김도윤,q029,False,False,A 임베딩만,q029_C,q029_C,True,True,35
+김도윤,q029,False,False,B A+그래프,q029_C,q029_A,False,False,35
+김도윤,q029,False,False,전체 그래프 (참고),q029_C,q029_D,False,False,35
+김도윤,q030,False,False,A 임베딩만,q030_B,q030_D,False,True,50
+김도윤,q030,False,False,B A+그래프,q030_B,q030_C,False,False,50
+김도윤,q030,False,False,전체 그래프 (참고),q030_B,q030_C,False,False,50
+김도윤,q031,False,False,A 임베딩만,q031_C,q031_C,True,True,50
+김도윤,q031,False,False,B A+그래프,q031_C,q031_C,True,True,50
+김도윤,q031,False,False,전체 그래프 (참고),q031_C,q031_C,True,True,50
+김도윤,q032,False,False,A 임베딩만,q032_A,q032_C,False,False,49
+김도윤,q032,False,False,B A+그래프,q032_A,q032_C,False,True,49
+김도윤,q032,False,False,전체 그래프 (참고),q032_A,q032_C,False,True,49
+김도윤,q033,False,False,A 임베딩만,q033_B,q033_C,False,False,45
+김도윤,q033,False,False,B A+그래프,q033_B,q033_B,True,True,45
+김도윤,q033,False,False,전체 그래프 (참고),q033_B,q033_B,True,True,45
+김도윤,q034,True,False,A 임베딩만,q034_A,q034_B,False,True,34
+김도윤,q034,True,False,B A+그래프,q034_A,q034_A,True,True,34
+김도윤,q034,True,False,전체 그래프 (참고),q034_A,q034_A,True,True,34
+김도윤,q035,False,False,A 임베딩만,q035_C,q035_C,True,True,50
+김도윤,q035,False,False,B A+그래프,q035_C,q035_A,False,False,50
+김도윤,q035,False,False,전체 그래프 (참고),q035_C,q035_A,False,False,50
+김도윤,q036,False,False,A 임베딩만,q036_B,q036_D,False,True,43
+김도윤,q036,False,False,B A+그래프,q036_B,q036_A,False,True,43
+김도윤,q036,False,False,전체 그래프 (참고),q036_B,q036_A,False,True,43
+김도윤,q037,False,False,A 임베딩만,q037_C,q037_D,False,False,50
+김도윤,q037,False,False,B A+그래프,q037_C,q037_C,True,True,50
+김도윤,q037,False,False,전체 그래프 (참고),q037_C,q037_C,True,True,50
+김도윤,q038,False,False,A 임베딩만,q038_C,q038_C,True,True,50
+김도윤,q038,False,False,B A+그래프,q038_C,q038_C,True,True,50
+김도윤,q038,False,False,전체 그래프 (참고),q038_C,q038_C,True,True,50
+김도윤,q039,False,False,A 임베딩만,q039_A,q039_C,False,True,49
+김도윤,q039,False,False,B A+그래프,q039_A,q039_A,True,True,49
+김도윤,q039,False,False,전체 그래프 (참고),q039_A,q039_A,True,True,49
+김도윤,q040,False,False,A 임베딩만,q040_B,q040_C,False,False,50
+김도윤,q040,False,False,B A+그래프,q040_B,q040_A,False,True,50
+김도윤,q040,False,False,전체 그래프 (참고),q040_B,q040_A,False,True,50
+김도윤,q041,False,True,A 임베딩만,q041_C,q041_B,False,False,45
+김도윤,q041,False,True,B A+그래프,q041_C,q041_B,False,False,45
+김도윤,q041,False,True,전체 그래프 (참고),q041_C,q041_B,False,False,45
+김도윤,q042,False,False,A 임베딩만,q042_A,q042_C,False,False,42
+김도윤,q042,False,False,B A+그래프,q042_A,q042_B,False,False,42
+김도윤,q042,False,False,전체 그래프 (참고),q042_A,q042_B,False,False,42
+김도윤,q043,False,False,A 임베딩만,q043_B,q043_B,True,True,50
+김도윤,q043,False,False,B A+그래프,q043_B,q043_A,False,True,50
+김도윤,q043,False,False,전체 그래프 (참고),q043_B,q043_A,False,True,50
+김도윤,q044,False,False,A 임베딩만,q044_A,q044_A,True,True,39
+김도윤,q044,False,False,B A+그래프,q044_A,q044_D,False,True,39
+김도윤,q044,False,False,전체 그래프 (참고),q044_A,q044_D,False,True,39
+김도윤,q045,False,False,A 임베딩만,q045_A,q045_A,True,True,49
+김도윤,q045,False,False,B A+그래프,q045_A,q045_A,True,True,49
+김도윤,q045,False,False,전체 그래프 (참고),q045_A,q045_A,True,True,49
+김도윤,q046,True,False,A 임베딩만,q046_B,q046_B,True,True,50
+김도윤,q046,True,False,B A+그래프,q046_B,q046_B,True,True,50
+김도윤,q046,True,False,전체 그래프 (참고),q046_B,q046_B,True,True,50
+김도윤,q047,True,True,A 임베딩만,q047_C,q047_A,False,False,50
+김도윤,q047,True,True,B A+그래프,q047_C,q047_B,False,False,50
+김도윤,q047,True,True,전체 그래프 (참고),q047_C,q047_B,False,False,50
+김도윤,q048,False,False,A 임베딩만,q048_A,q048_C,False,False,50
+김도윤,q048,False,False,B A+그래프,q048_A,q048_A,True,True,50
+김도윤,q048,False,False,전체 그래프 (참고),q048_A,q048_A,True,True,50
+김도윤,q049,True,False,A 임베딩만,q049_A,q049_D,False,False,41
+김도윤,q049,True,False,B A+그래프,q049_A,q049_A,True,True,41
+김도윤,q049,True,False,전체 그래프 (참고),q049_A,q049_A,True,True,41
+김도윤,q050,False,False,A 임베딩만,q050_A,q050_D,False,False,37
+김도윤,q050,False,False,B A+그래프,q050_A,q050_A,True,True,37
+김도윤,q050,False,False,전체 그래프 (참고),q050_A,q050_A,True,True,37
+김도윤,q051,True,False,A 임베딩만,q051_A,q051_B,False,False,44
+김도윤,q051,True,False,B A+그래프,q051_A,q051_C,False,False,44
+김도윤,q051,True,False,전체 그래프 (참고),q051_A,q051_C,False,False,44
+김도윤,q052,False,False,A 임베딩만,q052_C,q052_C,True,True,50
+김도윤,q052,False,False,B A+그래프,q052_C,q052_C,True,True,50
+김도윤,q052,False,False,전체 그래프 (참고),q052_C,q052_C,True,True,50
+김도윤,q053,False,False,A 임베딩만,q053_C,q053_C,True,True,40
+김도윤,q053,False,False,B A+그래프,q053_C,q053_C,True,True,40
+김도윤,q053,False,False,전체 그래프 (참고),q053_C,q053_C,True,True,40
+김도윤,q054,False,False,A 임베딩만,q054_D,q054_B,False,False,50
+김도윤,q054,False,False,B A+그래프,q054_D,q054_B,False,True,50
+김도윤,q054,False,False,전체 그래프 (참고),q054_D,q054_B,False,True,50
+김도윤,q055,False,False,A 임베딩만,q055_A,q055_B,False,False,50
+김도윤,q055,False,False,B A+그래프,q055_A,q055_A,True,True,50
+김도윤,q055,False,False,전체 그래프 (참고),q055_A,q055_A,True,True,50
+김도윤,q056,False,False,A 임베딩만,q056_A,q056_D,False,False,42
+김도윤,q056,False,False,B A+그래프,q056_A,q056_A,True,True,42
+김도윤,q056,False,False,전체 그래프 (참고),q056_A,q056_A,True,True,42
+김도윤,q057,True,False,A 임베딩만,q057_B,q057_D,False,False,50
+김도윤,q057,True,False,B A+그래프,q057_B,q057_A,False,True,50
+김도윤,q057,True,False,전체 그래프 (참고),q057_B,q057_A,False,True,50
+김도윤,q058,False,False,A 임베딩만,q058_A,q058_A,True,True,50
+김도윤,q058,False,False,B A+그래프,q058_A,q058_A,True,True,50
+김도윤,q058,False,False,전체 그래프 (참고),q058_A,q058_A,True,True,50
+김도윤,q059,False,False,A 임베딩만,q059_A,q059_D,False,True,39
+김도윤,q059,False,False,B A+그래프,q059_A,q059_A,True,True,39
+김도윤,q059,False,False,전체 그래프 (참고),q059_A,q059_A,True,True,39
+김도윤,q060,False,False,A 임베딩만,q060_A,q060_B,False,True,50
+김도윤,q060,False,False,B A+그래프,q060_A,q060_C,False,True,50
+김도윤,q060,False,False,전체 그래프 (참고),q060_A,q060_C,False,True,50
+김도윤,q061,False,False,A 임베딩만,q061_C,q061_A,False,False,44
+김도윤,q061,False,False,B A+그래프,q061_C,q061_C,True,True,44
+김도윤,q061,False,False,전체 그래프 (참고),q061_C,q061_C,True,True,44
+김도윤,q062,True,True,A 임베딩만,q062_A,q062_B,False,True,28
+김도윤,q062,True,True,B A+그래프,q062_A,q062_D,False,False,28
+김도윤,q062,True,True,전체 그래프 (참고),q062_A,q062_D,False,False,28
+김도윤,q063,False,False,A 임베딩만,q063_B,q063_B,True,True,50
+김도윤,q063,False,False,B A+그래프,q063_B,q063_B,True,True,50
+김도윤,q063,False,False,전체 그래프 (참고),q063_B,q063_B,True,True,50
+김도윤,q064,False,False,A 임베딩만,q064_C,q064_D,False,False,34
+김도윤,q064,False,False,B A+그래프,q064_C,q064_C,True,True,34
+김도윤,q064,False,False,전체 그래프 (참고),q064_C,q064_C,True,True,34
+김도윤,q065,False,False,A 임베딩만,q065_C,q065_C,True,True,38
+김도윤,q065,False,False,B A+그래프,q065_C,q065_C,True,True,38
+김도윤,q065,False,False,전체 그래프 (참고),q065_C,q065_C,True,True,38
+김도윤,q066,False,True,A 임베딩만,q066_B,q066_B,True,True,37
+김도윤,q066,False,True,B A+그래프,q066_B,q066_A,False,True,37
+김도윤,q066,False,True,전체 그래프 (참고),q066_B,q066_A,False,True,37
+김도윤,q067,False,False,A 임베딩만,q067_C,q067_B,False,False,50
+김도윤,q067,False,False,B A+그래프,q067_C,q067_B,False,False,50
+김도윤,q067,False,False,전체 그래프 (참고),q067_C,q067_B,False,False,50
+김도윤,q068,False,False,A 임베딩만,q068_B,q068_C,False,False,37
+김도윤,q068,False,False,B A+그래프,q068_B,q068_C,False,True,37
+김도윤,q068,False,False,전체 그래프 (참고),q068_B,q068_C,False,True,37
+김도윤,q069,False,False,A 임베딩만,q069_C,q069_C,True,True,33
+김도윤,q069,False,False,B A+그래프,q069_C,q069_C,True,True,33
+김도윤,q069,False,False,전체 그래프 (참고),q069_C,q069_C,True,True,33
+김도윤,q070,False,False,A 임베딩만,q070_C,q070_D,False,False,50
+김도윤,q070,False,False,B A+그래프,q070_C,q070_C,True,True,50
+김도윤,q070,False,False,전체 그래프 (참고),q070_C,q070_C,True,True,50
+김도윤,q071,False,False,A 임베딩만,q071_D,q071_A,False,False,47
+김도윤,q071,False,False,B A+그래프,q071_D,q071_D,True,True,47
+김도윤,q071,False,False,전체 그래프 (참고),q071_D,q071_D,True,True,47
+김도윤,q072,False,False,A 임베딩만,q072_B,q072_D,False,False,37
+김도윤,q072,False,False,B A+그래프,q072_B,q072_B,True,True,37
+김도윤,q072,False,False,전체 그래프 (참고),q072_B,q072_B,True,True,37
+김도윤,q073,False,False,A 임베딩만,q073_A,q073_C,False,False,47
+김도윤,q073,False,False,B A+그래프,q073_A,q073_C,False,True,47
+김도윤,q073,False,False,전체 그래프 (참고),q073_A,q073_C,False,False,47
+김도윤,q074,False,True,A 임베딩만,q074_B,q074_C,False,True,42
+김도윤,q074,False,True,B A+그래프,q074_B,q074_C,False,False,42
+김도윤,q074,False,True,전체 그래프 (참고),q074_B,q074_C,False,False,42
+김도윤,q075,False,False,A 임베딩만,q075_C,q075_A,False,False,39
+김도윤,q075,False,False,B A+그래프,q075_C,q075_C,True,True,39
+김도윤,q075,False,False,전체 그래프 (참고),q075_C,q075_C,True,True,39
+김도윤,q076,False,False,A 임베딩만,q076_C,q076_A,False,True,47
+김도윤,q076,False,False,B A+그래프,q076_C,q076_A,False,True,47
+김도윤,q076,False,False,전체 그래프 (참고),q076_C,q076_A,False,True,47
+김도윤,q077,False,False,A 임베딩만,q077_D,q077_B,False,True,43
+김도윤,q077,False,False,B A+그래프,q077_D,q077_A,False,False,43
+김도윤,q077,False,False,전체 그래프 (참고),q077_D,q077_A,False,False,43
+김도윤,q078,True,False,A 임베딩만,q078_A,q078_A,True,True,38
+김도윤,q078,True,False,B A+그래프,q078_A,q078_D,False,False,38
+김도윤,q078,True,False,전체 그래프 (참고),q078_A,q078_D,False,False,38
+김도윤,q079,False,False,A 임베딩만,q079_A,q079_B,False,True,45
+김도윤,q079,False,False,B A+그래프,q079_A,q079_D,False,False,45
+김도윤,q079,False,False,전체 그래프 (참고),q079_A,q079_D,False,False,45
+김도윤,q080,False,False,A 임베딩만,q080_D,q080_B,False,False,31
+김도윤,q080,False,False,B A+그래프,q080_D,q080_B,False,True,31
+김도윤,q080,False,False,전체 그래프 (참고),q080_D,q080_B,False,True,31
+김도윤,q081,False,False,A 임베딩만,q081_C,q081_B,False,False,42
+김도윤,q081,False,False,B A+그래프,q081_C,q081_B,False,True,42
+김도윤,q081,False,False,전체 그래프 (참고),q081_C,q081_B,False,True,42
+김도윤,q082,False,False,A 임베딩만,q082_A,q082_C,False,False,44
+김도윤,q082,False,False,B A+그래프,q082_A,q082_A,True,True,44
+김도윤,q082,False,False,전체 그래프 (참고),q082_A,q082_A,True,True,44
+김도윤,q083,False,False,A 임베딩만,q083_B,q083_A,False,True,45
+김도윤,q083,False,False,B A+그래프,q083_B,q083_B,True,True,45
+김도윤,q083,False,False,전체 그래프 (참고),q083_B,q083_B,True,True,45
+김도윤,q084,False,False,A 임베딩만,q084_A,q084_A,True,True,35
+김도윤,q084,False,False,B A+그래프,q084_A,q084_A,True,True,35
+김도윤,q084,False,False,전체 그래프 (참고),q084_A,q084_A,True,True,35
+김도윤,q085,False,False,A 임베딩만,q085_D,q085_C,False,False,50
+김도윤,q085,False,False,B A+그래프,q085_D,q085_D,True,True,50
+김도윤,q085,False,False,전체 그래프 (참고),q085_D,q085_D,True,True,50
+김도윤,q086,False,True,A 임베딩만,q086_B,q086_B,True,True,50
+김도윤,q086,False,True,B A+그래프,q086_B,q086_C,False,False,50
+김도윤,q086,False,True,전체 그래프 (참고),q086_B,q086_C,False,False,50
+김도윤,q087,False,False,A 임베딩만,q087_C,q087_D,False,False,50
+김도윤,q087,False,False,B A+그래프,q087_C,q087_B,False,True,50
+김도윤,q087,False,False,전체 그래프 (참고),q087_C,q087_B,False,True,50
+김도윤,q088,False,False,A 임베딩만,q088_C,q088_C,True,True,50
+김도윤,q088,False,False,B A+그래프,q088_C,q088_D,False,False,50
+김도윤,q088,False,False,전체 그래프 (참고),q088_C,q088_D,False,False,50
+김도윤,q089,False,False,A 임베딩만,q089_C,q089_B,False,False,50
+김도윤,q089,False,False,B A+그래프,q089_C,q089_A,False,False,50
+김도윤,q089,False,False,전체 그래프 (참고),q089_C,q089_A,False,False,50
+김도윤,q090,False,False,A 임베딩만,q090_B,q090_D,False,False,50
+김도윤,q090,False,False,B A+그래프,q090_B,q090_B,True,True,50
+김도윤,q090,False,False,전체 그래프 (참고),q090_B,q090_B,True,True,50
+김도윤,q091,False,False,A 임베딩만,q091_B,q091_D,False,False,50
+김도윤,q091,False,False,B A+그래프,q091_B,q091_D,False,False,50
+김도윤,q091,False,False,전체 그래프 (참고),q091_B,q091_D,False,False,50
+김도윤,q092,False,False,A 임베딩만,q092_C,q092_D,False,False,46
+김도윤,q092,False,False,B A+그래프,q092_C,q092_C,True,True,46
+김도윤,q092,False,False,전체 그래프 (참고),q092_C,q092_C,True,True,46
+김도윤,q093,False,False,A 임베딩만,q093_C,q093_C,True,True,50
+김도윤,q093,False,False,B A+그래프,q093_C,q093_C,True,True,50
+김도윤,q093,False,False,전체 그래프 (참고),q093_C,q093_C,True,True,50
+김도윤,q094,False,False,A 임베딩만,q094_C,q094_C,True,True,50
+김도윤,q094,False,False,B A+그래프,q094_C,q094_C,True,True,50
+김도윤,q094,False,False,전체 그래프 (참고),q094_C,q094_C,True,True,50
+김도윤,q095,False,True,A 임베딩만,q095_B,q095_D,False,False,50
+김도윤,q095,False,True,B A+그래프,q095_B,q095_D,False,False,50
+김도윤,q095,False,True,전체 그래프 (참고),q095_B,q095_D,False,False,50
+김도윤,q096,False,False,A 임베딩만,q096_D,q096_D,True,True,50
+김도윤,q096,False,False,B A+그래프,q096_D,q096_C,False,False,50
+김도윤,q096,False,False,전체 그래프 (참고),q096_D,q096_C,False,False,50
+김도윤,q097,False,False,A 임베딩만,q097_B,q097_B,True,True,49
+김도윤,q097,False,False,B A+그래프,q097_B,q097_B,True,True,49
+김도윤,q097,False,False,전체 그래프 (참고),q097_B,q097_B,True,True,49
+김도윤,q098,True,False,A 임베딩만,q098_B,q098_C,False,False,50
+김도윤,q098,True,False,B A+그래프,q098_B,q098_D,False,True,50
+김도윤,q098,True,False,전체 그래프 (참고),q098_B,q098_D,False,True,50
+김도윤,q099,False,True,A 임베딩만,q099_A,q099_B,False,False,50
+김도윤,q099,False,True,B A+그래프,q099_A,q099_B,False,False,50
+김도윤,q099,False,True,전체 그래프 (참고),q099_A,q099_D,False,False,50
+김도윤,q100,False,False,A 임베딩만,q100_B,q100_A,False,True,50
+김도윤,q100,False,False,B A+그래프,q100_B,q100_D,False,False,50
+김도윤,q100,False,False,전체 그래프 (참고),q100_B,q100_D,False,False,50
+김도윤,q101,True,False,A 임베딩만,q101_B,q101_B,True,True,44
+김도윤,q101,True,False,B A+그래프,q101_B,q101_B,True,True,44
+김도윤,q101,True,False,전체 그래프 (참고),q101_B,q101_B,True,True,44
+김도윤,q102,False,False,A 임베딩만,q102_C,q102_A,False,False,45
+김도윤,q102,False,False,B A+그래프,q102_C,q102_B,False,True,45
+김도윤,q102,False,False,전체 그래프 (참고),q102_C,q102_B,False,True,45
+김도윤,q103,False,False,A 임베딩만,q103_A,q103_A,True,True,33
+김도윤,q103,False,False,B A+그래프,q103_A,q103_A,True,True,33
+김도윤,q103,False,False,전체 그래프 (참고),q103_A,q103_A,True,True,33
+김도윤,q104,False,False,A 임베딩만,q104_A,q104_C,False,True,50
+김도윤,q104,False,False,B A+그래프,q104_A,q104_C,False,False,50
+김도윤,q104,False,False,전체 그래프 (참고),q104_A,q104_C,False,False,50
+김도윤,q105,False,False,A 임베딩만,q105_A,q105_C,False,False,41
+김도윤,q105,False,False,B A+그래프,q105_A,q105_A,True,True,41
+김도윤,q105,False,False,전체 그래프 (참고),q105_A,q105_A,True,True,41
+김도윤,q106,False,False,A 임베딩만,q106_B,q106_B,True,True,39
+김도윤,q106,False,False,B A+그래프,q106_B,q106_B,True,True,39
+김도윤,q106,False,False,전체 그래프 (참고),q106_B,q106_B,True,True,39
+김도윤,q107,True,False,A 임베딩만,q107_B,q107_C,False,True,35
+김도윤,q107,True,False,B A+그래프,q107_B,q107_B,True,True,35
+김도윤,q107,True,False,전체 그래프 (참고),q107_B,q107_B,True,True,35
+김도윤,q108,True,False,A 임베딩만,q108_A,q108_B,False,True,50
+김도윤,q108,True,False,B A+그래프,q108_A,q108_A,True,True,50
+김도윤,q108,True,False,전체 그래프 (참고),q108_A,q108_A,True,True,50
+김도윤,q109,False,False,A 임베딩만,q109_B,q109_D,False,False,35
+김도윤,q109,False,False,B A+그래프,q109_B,q109_C,False,True,35
+김도윤,q109,False,False,전체 그래프 (참고),q109_B,q109_C,False,True,35
+김도윤,q110,False,False,A 임베딩만,q110_A,q110_D,False,True,50
+김도윤,q110,False,False,B A+그래프,q110_A,q110_A,True,True,50
+김도윤,q110,False,False,전체 그래프 (참고),q110_A,q110_A,True,True,50
+김도윤,q111,False,False,A 임베딩만,q111_D,q111_B,False,True,42
+김도윤,q111,False,False,B A+그래프,q111_D,q111_A,False,False,42
+김도윤,q111,False,False,전체 그래프 (참고),q111_D,q111_A,False,False,42
+김도윤,q112,False,False,A 임베딩만,q112_B,q112_A,False,False,50
+김도윤,q112,False,False,B A+그래프,q112_B,q112_B,True,True,50
+김도윤,q112,False,False,전체 그래프 (참고),q112_B,q112_B,True,True,50
+김도윤,q113,False,False,A 임베딩만,q113_A,q113_A,True,True,41
+김도윤,q113,False,False,B A+그래프,q113_A,q113_D,False,False,41
+김도윤,q113,False,False,전체 그래프 (참고),q113_A,q113_D,False,False,41
+김도윤,q114,False,False,A 임베딩만,q114_C,q114_A,False,True,43
+김도윤,q114,False,False,B A+그래프,q114_C,q114_C,True,True,43
+김도윤,q114,False,False,전체 그래프 (참고),q114_C,q114_C,True,True,43
+김도윤,q115,False,False,A 임베딩만,q115_C,q115_C,True,True,50
+김도윤,q115,False,False,B A+그래프,q115_C,q115_C,True,True,50
+김도윤,q115,False,False,전체 그래프 (참고),q115_C,q115_C,True,True,50
+김도윤,q116,False,False,A 임베딩만,q116_D,q116_C,False,False,46
+김도윤,q116,False,False,B A+그래프,q116_D,q116_D,True,True,46
+김도윤,q116,False,False,전체 그래프 (참고),q116_D,q116_D,True,True,46
+김도윤,q117,False,False,A 임베딩만,q117_B,q117_A,False,True,37
+김도윤,q117,False,False,B A+그래프,q117_B,q117_B,True,True,37
+김도윤,q117,False,False,전체 그래프 (참고),q117_B,q117_B,True,True,37
+김도윤,q118,True,False,A 임베딩만,q118_C,q118_C,True,True,50
+김도윤,q118,True,False,B A+그래프,q118_C,q118_C,True,True,50
+김도윤,q118,True,False,전체 그래프 (참고),q118_C,q118_C,True,True,50
+김도윤,q119,False,False,A 임베딩만,q119_B,q119_B,True,True,37
+김도윤,q119,False,False,B A+그래프,q119_B,q119_B,True,True,37
+김도윤,q119,False,False,전체 그래프 (참고),q119_B,q119_B,True,True,37
+김도윤,q120,True,True,A 임베딩만,q120_A,q120_D,False,False,31
+김도윤,q120,True,True,B A+그래프,q120_A,q120_B,False,False,31
+김도윤,q120,True,True,전체 그래프 (참고),q120_A,q120_B,False,False,31
+김도윤,q121,False,False,A 임베딩만,q121_B,q121_D,False,False,47
+김도윤,q121,False,False,B A+그래프,q121_B,q121_A,False,True,47
+김도윤,q121,False,False,전체 그래프 (참고),q121_B,q121_A,False,True,47
+김도윤,q122,False,False,A 임베딩만,q122_B,q122_B,True,True,50
+김도윤,q122,False,False,B A+그래프,q122_B,q122_B,True,True,50
+김도윤,q122,False,False,전체 그래프 (참고),q122_B,q122_B,True,True,50
+김도윤,q123,True,False,A 임베딩만,q123_D,q123_A,False,True,45
+김도윤,q123,True,False,B A+그래프,q123_D,q123_C,False,True,45
+김도윤,q123,True,False,전체 그래프 (참고),q123_D,q123_C,False,True,45
+김도윤,q124,False,False,A 임베딩만,q124_A,q124_D,False,True,32
+김도윤,q124,False,False,B A+그래프,q124_A,q124_C,False,False,32
+김도윤,q124,False,False,전체 그래프 (참고),q124_A,q124_C,False,False,32
+김도윤,q125,False,False,A 임베딩만,q125_C,q125_B,False,False,50
+김도윤,q125,False,False,B A+그래프,q125_C,q125_C,True,True,50
+김도윤,q125,False,False,전체 그래프 (참고),q125_C,q125_C,True,True,50
+김도윤,q126,False,False,A 임베딩만,q126_B,q126_C,False,False,50
+김도윤,q126,False,False,B A+그래프,q126_B,q126_C,False,False,50
+김도윤,q126,False,False,전체 그래프 (참고),q126_B,q126_C,False,False,50
+김도윤,q127,False,False,A 임베딩만,q127_B,q127_D,False,False,49
+김도윤,q127,False,False,B A+그래프,q127_B,q127_D,False,False,49
+김도윤,q127,False,False,전체 그래프 (참고),q127_B,q127_D,False,False,49
+김도윤,q128,True,False,A 임베딩만,q128_B,q128_B,True,True,43
+김도윤,q128,True,False,B A+그래프,q128_B,q128_B,True,True,43
+김도윤,q128,True,False,전체 그래프 (참고),q128_B,q128_B,True,True,43
+김도윤,q129,False,False,A 임베딩만,q129_D,q129_A,False,False,45
+김도윤,q129,False,False,B A+그래프,q129_D,q129_D,True,True,45
+김도윤,q129,False,False,전체 그래프 (참고),q129_D,q129_D,True,True,45
+김도윤,q130,False,False,A 임베딩만,q130_B,q130_C,False,False,35
+김도윤,q130,False,False,B A+그래프,q130_B,q130_B,True,True,35
+김도윤,q130,False,False,전체 그래프 (참고),q130_B,q130_B,True,True,35
+김도윤,q131,True,False,A 임베딩만,q131_A,q131_D,False,False,42
+김도윤,q131,True,False,B A+그래프,q131_A,q131_D,False,True,42
+김도윤,q131,True,False,전체 그래프 (참고),q131_A,q131_D,False,True,42
+김도윤,q132,True,False,A 임베딩만,q132_D,q132_B,False,False,47
+김도윤,q132,True,False,B A+그래프,q132_D,q132_A,False,False,47
+김도윤,q132,True,False,전체 그래프 (참고),q132_D,q132_A,False,False,47
+김도윤,q133,True,False,A 임베딩만,q133_A,q133_A,True,True,31
+김도윤,q133,True,False,B A+그래프,q133_A,q133_C,False,False,31
+김도윤,q133,True,False,전체 그래프 (참고),q133_A,q133_C,False,False,31
+김도윤,q134,False,False,A 임베딩만,q134_A,q134_B,False,True,38
+김도윤,q134,False,False,B A+그래프,q134_A,q134_C,False,True,38
+김도윤,q134,False,False,전체 그래프 (참고),q134_A,q134_C,False,True,38
+김도윤,q135,False,False,A 임베딩만,q135_B,q135_B,True,True,45
+김도윤,q135,False,False,B A+그래프,q135_B,q135_B,True,True,45
+김도윤,q135,False,False,전체 그래프 (참고),q135_B,q135_B,True,True,45
+김도윤,q136,False,False,A 임베딩만,q136_B,q136_D,False,False,43
+김도윤,q136,False,False,B A+그래프,q136_B,q136_A,False,True,43
+김도윤,q136,False,False,전체 그래프 (참고),q136_B,q136_A,False,True,43
+김도윤,q137,False,False,A 임베딩만,q137_C,q137_C,True,True,50
+김도윤,q137,False,False,B A+그래프,q137_C,q137_A,False,True,50
+김도윤,q137,False,False,전체 그래프 (참고),q137_C,q137_A,False,True,50
+김도윤,q138,True,False,A 임베딩만,q138_B,q138_C,False,False,40
+김도윤,q138,True,False,B A+그래프,q138_B,q138_B,True,True,40
+김도윤,q138,True,False,전체 그래프 (참고),q138_B,q138_B,True,True,40
+김도윤,q139,False,False,A 임베딩만,q139_C,q139_D,False,False,38
+김도윤,q139,False,False,B A+그래프,q139_C,q139_D,False,True,38
+김도윤,q139,False,False,전체 그래프 (참고),q139_C,q139_D,False,True,38
+김도윤,q140,False,False,A 임베딩만,q140_B,q140_B,True,True,31
+김도윤,q140,False,False,B A+그래프,q140_B,q140_B,True,True,31
+김도윤,q140,False,False,전체 그래프 (참고),q140_B,q140_B,True,True,31
+김도윤,q141,False,False,A 임베딩만,q141_B,q141_B,True,True,37
+김도윤,q141,False,False,B A+그래프,q141_B,q141_A,False,False,37
+김도윤,q141,False,False,전체 그래프 (참고),q141_B,q141_A,False,False,37
+김도윤,q142,False,False,A 임베딩만,q142_C,q142_C,True,True,31
+김도윤,q142,False,False,B A+그래프,q142_C,q142_D,False,True,31
+김도윤,q142,False,False,전체 그래프 (참고),q142_C,q142_D,False,True,31
+김도윤,q143,False,False,A 임베딩만,q143_B,q143_B,True,True,44
+김도윤,q143,False,False,B A+그래프,q143_B,q143_C,False,True,44
+김도윤,q143,False,False,전체 그래프 (참고),q143_B,q143_C,False,True,44
+김도윤,q144,False,False,A 임베딩만,q144_C,q144_D,False,False,38
+김도윤,q144,False,False,B A+그래프,q144_C,q144_D,False,True,38
+김도윤,q144,False,False,전체 그래프 (참고),q144_C,q144_D,False,True,38
+김도윤,q145,False,False,A 임베딩만,q145_D,q145_D,True,True,38
+김도윤,q145,False,False,B A+그래프,q145_D,q145_D,True,True,38
+김도윤,q145,False,False,전체 그래프 (참고),q145_D,q145_D,True,True,38
+김도윤,q146,False,False,A 임베딩만,q146_C,q146_A,False,True,47
+김도윤,q146,False,False,B A+그래프,q146_C,q146_C,True,True,47
+김도윤,q146,False,False,전체 그래프 (참고),q146_C,q146_C,True,True,47
+김도윤,q147,True,False,A 임베딩만,q147_D,q147_A,False,False,36
+김도윤,q147,True,False,B A+그래프,q147_D,q147_D,True,True,36
+김도윤,q147,True,False,전체 그래프 (참고),q147_D,q147_D,True,True,36
+김도윤,q148,False,False,A 임베딩만,q148_A,q148_C,False,False,47
+김도윤,q148,False,False,B A+그래프,q148_A,q148_A,True,True,47
+김도윤,q148,False,False,전체 그래프 (참고),q148_A,q148_A,True,True,47
+김도윤,q149,False,False,A 임베딩만,q149_C,q149_D,False,False,44
+김도윤,q149,False,False,B A+그래프,q149_C,q149_B,False,True,44
+김도윤,q149,False,False,전체 그래프 (참고),q149_C,q149_B,False,True,44
+김도윤,q150,False,False,A 임베딩만,q150_B,q150_C,False,True,37
+김도윤,q150,False,False,B A+그래프,q150_B,q150_B,True,True,37
+김도윤,q150,False,False,전체 그래프 (참고),q150_B,q150_B,True,True,37
+김도윤,q151,False,False,A 임베딩만,q151_C,q151_C,True,True,45
+김도윤,q151,False,False,B A+그래프,q151_C,q151_D,False,True,45
+김도윤,q151,False,False,전체 그래프 (참고),q151_C,q151_D,False,True,45
+김도윤,q152,True,False,A 임베딩만,q152_A,q152_D,False,True,47
+김도윤,q152,True,False,B A+그래프,q152_A,q152_A,True,True,47
+김도윤,q152,True,False,전체 그래프 (참고),q152_A,q152_A,True,True,47
+김도윤,q153,False,False,A 임베딩만,q153_A,q153_B,False,False,41
+김도윤,q153,False,False,B A+그래프,q153_A,q153_A,True,True,41
+김도윤,q153,False,False,전체 그래프 (참고),q153_A,q153_A,True,True,41
+김도윤,q154,False,False,A 임베딩만,q154_D,q154_D,True,True,38
+김도윤,q154,False,False,B A+그래프,q154_D,q154_C,False,True,38
+김도윤,q154,False,False,전체 그래프 (참고),q154_D,q154_C,False,True,38
+김도윤,q155,False,False,A 임베딩만,q155_D,q155_C,False,False,50
+김도윤,q155,False,False,B A+그래프,q155_D,q155_D,True,True,50
+김도윤,q155,False,False,전체 그래프 (참고),q155_D,q155_D,True,True,50
+김도윤,q156,False,False,A 임베딩만,q156_A,q156_D,False,False,39
+김도윤,q156,False,False,B A+그래프,q156_A,q156_C,False,True,39
+김도윤,q156,False,False,전체 그래프 (참고),q156_A,q156_C,False,True,39
+김도윤,q157,False,False,A 임베딩만,q157_B,q157_B,True,True,50
+김도윤,q157,False,False,B A+그래프,q157_B,q157_B,True,True,50
+김도윤,q157,False,False,전체 그래프 (참고),q157_B,q157_B,True,True,50
+김도윤,q158,False,False,A 임베딩만,q158_A,q158_C,False,True,40
+김도윤,q158,False,False,B A+그래프,q158_A,q158_C,False,True,40
+김도윤,q158,False,False,전체 그래프 (참고),q158_A,q158_C,False,True,40
+김도윤,q159,False,False,A 임베딩만,q159_D,q159_C,False,False,49
+김도윤,q159,False,False,B A+그래프,q159_D,q159_C,False,True,49
+김도윤,q159,False,False,전체 그래프 (참고),q159_D,q159_C,False,True,49
+김도윤,q160,True,False,A 임베딩만,q160_B,q160_A,False,True,50
+김도윤,q160,True,False,B A+그래프,q160_B,q160_A,False,True,50
+김도윤,q160,True,False,전체 그래프 (참고),q160_B,q160_A,False,True,50
+김도윤,q161,False,False,A 임베딩만,q161_B,q161_A,False,False,45
+김도윤,q161,False,False,B A+그래프,q161_B,q161_A,False,False,45
+김도윤,q161,False,False,전체 그래프 (참고),q161_B,q161_A,False,False,45
+김도윤,q162,False,False,A 임베딩만,q162_A,q162_A,True,True,24
+김도윤,q162,False,False,B A+그래프,q162_A,q162_A,True,True,24
+김도윤,q162,False,False,전체 그래프 (참고),q162_A,q162_A,True,True,24
+김도윤,q163,True,False,A 임베딩만,q163_B,q163_D,False,True,44
+김도윤,q163,True,False,B A+그래프,q163_B,q163_B,True,True,44
+김도윤,q163,True,False,전체 그래프 (참고),q163_B,q163_B,True,True,44
+김도윤,q164,False,False,A 임베딩만,q164_A,q164_D,False,False,50
+김도윤,q164,False,False,B A+그래프,q164_A,q164_B,False,True,50
+김도윤,q164,False,False,전체 그래프 (참고),q164_A,q164_B,False,True,50
+김도윤,q165,False,False,A 임베딩만,q165_B,q165_A,False,True,37
+김도윤,q165,False,False,B A+그래프,q165_B,q165_A,False,False,37
+김도윤,q165,False,False,전체 그래프 (참고),q165_B,q165_A,False,False,37
+김도윤,q166,False,False,A 임베딩만,q166_A,q166_D,False,True,49
+김도윤,q166,False,False,B A+그래프,q166_A,q166_D,False,True,49
+김도윤,q166,False,False,전체 그래프 (참고),q166_A,q166_D,False,True,49
+김도윤,q167,False,False,A 임베딩만,q167_A,q167_B,False,False,50
+김도윤,q167,False,False,B A+그래프,q167_A,q167_B,False,False,50
+김도윤,q167,False,False,전체 그래프 (참고),q167_A,q167_B,False,False,50
+김도윤,q168,False,False,A 임베딩만,q168_B,q168_D,False,False,44
+김도윤,q168,False,False,B A+그래프,q168_B,q168_C,False,True,44
+김도윤,q168,False,False,전체 그래프 (참고),q168_B,q168_C,False,True,44
+김도윤,q169,False,False,A 임베딩만,q169_C,q169_A,False,True,43
+김도윤,q169,False,False,B A+그래프,q169_C,q169_B,False,True,43
+김도윤,q169,False,False,전체 그래프 (참고),q169_C,q169_B,False,True,43
+김도윤,q170,False,False,A 임베딩만,q170_D,q170_D,True,True,39
+김도윤,q170,False,False,B A+그래프,q170_D,q170_D,True,True,39
+김도윤,q170,False,False,전체 그래프 (참고),q170_D,q170_D,True,True,39
+김도윤,q171,False,True,A 임베딩만,q171_B,q171_A,False,False,42
+김도윤,q171,False,True,B A+그래프,q171_B,q171_C,False,False,42
+김도윤,q171,False,True,전체 그래프 (참고),q171_B,q171_C,False,False,42
+김도윤,q172,True,False,A 임베딩만,q172_C,q172_B,False,False,36
+김도윤,q172,True,False,B A+그래프,q172_C,q172_A,False,True,36
+김도윤,q172,True,False,전체 그래프 (참고),q172_C,q172_C,True,True,36
+김도윤,q173,True,False,A 임베딩만,q173_A,q173_C,False,False,49
+김도윤,q173,True,False,B A+그래프,q173_A,q173_B,False,False,49
+김도윤,q173,True,False,전체 그래프 (참고),q173_A,q173_B,False,False,49
+김도윤,q174,False,False,A 임베딩만,q174_D,q174_A,False,True,46
+김도윤,q174,False,False,B A+그래프,q174_D,q174_C,False,False,46
+김도윤,q174,False,False,전체 그래프 (참고),q174_D,q174_C,False,False,46
+김도윤,q175,False,False,A 임베딩만,q175_A,q175_C,False,True,50
+김도윤,q175,False,False,B A+그래프,q175_A,q175_C,False,True,50
+김도윤,q175,False,False,전체 그래프 (참고),q175_A,q175_A,True,True,50
+김도윤,q176,False,False,A 임베딩만,q176_B,q176_A,False,False,50
+김도윤,q176,False,False,B A+그래프,q176_B,q176_D,False,True,50
+김도윤,q176,False,False,전체 그래프 (참고),q176_B,q176_D,False,True,50
+김도윤,q177,True,False,A 임베딩만,q177_A,q177_B,False,False,50
+김도윤,q177,True,False,B A+그래프,q177_A,q177_B,False,False,50
+김도윤,q177,True,False,전체 그래프 (참고),q177_A,q177_B,False,False,50
+김도윤,q178,False,False,A 임베딩만,q178_A,q178_C,False,False,44
+김도윤,q178,False,False,B A+그래프,q178_A,q178_D,False,False,44
+김도윤,q178,False,False,전체 그래프 (참고),q178_A,q178_D,False,False,44
+김도윤,q179,False,False,A 임베딩만,q179_C,q179_C,True,True,45
+김도윤,q179,False,False,B A+그래프,q179_C,q179_C,True,True,45
+김도윤,q179,False,False,전체 그래프 (참고),q179_C,q179_C,True,True,45
+김도윤,q180,False,False,A 임베딩만,q180_B,q180_D,False,False,50
+김도윤,q180,False,False,B A+그래프,q180_B,q180_D,False,True,50
+김도윤,q180,False,False,전체 그래프 (참고),q180_B,q180_D,False,True,50
+김도윤,q181,False,False,A 임베딩만,q181_B,q181_B,True,True,50
+김도윤,q181,False,False,B A+그래프,q181_B,q181_C,False,False,50
+김도윤,q181,False,False,전체 그래프 (참고),q181_B,q181_C,False,False,50
+김도윤,q182,False,False,A 임베딩만,q182_A,q182_D,False,True,27
+김도윤,q182,False,False,B A+그래프,q182_A,q182_A,True,True,27
+김도윤,q182,False,False,전체 그래프 (참고),q182_A,q182_A,True,True,27
+김도윤,q183,True,False,A 임베딩만,q183_D,q183_B,False,False,50
+김도윤,q183,True,False,B A+그래프,q183_D,q183_C,False,False,50
+김도윤,q183,True,False,전체 그래프 (참고),q183_D,q183_C,False,False,50
+김도윤,q184,False,False,A 임베딩만,q184_C,q184_C,True,True,44
+김도윤,q184,False,False,B A+그래프,q184_C,q184_A,False,True,44
+김도윤,q184,False,False,전체 그래프 (참고),q184_C,q184_A,False,True,44
+김도윤,q185,False,False,A 임베딩만,q185_D,q185_B,False,False,50
+김도윤,q185,False,False,B A+그래프,q185_D,q185_C,False,False,50
+김도윤,q185,False,False,전체 그래프 (참고),q185_D,q185_C,False,False,50
+김도윤,q186,False,False,A 임베딩만,q186_B,q186_C,False,False,38
+김도윤,q186,False,False,B A+그래프,q186_B,q186_B,True,True,38
+김도윤,q186,False,False,전체 그래프 (참고),q186_B,q186_B,True,True,38
+김도윤,q187,True,False,A 임베딩만,q187_A,q187_C,False,False,38
+김도윤,q187,True,False,B A+그래프,q187_A,q187_A,True,True,38
+김도윤,q187,True,False,전체 그래프 (참고),q187_A,q187_A,True,True,38
+김도윤,q188,True,False,A 임베딩만,q188_A,q188_C,False,True,46
+김도윤,q188,True,False,B A+그래프,q188_A,q188_D,False,False,46
+김도윤,q188,True,False,전체 그래프 (참고),q188_A,q188_D,False,False,46
+김도윤,q189,False,False,A 임베딩만,q189_C,q189_B,False,False,50
+김도윤,q189,False,False,B A+그래프,q189_C,q189_D,False,False,50
+김도윤,q189,False,False,전체 그래프 (참고),q189_C,q189_D,False,False,50
+김도윤,q190,False,False,A 임베딩만,q190_C,q190_B,False,False,41
+김도윤,q190,False,False,B A+그래프,q190_C,q190_C,True,True,41
+김도윤,q190,False,False,전체 그래프 (참고),q190_C,q190_C,True,True,41
+김도윤,q191,False,False,A 임베딩만,q191_C,q191_D,False,False,39
+김도윤,q191,False,False,B A+그래프,q191_C,q191_C,True,True,39
+김도윤,q191,False,False,전체 그래프 (참고),q191_C,q191_C,True,True,39
+김도윤,q192,False,False,A 임베딩만,q192_A,q192_B,False,False,31
+김도윤,q192,False,False,B A+그래프,q192_A,q192_A,True,True,31
+김도윤,q192,False,False,전체 그래프 (참고),q192_A,q192_A,True,True,31
+김도윤,q193,False,True,A 임베딩만,q193_A,q193_B,False,True,35
+김도윤,q193,False,True,B A+그래프,q193_A,q193_A,True,True,35
+김도윤,q193,False,True,전체 그래프 (참고),q193_A,q193_A,True,True,35
+김도윤,q194,True,False,A 임베딩만,q194_C,q194_D,False,True,44
+김도윤,q194,True,False,B A+그래프,q194_C,q194_D,False,False,44
+김도윤,q194,True,False,전체 그래프 (참고),q194_C,q194_D,False,False,44
+김도윤,q195,False,False,A 임베딩만,q195_C,q195_D,False,True,41
+김도윤,q195,False,False,B A+그래프,q195_C,q195_A,False,False,41
+김도윤,q195,False,False,전체 그래프 (참고),q195_C,q195_A,False,False,41
+김도윤,q196,True,False,A 임베딩만,q196_C,q196_C,True,True,50
+김도윤,q196,True,False,B A+그래프,q196_C,q196_B,False,False,50
+김도윤,q196,True,False,전체 그래프 (참고),q196_C,q196_B,False,False,50
+김도윤,q197,False,False,A 임베딩만,q197_A,q197_A,True,True,28
+김도윤,q197,False,False,B A+그래프,q197_A,q197_B,False,True,28
+김도윤,q197,False,False,전체 그래프 (참고),q197_A,q197_B,False,True,28
+김도윤,q198,False,False,A 임베딩만,q198_A,q198_C,False,False,43
+김도윤,q198,False,False,B A+그래프,q198_A,q198_C,False,True,43
+김도윤,q198,False,False,전체 그래프 (참고),q198_A,q198_C,False,True,43
+김도윤,q199,True,False,A 임베딩만,q199_C,q199_C,True,True,50
+김도윤,q199,True,False,B A+그래프,q199_C,q199_C,True,True,50
+김도윤,q199,True,False,전체 그래프 (참고),q199_C,q199_C,True,True,50
+김도윤,q200,False,False,A 임베딩만,q200_B,q200_B,True,True,50
+김도윤,q200,False,False,B A+그래프,q200_B,q200_B,True,True,50
+김도윤,q200,False,False,전체 그래프 (참고),q200_B,q200_B,True,True,50
+김도윤,q201,False,False,A 임베딩만,q201_C,q201_B,False,True,47
+김도윤,q201,False,False,B A+그래프,q201_C,q201_D,False,False,47
+김도윤,q201,False,False,전체 그래프 (참고),q201_C,q201_D,False,False,47
+김도윤,q202,True,False,A 임베딩만,q202_C,q202_C,True,True,49
+김도윤,q202,True,False,B A+그래프,q202_C,q202_B,False,True,49
+김도윤,q202,True,False,전체 그래프 (참고),q202_C,q202_B,False,True,49
+김도윤,q203,False,False,A 임베딩만,q203_B,q203_C,False,True,46
+김도윤,q203,False,False,B A+그래프,q203_B,q203_B,True,True,46
+김도윤,q203,False,False,전체 그래프 (참고),q203_B,q203_B,True,True,46
+김도윤,q204,False,False,A 임베딩만,q204_C,q204_B,False,False,50
+김도윤,q204,False,False,B A+그래프,q204_C,q204_B,False,False,50
+김도윤,q204,False,False,전체 그래프 (참고),q204_C,q204_B,False,False,50
+김도윤,q205,True,False,A 임베딩만,q205_C,q205_C,True,True,50
+김도윤,q205,True,False,B A+그래프,q205_C,q205_C,True,True,50
+김도윤,q205,True,False,전체 그래프 (참고),q205_C,q205_C,True,True,50
+김도윤,q206,False,False,A 임베딩만,q206_A,q206_A,True,True,50
+김도윤,q206,False,False,B A+그래프,q206_A,q206_A,True,True,50
+김도윤,q206,False,False,전체 그래프 (참고),q206_A,q206_A,True,True,50
+김도윤,q207,False,False,A 임베딩만,q207_B,q207_B,True,True,50
+김도윤,q207,False,False,B A+그래프,q207_B,q207_D,False,False,50
+김도윤,q207,False,False,전체 그래프 (참고),q207_B,q207_D,False,False,50
+김도윤,q208,True,False,A 임베딩만,q208_A,q208_C,False,True,50
+김도윤,q208,True,False,B A+그래프,q208_A,q208_C,False,True,50
+김도윤,q208,True,False,전체 그래프 (참고),q208_A,q208_C,False,True,50
+김도윤,q209,False,False,A 임베딩만,q209_B,q209_B,True,True,50
+김도윤,q209,False,False,B A+그래프,q209_B,q209_B,True,True,50
+김도윤,q209,False,False,전체 그래프 (참고),q209_B,q209_B,True,True,50
+김도윤,q210,False,False,A 임베딩만,q210_C,q210_D,False,True,50
+김도윤,q210,False,False,B A+그래프,q210_C,q210_C,True,True,50
+김도윤,q210,False,False,전체 그래프 (참고),q210_C,q210_C,True,True,50
+김도윤,q211,False,False,A 임베딩만,q211_B,q211_D,False,False,50
+김도윤,q211,False,False,B A+그래프,q211_B,q211_B,True,True,50
+김도윤,q211,False,False,전체 그래프 (참고),q211_B,q211_B,True,True,50
+김도윤,q212,True,False,A 임베딩만,q212_A,q212_B,False,False,47
+김도윤,q212,True,False,B A+그래프,q212_A,q212_B,False,False,47
+김도윤,q212,True,False,전체 그래프 (참고),q212_A,q212_B,False,False,47
+김도윤,q213,False,False,A 임베딩만,q213_A,q213_A,True,True,50
+김도윤,q213,False,False,B A+그래프,q213_A,q213_B,False,False,50
+김도윤,q213,False,False,전체 그래프 (참고),q213_A,q213_B,False,False,50
+김도윤,q214,True,False,A 임베딩만,q214_D,q214_D,True,True,50
+김도윤,q214,True,False,B A+그래프,q214_D,q214_D,True,True,50
+김도윤,q214,True,False,전체 그래프 (참고),q214_D,q214_D,True,True,50
+김도윤,q215,False,False,A 임베딩만,q215_C,q215_C,True,True,50
+김도윤,q215,False,False,B A+그래프,q215_C,q215_C,True,True,50
+김도윤,q215,False,False,전체 그래프 (참고),q215_C,q215_C,True,True,50
+김도윤,q216,False,False,A 임베딩만,q216_B,q216_D,False,True,50
+김도윤,q216,False,False,B A+그래프,q216_B,q216_C,False,False,50
+김도윤,q216,False,False,전체 그래프 (참고),q216_B,q216_C,False,False,50
+김도윤,q217,False,False,A 임베딩만,q217_C,q217_D,False,False,45
+김도윤,q217,False,False,B A+그래프,q217_C,q217_A,False,True,45
+김도윤,q217,False,False,전체 그래프 (참고),q217_C,q217_A,False,True,45
+김도윤,q218,True,False,A 임베딩만,q218_C,q218_D,False,True,50
+김도윤,q218,True,False,B A+그래프,q218_C,q218_A,False,False,50
+김도윤,q218,True,False,전체 그래프 (참고),q218_C,q218_A,False,False,50
+김도윤,q219,False,False,A 임베딩만,q219_B,q219_C,False,False,47
+김도윤,q219,False,False,B A+그래프,q219_B,q219_D,False,False,47
+김도윤,q219,False,False,전체 그래프 (참고),q219_B,q219_D,False,False,47
+김도윤,q220,False,False,A 임베딩만,q220_D,q220_B,False,False,42
+김도윤,q220,False,False,B A+그래프,q220_D,q220_C,False,False,42
+김도윤,q220,False,False,전체 그래프 (참고),q220_D,q220_A,False,False,42
+김도윤,q221,True,False,A 임베딩만,q221_C,q221_B,False,True,50
+김도윤,q221,True,False,B A+그래프,q221_C,q221_B,False,False,50
+김도윤,q221,True,False,전체 그래프 (참고),q221_C,q221_B,False,False,50
+김도윤,q222,True,False,A 임베딩만,q222_B,q222_B,True,True,50
+김도윤,q222,True,False,B A+그래프,q222_B,q222_B,True,True,50
+김도윤,q222,True,False,전체 그래프 (참고),q222_B,q222_B,True,True,50
+김도윤,q223,True,False,A 임베딩만,q223_D,q223_D,True,True,38
+김도윤,q223,True,False,B A+그래프,q223_D,q223_D,True,True,38
+김도윤,q223,True,False,전체 그래프 (참고),q223_D,q223_D,True,True,38
+김도윤,q224,False,False,A 임베딩만,q224_D,q224_D,True,True,25
+김도윤,q224,False,False,B A+그래프,q224_D,q224_D,True,True,25
+김도윤,q224,False,False,전체 그래프 (참고),q224_D,q224_D,True,True,25
+김도윤,q225,False,False,A 임베딩만,q225_A,q225_C,False,False,35
+김도윤,q225,False,False,B A+그래프,q225_A,q225_C,False,True,35
+김도윤,q225,False,False,전체 그래프 (참고),q225_A,q225_C,False,True,35
+김도윤,q226,True,False,A 임베딩만,q226_D,q226_B,False,False,25
+김도윤,q226,True,False,B A+그래프,q226_D,q226_D,True,True,25
+김도윤,q226,True,False,전체 그래프 (참고),q226_D,q226_D,True,True,25
+김도윤,q227,False,False,A 임베딩만,q227_B,q227_A,False,False,28
+김도윤,q227,False,False,B A+그래프,q227_B,q227_B,True,True,28
+김도윤,q227,False,False,전체 그래프 (참고),q227_B,q227_B,True,True,28
+김도윤,q228,False,True,A 임베딩만,q228_D,q228_B,False,True,50
+김도윤,q228,False,True,B A+그래프,q228_D,q228_A,False,False,50
+김도윤,q228,False,True,전체 그래프 (참고),q228_D,q228_A,False,False,50
+김도윤,q229,False,False,A 임베딩만,q229_C,q229_B,False,True,43
+김도윤,q229,False,False,B A+그래프,q229_C,q229_C,True,True,43
+김도윤,q229,False,False,전체 그래프 (참고),q229_C,q229_C,True,True,43
+김도윤,q230,False,False,A 임베딩만,q230_A,q230_B,False,True,36
+김도윤,q230,False,False,B A+그래프,q230_A,q230_B,False,False,36
+김도윤,q230,False,False,전체 그래프 (참고),q230_A,q230_B,False,False,36
+김도윤,q231,True,False,A 임베딩만,q231_B,q231_C,False,True,27
+김도윤,q231,True,False,B A+그래프,q231_B,q231_D,False,False,27
+김도윤,q231,True,False,전체 그래프 (참고),q231_B,q231_D,False,False,27
+김도윤,q232,False,False,A 임베딩만,q232_D,q232_B,False,False,50
+김도윤,q232,False,False,B A+그래프,q232_D,q232_A,False,False,50
+김도윤,q232,False,False,전체 그래프 (참고),q232_D,q232_A,False,False,50
+김도윤,q233,False,False,A 임베딩만,q233_B,q233_A,False,True,39
+김도윤,q233,False,False,B A+그래프,q233_B,q233_B,True,True,39
+김도윤,q233,False,False,전체 그래프 (참고),q233_B,q233_B,True,True,39
+김도윤,q234,False,False,A 임베딩만,q234_C,q234_C,True,True,31
+김도윤,q234,False,False,B A+그래프,q234_C,q234_B,False,True,31
+김도윤,q234,False,False,전체 그래프 (참고),q234_C,q234_C,True,True,31
+김도윤,q235,False,False,A 임베딩만,q235_B,q235_D,False,False,39
+김도윤,q235,False,False,B A+그래프,q235_B,q235_D,False,False,39
+김도윤,q235,False,False,전체 그래프 (참고),q235_B,q235_D,False,False,39
+김도윤,q236,False,False,A 임베딩만,q236_C,q236_D,False,True,50
+김도윤,q236,False,False,B A+그래프,q236_C,q236_C,True,True,50
+김도윤,q236,False,False,전체 그래프 (참고),q236_C,q236_C,True,True,50
+김도윤,q237,False,False,A 임베딩만,q237_B,q237_C,False,False,46
+김도윤,q237,False,False,B A+그래프,q237_B,q237_A,False,False,46
+김도윤,q237,False,False,전체 그래프 (참고),q237_B,q237_A,False,False,46
+김도윤,q238,True,False,A 임베딩만,q238_A,q238_C,False,False,50
+김도윤,q238,True,False,B A+그래프,q238_A,q238_C,False,True,50
+김도윤,q238,True,False,전체 그래프 (참고),q238_A,q238_C,False,True,50
+김도윤,q239,False,False,A 임베딩만,q239_A,q239_B,False,False,31
+김도윤,q239,False,False,B A+그래프,q239_A,q239_B,False,True,31
+김도윤,q239,False,False,전체 그래프 (참고),q239_A,q239_B,False,True,31
+김도윤,q240,False,False,A 임베딩만,q240_B,q240_B,True,True,36
+김도윤,q240,False,False,B A+그래프,q240_B,q240_B,True,True,36
+김도윤,q240,False,False,전체 그래프 (참고),q240_B,q240_B,True,True,36
+김도윤,q241,False,False,A 임베딩만,q241_B,q241_B,True,True,37
+김도윤,q241,False,False,B A+그래프,q241_B,q241_A,False,False,37
+김도윤,q241,False,False,전체 그래프 (참고),q241_B,q241_A,False,False,37
+김도윤,q242,False,False,A 임베딩만,q242_A,q242_C,False,False,49
+김도윤,q242,False,False,B A+그래프,q242_A,q242_A,True,True,49
+김도윤,q242,False,False,전체 그래프 (참고),q242_A,q242_A,True,True,49
+김도윤,q243,False,False,A 임베딩만,q243_C,q243_D,False,False,44
+김도윤,q243,False,False,B A+그래프,q243_C,q243_B,False,False,44
+김도윤,q243,False,False,전체 그래프 (참고),q243_C,q243_B,False,False,44
+김도윤,q244,False,False,A 임베딩만,q244_A,q244_D,False,False,50
+김도윤,q244,False,False,B A+그래프,q244_A,q244_D,False,True,50
+김도윤,q244,False,False,전체 그래프 (참고),q244_A,q244_D,False,False,50
+김도윤,q245,True,False,A 임베딩만,q245_A,q245_D,False,False,44
+김도윤,q245,True,False,B A+그래프,q245_A,q245_A,True,True,44
+김도윤,q245,True,False,전체 그래프 (참고),q245_A,q245_A,True,True,44
+김도윤,q246,True,False,A 임베딩만,q246_A,q246_B,False,False,50
+김도윤,q246,True,False,B A+그래프,q246_A,q246_C,False,True,50
+김도윤,q246,True,False,전체 그래프 (참고),q246_A,q246_C,False,True,50
+김도윤,q247,True,False,A 임베딩만,q247_B,q247_A,False,False,50
+김도윤,q247,True,False,B A+그래프,q247_B,q247_D,False,True,50
+김도윤,q247,True,False,전체 그래프 (참고),q247_B,q247_D,False,True,50
+김도윤,q248,False,False,A 임베딩만,q248_A,q248_A,True,True,50
+김도윤,q248,False,False,B A+그래프,q248_A,q248_A,True,True,50
+김도윤,q248,False,False,전체 그래프 (참고),q248_A,q248_A,True,True,50
+김도윤,q249,False,False,A 임베딩만,q249_D,q249_B,False,False,36
+김도윤,q249,False,False,B A+그래프,q249_D,q249_A,False,False,36
+김도윤,q249,False,False,전체 그래프 (참고),q249_D,q249_A,False,False,36
+김도윤,q250,False,False,A 임베딩만,q250_A,q250_B,False,False,39
+김도윤,q250,False,False,B A+그래프,q250_A,q250_C,False,False,39
+김도윤,q250,False,False,전체 그래프 (참고),q250_A,q250_C,False,False,39
+김도윤,q251,False,False,A 임베딩만,q251_D,q251_A,False,True,43
+김도윤,q251,False,False,B A+그래프,q251_D,q251_A,False,False,43
+김도윤,q251,False,False,전체 그래프 (참고),q251_D,q251_A,False,False,43
+김도윤,q252,False,False,A 임베딩만,q252_B,q252_D,False,True,41
+김도윤,q252,False,False,B A+그래프,q252_B,q252_D,False,False,41
+김도윤,q252,False,False,전체 그래프 (참고),q252_B,q252_D,False,False,41
+김도윤,q253,False,False,A 임베딩만,q253_C,q253_B,False,True,50
+김도윤,q253,False,False,B A+그래프,q253_C,q253_B,False,False,50
+김도윤,q253,False,False,전체 그래프 (참고),q253_C,q253_B,False,False,50
+김도윤,q254,False,False,A 임베딩만,q254_A,q254_C,False,True,37
+김도윤,q254,False,False,B A+그래프,q254_A,q254_A,True,True,37
+김도윤,q254,False,False,전체 그래프 (참고),q254_A,q254_A,True,True,37
+김도윤,q255,False,False,A 임베딩만,q255_A,q255_A,True,True,42
+김도윤,q255,False,False,B A+그래프,q255_A,q255_A,True,True,42
+김도윤,q255,False,False,전체 그래프 (참고),q255_A,q255_A,True,True,42
+김도윤,q256,False,False,A 임베딩만,q256_A,q256_D,False,False,50
+김도윤,q256,False,False,B A+그래프,q256_A,q256_B,False,True,50
+김도윤,q256,False,False,전체 그래프 (참고),q256_A,q256_B,False,True,50
+김도윤,q257,False,False,A 임베딩만,q257_C,q257_B,False,False,50
+김도윤,q257,False,False,B A+그래프,q257_C,q257_B,False,False,50
+김도윤,q257,False,False,전체 그래프 (참고),q257_C,q257_B,False,False,50
+김도윤,q258,True,False,A 임베딩만,q258_D,q258_D,True,True,35
+김도윤,q258,True,False,B A+그래프,q258_D,q258_D,True,True,35
+김도윤,q258,True,False,전체 그래프 (참고),q258_D,q258_D,True,True,35
+김도윤,q259,False,False,A 임베딩만,q259_A,q259_D,False,False,50
+김도윤,q259,False,False,B A+그래프,q259_A,q259_A,True,True,50
+김도윤,q259,False,False,전체 그래프 (참고),q259_A,q259_A,True,True,50
+김도윤,q260,False,False,A 임베딩만,q260_B,q260_C,False,False,50
+김도윤,q260,False,False,B A+그래프,q260_B,q260_A,False,False,50
+김도윤,q260,False,False,전체 그래프 (참고),q260_B,q260_A,False,False,50
+김도윤,q261,False,False,A 임베딩만,q261_D,q261_D,True,True,44
+김도윤,q261,False,False,B A+그래프,q261_D,q261_D,True,True,44
+김도윤,q261,False,False,전체 그래프 (참고),q261_D,q261_D,True,True,44
+김도윤,q262,False,False,A 임베딩만,q262_A,q262_B,False,False,50
+김도윤,q262,False,False,B A+그래프,q262_A,q262_A,True,True,50
+김도윤,q262,False,False,전체 그래프 (참고),q262_A,q262_A,True,True,50
+김도윤,q263,False,False,A 임베딩만,q263_B,q263_D,False,False,35
+김도윤,q263,False,False,B A+그래프,q263_B,q263_D,False,False,35
+김도윤,q263,False,False,전체 그래프 (참고),q263_B,q263_D,False,False,35
+김도윤,q264,False,False,A 임베딩만,q264_B,q264_D,False,False,31
+김도윤,q264,False,False,B A+그래프,q264_B,q264_A,False,True,31
+김도윤,q264,False,False,전체 그래프 (참고),q264_B,q264_A,False,True,31
+김도윤,q265,False,False,A 임베딩만,q265_A,q265_C,False,True,43
+김도윤,q265,False,False,B A+그래프,q265_A,q265_C,False,True,43
+김도윤,q265,False,False,전체 그래프 (참고),q265_A,q265_C,False,True,43
+김도윤,q266,False,False,A 임베딩만,q266_C,q266_D,False,False,39
+김도윤,q266,False,False,B A+그래프,q266_C,q266_C,True,True,39
+김도윤,q266,False,False,전체 그래프 (참고),q266_C,q266_C,True,True,39
+김도윤,q267,True,False,A 임베딩만,q267_C,q267_A,False,False,35
+김도윤,q267,True,False,B A+그래프,q267_C,q267_B,False,True,35
+김도윤,q267,True,False,전체 그래프 (참고),q267_C,q267_B,False,True,35
+김도윤,q268,False,False,A 임베딩만,q268_C,q268_C,True,True,40
+김도윤,q268,False,False,B A+그래프,q268_C,q268_B,False,False,40
+김도윤,q268,False,False,전체 그래프 (참고),q268_C,q268_B,False,False,40
+김도윤,q269,False,False,A 임베딩만,q269_C,q269_C,True,True,35
+김도윤,q269,False,False,B A+그래프,q269_C,q269_C,True,True,35
+김도윤,q269,False,False,전체 그래프 (참고),q269_C,q269_C,True,True,35
+김도윤,q270,False,False,A 임베딩만,q270_C,q270_C,True,True,28
+김도윤,q270,False,False,B A+그래프,q270_C,q270_C,True,True,28
+김도윤,q270,False,False,전체 그래프 (참고),q270_C,q270_C,True,True,28
+김도윤,q271,False,False,A 임베딩만,q271_B,q271_C,False,False,26
+김도윤,q271,False,False,B A+그래프,q271_B,q271_B,True,True,26
+김도윤,q271,False,False,전체 그래프 (참고),q271_B,q271_B,True,True,26
+김도윤,q272,False,True,A 임베딩만,q272_C,q272_D,False,False,42
+김도윤,q272,False,True,B A+그래프,q272_C,q272_B,False,False,42
+김도윤,q272,False,True,전체 그래프 (참고),q272_C,q272_B,False,False,42
+김도윤,q273,False,False,A 임베딩만,q273_D,q273_B,False,True,34
+김도윤,q273,False,False,B A+그래프,q273_D,q273_A,False,True,34
+김도윤,q273,False,False,전체 그래프 (참고),q273_D,q273_A,False,True,34
+김도윤,q274,False,False,A 임베딩만,q274_D,q274_B,False,True,36
+김도윤,q274,False,False,B A+그래프,q274_D,q274_B,False,True,36
+김도윤,q274,False,False,전체 그래프 (참고),q274_D,q274_B,False,True,36
+김도윤,q275,True,False,A 임베딩만,q275_C,q275_D,False,False,35
+김도윤,q275,True,False,B A+그래프,q275_C,q275_D,False,False,35
+김도윤,q275,True,False,전체 그래프 (참고),q275_C,q275_D,False,False,35
+김도윤,q276,False,False,A 임베딩만,q276_B,q276_D,False,False,33
+김도윤,q276,False,False,B A+그래프,q276_B,q276_D,False,True,33
+김도윤,q276,False,False,전체 그래프 (참고),q276_B,q276_D,False,True,33
+김도윤,q277,False,False,A 임베딩만,q277_B,q277_D,False,True,35
+김도윤,q277,False,False,B A+그래프,q277_B,q277_B,True,True,35
+김도윤,q277,False,False,전체 그래프 (참고),q277_B,q277_B,True,True,35
+김도윤,q278,True,False,A 임베딩만,q278_C,q278_D,False,False,41
+김도윤,q278,True,False,B A+그래프,q278_C,q278_C,True,True,41
+김도윤,q278,True,False,전체 그래프 (참고),q278_C,q278_C,True,True,41
+김도윤,q279,False,False,A 임베딩만,q279_C,q279_A,False,False,47
+김도윤,q279,False,False,B A+그래프,q279_C,q279_A,False,True,47
+김도윤,q279,False,False,전체 그래프 (참고),q279_C,q279_A,False,True,47
+김도윤,q280,False,False,A 임베딩만,q280_A,q280_D,False,False,50
+김도윤,q280,False,False,B A+그래프,q280_A,q280_D,False,False,50
+김도윤,q280,False,False,전체 그래프 (참고),q280_A,q280_D,False,False,50
+김도윤,q281,False,False,A 임베딩만,q281_B,q281_C,False,False,50
+김도윤,q281,False,False,B A+그래프,q281_B,q281_A,False,False,50
+김도윤,q281,False,False,전체 그래프 (참고),q281_B,q281_A,False,False,50
+김도윤,q282,False,False,A 임베딩만,q282_B,q282_B,True,True,31
+김도윤,q282,False,False,B A+그래프,q282_B,q282_C,False,False,31
+김도윤,q282,False,False,전체 그래프 (참고),q282_B,q282_C,False,False,31
+김도윤,q283,False,False,A 임베딩만,q283_B,q283_D,False,True,39
+김도윤,q283,False,False,B A+그래프,q283_B,q283_D,False,True,39
+김도윤,q283,False,False,전체 그래프 (참고),q283_B,q283_D,False,True,39
+김도윤,q284,False,False,A 임베딩만,q284_D,q284_A,False,True,30
+김도윤,q284,False,False,B A+그래프,q284_D,q284_C,False,True,30
+김도윤,q284,False,False,전체 그래프 (참고),q284_D,q284_C,False,True,30
+김도윤,q285,False,False,A 임베딩만,q285_C,q285_B,False,False,50
+김도윤,q285,False,False,B A+그래프,q285_C,q285_D,False,False,50
+김도윤,q285,False,False,전체 그래프 (참고),q285_C,q285_D,False,False,50
+김도윤,q286,False,False,A 임베딩만,q286_C,q286_B,False,True,50
+김도윤,q286,False,False,B A+그래프,q286_C,q286_A,False,False,50
+김도윤,q286,False,False,전체 그래프 (참고),q286_C,q286_A,False,True,50
+김도윤,q287,False,False,A 임베딩만,q287_D,q287_D,True,True,50
+김도윤,q287,False,False,B A+그래프,q287_D,q287_C,False,True,50
+김도윤,q287,False,False,전체 그래프 (참고),q287_D,q287_C,False,True,50
+김도윤,q288,False,False,A 임베딩만,q288_D,q288_B,False,True,50
+김도윤,q288,False,False,B A+그래프,q288_D,q288_B,False,True,50
+김도윤,q288,False,False,전체 그래프 (참고),q288_D,q288_B,False,True,50
+김도윤,q289,False,False,A 임베딩만,q289_B,q289_B,True,True,50
+김도윤,q289,False,False,B A+그래프,q289_B,q289_B,True,True,50
+김도윤,q289,False,False,전체 그래프 (참고),q289_B,q289_B,True,True,50
+김도윤,q290,False,False,A 임베딩만,q290_B,q290_B,True,True,44
+김도윤,q290,False,False,B A+그래프,q290_B,q290_B,True,True,44
+김도윤,q290,False,False,전체 그래프 (참고),q290_B,q290_B,True,True,44
+김도윤,q291,False,False,A 임베딩만,q291_B,q291_D,False,False,50
+김도윤,q291,False,False,B A+그래프,q291_B,q291_D,False,True,50
+김도윤,q291,False,False,전체 그래프 (참고),q291_B,q291_D,False,True,50
+김도윤,q292,False,False,A 임베딩만,q292_A,q292_C,False,True,50
+김도윤,q292,False,False,B A+그래프,q292_A,q292_A,True,True,50
+김도윤,q292,False,False,전체 그래프 (참고),q292_A,q292_A,True,True,50
+김도윤,q293,True,False,A 임베딩만,q293_B,q293_C,False,False,50
+김도윤,q293,True,False,B A+그래프,q293_B,q293_B,True,True,50
+김도윤,q293,True,False,전체 그래프 (참고),q293_B,q293_B,True,True,50
+김도윤,q294,False,False,A 임베딩만,q294_B,q294_C,False,False,50
+김도윤,q294,False,False,B A+그래프,q294_B,q294_A,False,True,50
+김도윤,q294,False,False,전체 그래프 (참고),q294_B,q294_A,False,True,50
+김도윤,q295,True,False,A 임베딩만,q295_A,q295_B,False,False,50
+김도윤,q295,True,False,B A+그래프,q295_A,q295_A,True,True,50
+김도윤,q295,True,False,전체 그래프 (참고),q295_A,q295_A,True,True,50
+김도윤,q296,False,False,A 임베딩만,q296_B,q296_D,False,False,46
+김도윤,q296,False,False,B A+그래프,q296_B,q296_D,False,True,46
+김도윤,q296,False,False,전체 그래프 (참고),q296_B,q296_D,False,True,46
+김도윤,q297,False,False,A 임베딩만,q297_D,q297_A,False,False,46
+김도윤,q297,False,False,B A+그래프,q297_D,q297_C,False,False,46
+김도윤,q297,False,False,전체 그래프 (참고),q297_D,q297_C,False,False,46
+김도윤,q298,False,False,A 임베딩만,q298_C,q298_C,True,True,49
+김도윤,q298,False,False,B A+그래프,q298_C,q298_B,False,False,49
+김도윤,q298,False,False,전체 그래프 (참고),q298_C,q298_B,False,False,49
+김도윤,q299,False,False,A 임베딩만,q299_A,q299_C,False,False,50
+김도윤,q299,False,False,B A+그래프,q299_A,q299_B,False,False,50
+김도윤,q299,False,False,전체 그래프 (참고),q299_A,q299_B,False,False,50
+김도윤,q300,False,False,A 임베딩만,q300_A,q300_A,True,True,50
+김도윤,q300,False,False,B A+그래프,q300_A,q300_A,True,True,50
+김도윤,q300,False,False,전체 그래프 (참고),q300_A,q300_A,True,True,50
+박서연,q001,False,False,A 임베딩만,q001_C,q001_D,False,False,38
+박서연,q001,False,False,B A+그래프,q001_C,q001_B,False,False,38
+박서연,q001,False,False,전체 그래프 (참고),q001_C,q001_B,False,False,38
+박서연,q002,False,False,A 임베딩만,q002_A,q002_B,False,False,33
+박서연,q002,False,False,B A+그래프,q002_A,q002_B,False,False,33
+박서연,q002,False,False,전체 그래프 (참고),q002_A,q002_B,False,False,33
+박서연,q003,False,True,A 임베딩만,q003_C,q003_B,False,False,50
+박서연,q003,False,True,B A+그래프,q003_C,q003_B,False,False,50
+박서연,q003,False,True,전체 그래프 (참고),q003_C,q003_B,False,False,50
+박서연,q004,False,False,A 임베딩만,q004_D,q004_B,False,False,50
+박서연,q004,False,False,B A+그래프,q004_D,q004_A,False,False,50
+박서연,q004,False,False,전체 그래프 (참고),q004_D,q004_A,False,False,50
+박서연,q005,False,False,A 임베딩만,q005_D,q005_B,False,False,50
+박서연,q005,False,False,B A+그래프,q005_D,q005_C,False,True,50
+박서연,q005,False,False,전체 그래프 (참고),q005_D,q005_C,False,True,50
+박서연,q006,False,False,A 임베딩만,q006_C,q006_C,True,True,50
+박서연,q006,False,False,B A+그래프,q006_C,q006_C,True,True,50
+박서연,q006,False,False,전체 그래프 (참고),q006_C,q006_C,True,True,50
+박서연,q007,False,False,A 임베딩만,q007_C,q007_A,False,True,50
+박서연,q007,False,False,B A+그래프,q007_C,q007_A,False,True,50
+박서연,q007,False,False,전체 그래프 (참고),q007_C,q007_A,False,True,50
+박서연,q008,False,False,A 임베딩만,q008_C,q008_C,True,True,26
+박서연,q008,False,False,B A+그래프,q008_C,q008_C,True,True,26
+박서연,q008,False,False,전체 그래프 (참고),q008_C,q008_C,True,True,26
+박서연,q009,False,False,A 임베딩만,q009_C,q009_B,False,True,50
+박서연,q009,False,False,B A+그래프,q009_C,q009_D,False,False,50
+박서연,q009,False,False,전체 그래프 (참고),q009_C,q009_D,False,False,50
+박서연,q010,False,False,A 임베딩만,q010_C,q010_B,False,True,50
+박서연,q010,False,False,B A+그래프,q010_C,q010_C,True,True,50
+박서연,q010,False,False,전체 그래프 (참고),q010_C,q010_C,True,True,50
+박서연,q011,False,False,A 임베딩만,q011_C,q011_B,False,True,50
+박서연,q011,False,False,B A+그래프,q011_C,q011_B,False,True,50
+박서연,q011,False,False,전체 그래프 (참고),q011_C,q011_B,False,True,50
+박서연,q012,False,False,A 임베딩만,q012_B,q012_C,False,True,33
+박서연,q012,False,False,B A+그래프,q012_B,q012_A,False,False,33
+박서연,q012,False,False,전체 그래프 (참고),q012_B,q012_A,False,False,33
+박서연,q013,True,False,A 임베딩만,q013_A,q013_C,False,False,50
+박서연,q013,True,False,B A+그래프,q013_A,q013_A,True,True,50
+박서연,q013,True,False,전체 그래프 (참고),q013_A,q013_A,True,True,50
+박서연,q014,False,False,A 임베딩만,q014_A,q014_D,False,True,50
+박서연,q014,False,False,B A+그래프,q014_A,q014_A,True,True,50
+박서연,q014,False,False,전체 그래프 (참고),q014_A,q014_A,True,True,50
+박서연,q015,False,False,A 임베딩만,q015_B,q015_A,False,False,50
+박서연,q015,False,False,B A+그래프,q015_B,q015_B,True,True,50
+박서연,q015,False,False,전체 그래프 (참고),q015_B,q015_B,True,True,50
+박서연,q016,False,True,A 임베딩만,q016_D,q016_D,True,True,41
+박서연,q016,False,True,B A+그래프,q016_D,q016_A,False,False,41
+박서연,q016,False,True,전체 그래프 (참고),q016_D,q016_A,False,False,41
+박서연,q017,False,False,A 임베딩만,q017_C,q017_C,True,True,34
+박서연,q017,False,False,B A+그래프,q017_C,q017_B,False,False,34
+박서연,q017,False,False,전체 그래프 (참고),q017_C,q017_B,False,False,34
+박서연,q018,True,False,A 임베딩만,q018_B,q018_A,False,True,31
+박서연,q018,True,False,B A+그래프,q018_B,q018_D,False,True,31
+박서연,q018,True,False,전체 그래프 (참고),q018_B,q018_D,False,True,31
+박서연,q019,False,False,A 임베딩만,q019_B,q019_B,True,True,31
+박서연,q019,False,False,B A+그래프,q019_B,q019_A,False,False,31
+박서연,q019,False,False,전체 그래프 (참고),q019_B,q019_A,False,False,31
+박서연,q020,True,False,A 임베딩만,q020_B,q020_B,True,True,35
+박서연,q020,True,False,B A+그래프,q020_B,q020_B,True,True,35
+박서연,q020,True,False,전체 그래프 (참고),q020_B,q020_B,True,True,35
+박서연,q021,False,False,A 임베딩만,q021_D,q021_B,False,True,42
+박서연,q021,False,False,B A+그래프,q021_D,q021_D,True,True,42
+박서연,q021,False,False,전체 그래프 (참고),q021_D,q021_D,True,True,42
+박서연,q022,True,False,A 임베딩만,q022_D,q022_D,True,True,32
+박서연,q022,True,False,B A+그래프,q022_D,q022_D,True,True,32
+박서연,q022,True,False,전체 그래프 (참고),q022_D,q022_D,True,True,32
+박서연,q023,False,False,A 임베딩만,q023_C,q023_A,False,True,50
+박서연,q023,False,False,B A+그래프,q023_C,q023_C,True,True,50
+박서연,q023,False,False,전체 그래프 (참고),q023_C,q023_C,True,True,50
+박서연,q024,True,False,A 임베딩만,q024_B,q024_A,False,True,44
+박서연,q024,True,False,B A+그래프,q024_B,q024_B,True,True,44
+박서연,q024,True,False,전체 그래프 (참고),q024_B,q024_B,True,True,44
+박서연,q025,False,False,A 임베딩만,q025_B,q025_C,False,False,35
+박서연,q025,False,False,B A+그래프,q025_B,q025_D,False,False,35
+박서연,q025,False,False,전체 그래프 (참고),q025_B,q025_D,False,False,35
+박서연,q026,True,False,A 임베딩만,q026_D,q026_B,False,False,50
+박서연,q026,True,False,B A+그래프,q026_D,q026_A,False,False,50
+박서연,q026,True,False,전체 그래프 (참고),q026_D,q026_A,False,False,50
+박서연,q027,False,False,A 임베딩만,q027_D,q027_B,False,False,36
+박서연,q027,False,False,B A+그래프,q027_D,q027_B,False,False,36
+박서연,q027,False,False,전체 그래프 (참고),q027_D,q027_B,False,False,36
+박서연,q028,False,False,A 임베딩만,q028_D,q028_D,True,True,50
+박서연,q028,False,False,B A+그래프,q028_D,q028_D,True,True,50
+박서연,q028,False,False,전체 그래프 (참고),q028_D,q028_D,True,True,50
+박서연,q029,False,False,A 임베딩만,q029_D,q029_C,False,True,40
+박서연,q029,False,False,B A+그래프,q029_D,q029_D,True,True,40
+박서연,q029,False,False,전체 그래프 (참고),q029_D,q029_D,True,True,40
+박서연,q030,False,False,A 임베딩만,q030_A,q030_D,False,True,50
+박서연,q030,False,False,B A+그래프,q030_A,q030_A,True,True,50
+박서연,q030,False,False,전체 그래프 (참고),q030_A,q030_A,True,True,50
+박서연,q031,False,False,A 임베딩만,q031_A,q031_C,False,False,50
+박서연,q031,False,False,B A+그래프,q031_A,q031_D,False,False,50
+박서연,q031,False,False,전체 그래프 (참고),q031_A,q031_D,False,False,50
+박서연,q032,False,False,A 임베딩만,q032_B,q032_B,True,True,50
+박서연,q032,False,False,B A+그래프,q032_B,q032_C,False,True,50
+박서연,q032,False,False,전체 그래프 (참고),q032_B,q032_C,False,True,50
+박서연,q033,False,False,A 임베딩만,q033_D,q033_D,True,True,50
+박서연,q033,False,False,B A+그래프,q033_D,q033_D,True,True,50
+박서연,q033,False,False,전체 그래프 (참고),q033_D,q033_D,True,True,50
+박서연,q034,True,False,A 임베딩만,q034_A,q034_B,False,True,41
+박서연,q034,True,False,B A+그래프,q034_A,q034_A,True,True,41
+박서연,q034,True,False,전체 그래프 (참고),q034_A,q034_A,True,True,41
+박서연,q035,False,False,A 임베딩만,q035_D,q035_C,False,False,50
+박서연,q035,False,False,B A+그래프,q035_D,q035_B,False,True,50
+박서연,q035,False,False,전체 그래프 (참고),q035_D,q035_B,False,True,50
+박서연,q036,False,False,A 임베딩만,q036_A,q036_D,False,False,39
+박서연,q036,False,False,B A+그래프,q036_A,q036_A,True,True,39
+박서연,q036,False,False,전체 그래프 (참고),q036_A,q036_A,True,True,39
+박서연,q037,False,False,A 임베딩만,q037_B,q037_D,False,False,50
+박서연,q037,False,False,B A+그래프,q037_B,q037_D,False,True,50
+박서연,q037,False,False,전체 그래프 (참고),q037_B,q037_D,False,True,50
+박서연,q038,False,False,A 임베딩만,q038_B,q038_C,False,False,50
+박서연,q038,False,False,B A+그래프,q038_B,q038_C,False,False,50
+박서연,q038,False,False,전체 그래프 (참고),q038_B,q038_C,False,False,50
+박서연,q039,False,False,A 임베딩만,q039_D,q039_C,False,False,44
+박서연,q039,False,False,B A+그래프,q039_D,q039_D,True,True,44
+박서연,q039,False,False,전체 그래프 (참고),q039_D,q039_D,True,True,44
+박서연,q040,False,False,A 임베딩만,q040_A,q040_C,False,False,50
+박서연,q040,False,False,B A+그래프,q040_A,q040_A,True,True,50
+박서연,q040,False,False,전체 그래프 (참고),q040_A,q040_A,True,True,50
+박서연,q041,False,True,A 임베딩만,q041_B,q041_B,True,True,50
+박서연,q041,False,True,B A+그래프,q041_B,q041_C,False,False,50
+박서연,q041,False,True,전체 그래프 (참고),q041_B,q041_C,False,False,50
+박서연,q042,False,False,A 임베딩만,q042_C,q042_B,False,True,38
+박서연,q042,False,False,B A+그래프,q042_C,q042_C,True,True,38
+박서연,q042,False,False,전체 그래프 (참고),q042_C,q042_C,True,True,38
+박서연,q043,False,False,A 임베딩만,q043_A,q043_B,False,True,50
+박서연,q043,False,False,B A+그래프,q043_A,q043_C,False,True,50
+박서연,q043,False,False,전체 그래프 (참고),q043_A,q043_C,False,True,50
+박서연,q044,False,False,A 임베딩만,q044_B,q044_D,False,False,43
+박서연,q044,False,False,B A+그래프,q044_B,q044_D,False,False,43
+박서연,q044,False,False,전체 그래프 (참고),q044_B,q044_D,False,False,43
+박서연,q045,False,False,A 임베딩만,q045_C,q045_A,False,False,44
+박서연,q045,False,False,B A+그래프,q045_C,q045_A,False,False,44
+박서연,q045,False,False,전체 그래프 (참고),q045_C,q045_A,False,False,44
+박서연,q046,True,True,A 임베딩만,q046_B,q046_B,True,True,39
+박서연,q046,True,True,B A+그래프,q046_B,q046_A,False,True,39
+박서연,q046,True,True,전체 그래프 (참고),q046_B,q046_A,False,True,39
+박서연,q047,True,False,A 임베딩만,q047_B,q047_A,False,False,45
+박서연,q047,True,False,B A+그래프,q047_B,q047_C,False,False,45
+박서연,q047,True,False,전체 그래프 (참고),q047_B,q047_C,False,False,45
+박서연,q048,False,False,A 임베딩만,q048_B,q048_C,False,False,50
+박서연,q048,False,False,B A+그래프,q048_B,q048_B,True,True,50
+박서연,q048,False,False,전체 그래프 (참고),q048_B,q048_B,True,True,50
+박서연,q049,True,False,A 임베딩만,q049_C,q049_C,True,True,36
+박서연,q049,True,False,B A+그래프,q049_C,q049_C,True,True,36
+박서연,q049,True,False,전체 그래프 (참고),q049_C,q049_C,True,True,36
+박서연,q050,False,False,A 임베딩만,q050_C,q050_C,True,True,37
+박서연,q050,False,False,B A+그래프,q050_C,q050_C,True,True,37
+박서연,q050,False,False,전체 그래프 (참고),q050_C,q050_C,True,True,37
+박서연,q051,True,False,A 임베딩만,q051_C,q051_C,True,True,41
+박서연,q051,True,False,B A+그래프,q051_C,q051_C,True,True,41
+박서연,q051,True,False,전체 그래프 (참고),q051_C,q051_C,True,True,41
+박서연,q052,False,False,A 임베딩만,q052_B,q052_C,False,True,48
+박서연,q052,False,False,B A+그래프,q052_B,q052_B,True,True,48
+박서연,q052,False,False,전체 그래프 (참고),q052_B,q052_B,True,True,48
+박서연,q053,False,False,A 임베딩만,q053_D,q053_B,False,True,33
+박서연,q053,False,False,B A+그래프,q053_D,q053_D,True,True,33
+박서연,q053,False,False,전체 그래프 (참고),q053_D,q053_D,True,True,33
+박서연,q054,False,True,A 임베딩만,q054_D,q054_A,False,False,50
+박서연,q054,False,True,B A+그래프,q054_D,q054_B,False,False,50
+박서연,q054,False,True,전체 그래프 (참고),q054_D,q054_B,False,False,50
+박서연,q055,False,False,A 임베딩만,q055_D,q055_D,True,True,50
+박서연,q055,False,False,B A+그래프,q055_D,q055_D,True,True,50
+박서연,q055,False,False,전체 그래프 (참고),q055_D,q055_D,True,True,50
+박서연,q056,False,False,A 임베딩만,q056_D,q056_D,True,True,44
+박서연,q056,False,False,B A+그래프,q056_D,q056_C,False,False,44
+박서연,q056,False,False,전체 그래프 (참고),q056_D,q056_C,False,False,44
+박서연,q057,True,False,A 임베딩만,q057_C,q057_D,False,False,50
+박서연,q057,True,False,B A+그래프,q057_C,q057_B,False,False,50
+박서연,q057,True,False,전체 그래프 (참고),q057_C,q057_A,False,False,50
+박서연,q058,False,False,A 임베딩만,q058_C,q058_C,True,True,50
+박서연,q058,False,False,B A+그래프,q058_C,q058_A,False,False,50
+박서연,q058,False,False,전체 그래프 (참고),q058_C,q058_A,False,False,50
+박서연,q059,False,False,A 임베딩만,q059_C,q059_D,False,False,41
+박서연,q059,False,False,B A+그래프,q059_C,q059_A,False,False,41
+박서연,q059,False,False,전체 그래프 (참고),q059_C,q059_A,False,False,41
+박서연,q060,False,False,A 임베딩만,q060_D,q060_B,False,False,50
+박서연,q060,False,False,B A+그래프,q060_D,q060_C,False,False,50
+박서연,q060,False,False,전체 그래프 (참고),q060_D,q060_C,False,False,50
+박서연,q061,False,True,A 임베딩만,q061_C,q061_A,False,False,43
+박서연,q061,False,True,B A+그래프,q061_C,q061_B,False,False,43
+박서연,q061,False,True,전체 그래프 (참고),q061_C,q061_B,False,False,43
+박서연,q062,True,False,A 임베딩만,q062_A,q062_B,False,True,26
+박서연,q062,True,False,B A+그래프,q062_A,q062_A,True,True,26
+박서연,q062,True,False,전체 그래프 (참고),q062_A,q062_A,True,True,26
+박서연,q063,False,False,A 임베딩만,q063_A,q063_B,False,False,48
+박서연,q063,False,False,B A+그래프,q063_A,q063_C,False,True,48
+박서연,q063,False,False,전체 그래프 (참고),q063_A,q063_C,False,True,48
+박서연,q064,False,False,A 임베딩만,q064_A,q064_D,False,False,34
+박서연,q064,False,False,B A+그래프,q064_A,q064_D,False,False,34
+박서연,q064,False,False,전체 그래프 (참고),q064_A,q064_D,False,False,34
+박서연,q065,False,False,A 임베딩만,q065_B,q065_C,False,True,33
+박서연,q065,False,False,B A+그래프,q065_B,q065_C,False,False,33
+박서연,q065,False,False,전체 그래프 (참고),q065_B,q065_C,False,False,33
+박서연,q066,False,False,A 임베딩만,q066_B,q066_B,True,True,29
+박서연,q066,False,False,B A+그래프,q066_B,q066_A,False,True,29
+박서연,q066,False,False,전체 그래프 (참고),q066_B,q066_A,False,True,29
+박서연,q067,False,False,A 임베딩만,q067_A,q067_B,False,True,50
+박서연,q067,False,False,B A+그래프,q067_A,q067_B,False,True,50
+박서연,q067,False,False,전체 그래프 (참고),q067_A,q067_B,False,True,50
+박서연,q068,False,False,A 임베딩만,q068_A,q068_A,True,True,34
+박서연,q068,False,False,B A+그래프,q068_A,q068_B,False,False,34
+박서연,q068,False,False,전체 그래프 (참고),q068_A,q068_B,False,False,34
+박서연,q069,False,False,A 임베딩만,q069_B,q069_C,False,False,42
+박서연,q069,False,False,B A+그래프,q069_B,q069_C,False,False,42
+박서연,q069,False,False,전체 그래프 (참고),q069_B,q069_C,False,False,42
+박서연,q070,False,True,A 임베딩만,q070_C,q070_B,False,False,50
+박서연,q070,False,True,B A+그래프,q070_C,q070_C,True,True,50
+박서연,q070,False,True,전체 그래프 (참고),q070_C,q070_C,True,True,50
+박서연,q071,False,False,A 임베딩만,q071_A,q071_A,True,True,48
+박서연,q071,False,False,B A+그래프,q071_A,q071_A,True,True,48
+박서연,q071,False,False,전체 그래프 (참고),q071_A,q071_A,True,True,48
+박서연,q072,False,False,A 임베딩만,q072_C,q072_D,False,False,40
+박서연,q072,False,False,B A+그래프,q072_C,q072_C,True,True,40
+박서연,q072,False,False,전체 그래프 (참고),q072_C,q072_C,True,True,40
+박서연,q073,False,False,A 임베딩만,q073_B,q073_C,False,False,46
+박서연,q073,False,False,B A+그래프,q073_B,q073_A,False,False,46
+박서연,q073,False,False,전체 그래프 (참고),q073_B,q073_A,False,False,46
+박서연,q074,False,False,A 임베딩만,q074_B,q074_B,True,True,48
+박서연,q074,False,False,B A+그래프,q074_B,q074_B,True,True,48
+박서연,q074,False,False,전체 그래프 (참고),q074_B,q074_B,True,True,48
+박서연,q075,False,False,A 임베딩만,q075_B,q075_B,True,True,39
+박서연,q075,False,False,B A+그래프,q075_B,q075_D,False,False,39
+박서연,q075,False,False,전체 그래프 (참고),q075_B,q075_D,False,False,39
+박서연,q076,False,False,A 임베딩만,q076_A,q076_A,True,True,49
+박서연,q076,False,False,B A+그래프,q076_A,q076_C,False,False,49
+박서연,q076,False,False,전체 그래프 (참고),q076_A,q076_C,False,False,49
+박서연,q077,False,False,A 임베딩만,q077_B,q077_B,True,True,36
+박서연,q077,False,False,B A+그래프,q077_B,q077_B,True,True,36
+박서연,q077,False,False,전체 그래프 (참고),q077_B,q077_B,True,True,36
+박서연,q078,True,False,A 임베딩만,q078_A,q078_A,True,True,46
+박서연,q078,True,False,B A+그래프,q078_A,q078_B,False,False,46
+박서연,q078,True,False,전체 그래프 (참고),q078_A,q078_B,False,False,46
+박서연,q079,False,False,A 임베딩만,q079_B,q079_B,True,True,43
+박서연,q079,False,False,B A+그래프,q079_B,q079_C,False,False,43
+박서연,q079,False,False,전체 그래프 (참고),q079_B,q079_C,False,False,43
+박서연,q080,False,False,A 임베딩만,q080_A,q080_B,False,True,28
+박서연,q080,False,False,B A+그래프,q080_A,q080_A,True,True,28
+박서연,q080,False,False,전체 그래프 (참고),q080_A,q080_A,True,True,28
+박서연,q081,False,False,A 임베딩만,q081_A,q081_B,False,False,49
+박서연,q081,False,False,B A+그래프,q081_A,q081_B,False,False,49
+박서연,q081,False,False,전체 그래프 (참고),q081_A,q081_B,False,False,49
+박서연,q082,False,False,A 임베딩만,q082_D,q082_C,False,True,48
+박서연,q082,False,False,B A+그래프,q082_D,q082_C,False,False,48
+박서연,q082,False,False,전체 그래프 (참고),q082_D,q082_C,False,False,48
+박서연,q083,False,False,A 임베딩만,q083_A,q083_A,True,True,42
+박서연,q083,False,False,B A+그래프,q083_A,q083_B,False,False,42
+박서연,q083,False,False,전체 그래프 (참고),q083_A,q083_B,False,False,42
+박서연,q084,False,False,A 임베딩만,q084_B,q084_B,True,True,35
+박서연,q084,False,False,B A+그래프,q084_B,q084_C,False,True,35
+박서연,q084,False,False,전체 그래프 (참고),q084_B,q084_C,False,True,35
+박서연,q085,False,False,A 임베딩만,q085_A,q085_B,False,False,50
+박서연,q085,False,False,B A+그래프,q085_A,q085_C,False,True,50
+박서연,q085,False,False,전체 그래프 (참고),q085_A,q085_C,False,True,50
+박서연,q086,False,False,A 임베딩만,q086_B,q086_B,True,True,50
+박서연,q086,False,False,B A+그래프,q086_B,q086_B,True,True,50
+박서연,q086,False,False,전체 그래프 (참고),q086_B,q086_B,True,True,50
+박서연,q087,False,False,A 임베딩만,q087_A,q087_C,False,False,50
+박서연,q087,False,False,B A+그래프,q087_A,q087_A,True,True,50
+박서연,q087,False,False,전체 그래프 (참고),q087_A,q087_A,True,True,50
+박서연,q088,False,True,A 임베딩만,q088_C,q088_C,True,True,42
+박서연,q088,False,True,B A+그래프,q088_C,q088_D,False,False,42
+박서연,q088,False,True,전체 그래프 (참고),q088_C,q088_D,False,False,42
+박서연,q089,False,False,A 임베딩만,q089_D,q089_B,False,False,50
+박서연,q089,False,False,B A+그래프,q089_D,q089_B,False,False,50
+박서연,q089,False,False,전체 그래프 (참고),q089_D,q089_B,False,False,50
+박서연,q090,False,False,A 임베딩만,q090_A,q090_A,True,True,50
+박서연,q090,False,False,B A+그래프,q090_A,q090_A,True,True,50
+박서연,q090,False,False,전체 그래프 (참고),q090_A,q090_A,True,True,50
+박서연,q091,False,False,A 임베딩만,q091_A,q091_D,False,True,50
+박서연,q091,False,False,B A+그래프,q091_A,q091_D,False,True,50
+박서연,q091,False,False,전체 그래프 (참고),q091_A,q091_D,False,True,50
+박서연,q092,False,False,A 임베딩만,q092_A,q092_D,False,True,44
+박서연,q092,False,False,B A+그래프,q092_A,q092_A,True,True,44
+박서연,q092,False,False,전체 그래프 (참고),q092_A,q092_A,True,True,44
+박서연,q093,False,False,A 임베딩만,q093_B,q093_C,False,True,48
+박서연,q093,False,False,B A+그래프,q093_B,q093_D,False,False,48
+박서연,q093,False,False,전체 그래프 (참고),q093_B,q093_D,False,False,48
+박서연,q094,False,False,A 임베딩만,q094_D,q094_A,False,False,50
+박서연,q094,False,False,B A+그래프,q094_D,q094_A,False,False,50
+박서연,q094,False,False,전체 그래프 (참고),q094_D,q094_A,False,False,50
+박서연,q095,False,True,A 임베딩만,q095_D,q095_D,True,True,50
+박서연,q095,False,True,B A+그래프,q095_D,q095_B,False,False,50
+박서연,q095,False,True,전체 그래프 (참고),q095_D,q095_B,False,False,50
+박서연,q096,False,False,A 임베딩만,q096_A,q096_D,False,True,50
+박서연,q096,False,False,B A+그래프,q096_A,q096_A,True,True,50
+박서연,q096,False,False,전체 그래프 (참고),q096_A,q096_A,True,True,50
+박서연,q097,False,False,A 임베딩만,q097_C,q097_B,False,False,50
+박서연,q097,False,False,B A+그래프,q097_C,q097_C,True,True,50
+박서연,q097,False,False,전체 그래프 (참고),q097_C,q097_C,True,True,50
+박서연,q098,True,False,A 임베딩만,q098_D,q098_C,False,False,47
+박서연,q098,True,False,B A+그래프,q098_D,q098_B,False,True,47
+박서연,q098,True,False,전체 그래프 (참고),q098_D,q098_B,False,True,47
+박서연,q099,False,False,A 임베딩만,q099_C,q099_B,False,True,50
+박서연,q099,False,False,B A+그래프,q099_C,q099_D,False,False,50
+박서연,q099,False,False,전체 그래프 (참고),q099_C,q099_D,False,False,50
+박서연,q100,False,False,A 임베딩만,q100_C,q100_A,False,False,50
+박서연,q100,False,False,B A+그래프,q100_C,q100_A,False,False,50
+박서연,q100,False,False,전체 그래프 (참고),q100_C,q100_A,False,False,50
+박서연,q101,True,False,A 임베딩만,q101_D,q101_C,False,False,45
+박서연,q101,True,False,B A+그래프,q101_D,q101_B,False,False,45
+박서연,q101,True,False,전체 그래프 (참고),q101_D,q101_B,False,False,45
+박서연,q102,False,False,A 임베딩만,q102_D,q102_A,False,True,46
+박서연,q102,False,False,B A+그래프,q102_D,q102_C,False,False,46
+박서연,q102,False,False,전체 그래프 (참고),q102_D,q102_C,False,False,46
+박서연,q103,False,False,A 임베딩만,q103_C,q103_C,True,True,36
+박서연,q103,False,False,B A+그래프,q103_C,q103_D,False,False,36
+박서연,q103,False,False,전체 그래프 (참고),q103_C,q103_D,False,False,36
+박서연,q104,False,False,A 임베딩만,q104_A,q104_C,False,True,50
+박서연,q104,False,False,B A+그래프,q104_A,q104_D,False,False,50
+박서연,q104,False,False,전체 그래프 (참고),q104_A,q104_D,False,False,50
+박서연,q105,False,False,A 임베딩만,q105_D,q105_C,False,False,46
+박서연,q105,False,False,B A+그래프,q105_D,q105_D,True,True,46
+박서연,q105,False,False,전체 그래프 (참고),q105_D,q105_D,True,True,46
+박서연,q106,False,False,A 임베딩만,q106_A,q106_B,False,False,40
+박서연,q106,False,False,B A+그래프,q106_A,q106_A,True,True,40
+박서연,q106,False,False,전체 그래프 (참고),q106_A,q106_A,True,True,40
+박서연,q107,True,False,A 임베딩만,q107_C,q107_C,True,True,41
+박서연,q107,True,False,B A+그래프,q107_C,q107_D,False,True,41
+박서연,q107,True,False,전체 그래프 (참고),q107_C,q107_D,False,True,41
+박서연,q108,True,False,A 임베딩만,q108_B,q108_B,True,True,50
+박서연,q108,True,False,B A+그래프,q108_B,q108_B,True,True,50
+박서연,q108,True,False,전체 그래프 (참고),q108_B,q108_B,True,True,50
+박서연,q109,False,False,A 임베딩만,q109_A,q109_D,False,False,42
+박서연,q109,False,False,B A+그래프,q109_A,q109_B,False,False,42
+박서연,q109,False,False,전체 그래프 (참고),q109_A,q109_B,False,False,42
+박서연,q110,False,False,A 임베딩만,q110_A,q110_D,False,True,50
+박서연,q110,False,False,B A+그래프,q110_A,q110_D,False,True,50
+박서연,q110,False,False,전체 그래프 (참고),q110_A,q110_D,False,True,50
+박서연,q111,False,False,A 임베딩만,q111_A,q111_B,False,False,43
+박서연,q111,False,False,B A+그래프,q111_A,q111_A,True,True,43
+박서연,q111,False,False,전체 그래프 (참고),q111_A,q111_A,True,True,43
+박서연,q112,False,False,A 임베딩만,q112_A,q112_A,True,True,50
+박서연,q112,False,False,B A+그래프,q112_A,q112_C,False,True,50
+박서연,q112,False,False,전체 그래프 (참고),q112_A,q112_C,False,True,50
+박서연,q113,False,False,A 임베딩만,q113_D,q113_A,False,False,40
+박서연,q113,False,False,B A+그래프,q113_D,q113_A,False,True,40
+박서연,q113,False,False,전체 그래프 (참고),q113_D,q113_A,False,True,40
+박서연,q114,False,False,A 임베딩만,q114_A,q114_A,True,True,41
+박서연,q114,False,False,B A+그래프,q114_A,q114_C,False,False,41
+박서연,q114,False,False,전체 그래프 (참고),q114_A,q114_C,False,False,41
+박서연,q115,False,False,A 임베딩만,q115_D,q115_C,False,False,43
+박서연,q115,False,False,B A+그래프,q115_D,q115_A,False,False,43
+박서연,q115,False,False,전체 그래프 (참고),q115_D,q115_A,False,False,43
+박서연,q116,False,False,A 임베딩만,q116_A,q116_C,False,True,46
+박서연,q116,False,False,B A+그래프,q116_A,q116_A,True,True,46
+박서연,q116,False,False,전체 그래프 (참고),q116_A,q116_A,True,True,46
+박서연,q117,False,False,A 임베딩만,q117_B,q117_A,False,True,40
+박서연,q117,False,False,B A+그래프,q117_B,q117_B,True,True,40
+박서연,q117,False,False,전체 그래프 (참고),q117_B,q117_B,True,True,40
+박서연,q118,True,False,A 임베딩만,q118_C,q118_C,True,True,42
+박서연,q118,True,False,B A+그래프,q118_C,q118_A,False,True,42
+박서연,q118,True,False,전체 그래프 (참고),q118_C,q118_A,False,True,42
+박서연,q119,False,False,A 임베딩만,q119_C,q119_A,False,False,39
+박서연,q119,False,False,B A+그래프,q119_C,q119_C,True,True,39
+박서연,q119,False,False,전체 그래프 (참고),q119_C,q119_C,True,True,39
+박서연,q120,True,False,A 임베딩만,q120_C,q120_D,False,True,33
+박서연,q120,True,False,B A+그래프,q120_C,q120_D,False,False,33
+박서연,q120,True,False,전체 그래프 (참고),q120_C,q120_D,False,False,33
+박서연,q121,False,False,A 임베딩만,q121_C,q121_D,False,True,46
+박서연,q121,False,False,B A+그래프,q121_C,q121_A,False,False,46
+박서연,q121,False,False,전체 그래프 (참고),q121_C,q121_A,False,False,46
+박서연,q122,False,False,A 임베딩만,q122_A,q122_C,False,False,49
+박서연,q122,False,False,B A+그래프,q122_A,q122_B,False,False,49
+박서연,q122,False,False,전체 그래프 (참고),q122_A,q122_B,False,False,49
+박서연,q123,True,False,A 임베딩만,q123_B,q123_A,False,False,36
+박서연,q123,True,False,B A+그래프,q123_B,q123_C,False,False,36
+박서연,q123,True,False,전체 그래프 (참고),q123_B,q123_C,False,False,36
+박서연,q124,False,False,A 임베딩만,q124_A,q124_B,False,False,37
+박서연,q124,False,False,B A+그래프,q124_A,q124_B,False,False,37
+박서연,q124,False,False,전체 그래프 (참고),q124_A,q124_B,False,False,37
+박서연,q125,False,False,A 임베딩만,q125_D,q125_B,False,False,50
+박서연,q125,False,False,B A+그래프,q125_D,q125_D,True,True,50
+박서연,q125,False,False,전체 그래프 (참고),q125_D,q125_D,True,True,50
+박서연,q126,False,False,A 임베딩만,q126_C,q126_C,True,True,50
+박서연,q126,False,False,B A+그래프,q126_C,q126_A,False,True,50
+박서연,q126,False,False,전체 그래프 (참고),q126_C,q126_A,False,True,50
+박서연,q127,False,False,A 임베딩만,q127_A,q127_D,False,False,40
+박서연,q127,False,False,B A+그래프,q127_A,q127_D,False,True,40
+박서연,q127,False,False,전체 그래프 (참고),q127_A,q127_D,False,True,40
+박서연,q128,True,False,A 임베딩만,q128_A,q128_B,False,False,42
+박서연,q128,True,False,B A+그래프,q128_A,q128_B,False,False,42
+박서연,q128,True,False,전체 그래프 (참고),q128_A,q128_B,False,False,42
+박서연,q129,False,False,A 임베딩만,q129_A,q129_B,False,True,44
+박서연,q129,False,False,B A+그래프,q129_A,q129_D,False,True,44
+박서연,q129,False,False,전체 그래프 (참고),q129_A,q129_D,False,True,44
+박서연,q130,False,False,A 임베딩만,q130_A,q130_C,False,True,37
+박서연,q130,False,False,B A+그래프,q130_A,q130_D,False,False,37
+박서연,q130,False,False,전체 그래프 (참고),q130_A,q130_D,False,False,37
+박서연,q131,True,False,A 임베딩만,q131_A,q131_D,False,False,40
+박서연,q131,True,False,B A+그래프,q131_A,q131_D,False,True,40
+박서연,q131,True,False,전체 그래프 (참고),q131_A,q131_D,False,True,40
+박서연,q132,True,False,A 임베딩만,q132_A,q132_B,False,True,39
+박서연,q132,True,False,B A+그래프,q132_A,q132_A,True,True,39
+박서연,q132,True,False,전체 그래프 (참고),q132_A,q132_A,True,True,39
+박서연,q133,True,False,A 임베딩만,q133_A,q133_C,False,True,38
+박서연,q133,True,False,B A+그래프,q133_A,q133_C,False,True,38
+박서연,q133,True,False,전체 그래프 (참고),q133_A,q133_C,False,True,38
+박서연,q134,False,False,A 임베딩만,q134_C,q134_B,False,False,36
+박서연,q134,False,False,B A+그래프,q134_C,q134_C,True,True,36
+박서연,q134,False,False,전체 그래프 (참고),q134_C,q134_C,True,True,36
+박서연,q135,False,False,A 임베딩만,q135_C,q135_B,False,False,45
+박서연,q135,False,False,B A+그래프,q135_C,q135_B,False,True,45
+박서연,q135,False,False,전체 그래프 (참고),q135_C,q135_B,False,True,45
+박서연,q136,False,False,A 임베딩만,q136_A,q136_D,False,False,35
+박서연,q136,False,False,B A+그래프,q136_A,q136_B,False,True,35
+박서연,q136,False,False,전체 그래프 (참고),q136_A,q136_B,False,True,35
+박서연,q137,False,False,A 임베딩만,q137_A,q137_C,False,True,50
+박서연,q137,False,False,B A+그래프,q137_A,q137_A,True,True,50
+박서연,q137,False,False,전체 그래프 (참고),q137_A,q137_A,True,True,50
+박서연,q138,True,False,A 임베딩만,q138_C,q138_C,True,True,36
+박서연,q138,True,False,B A+그래프,q138_C,q138_A,False,False,36
+박서연,q138,True,False,전체 그래프 (참고),q138_C,q138_A,False,False,36
+박서연,q139,False,False,A 임베딩만,q139_C,q139_D,False,True,42
+박서연,q139,False,False,B A+그래프,q139_C,q139_D,False,True,42
+박서연,q139,False,False,전체 그래프 (참고),q139_C,q139_D,False,True,42
+박서연,q140,False,False,A 임베딩만,q140_C,q140_A,False,False,36
+박서연,q140,False,False,B A+그래프,q140_C,q140_B,False,False,36
+박서연,q140,False,False,전체 그래프 (참고),q140_C,q140_B,False,False,36
+박서연,q141,False,False,A 임베딩만,q141_B,q141_B,True,True,39
+박서연,q141,False,False,B A+그래프,q141_B,q141_C,False,False,39
+박서연,q141,False,False,전체 그래프 (참고),q141_B,q141_C,False,False,39
+박서연,q142,False,False,A 임베딩만,q142_C,q142_C,True,True,28
+박서연,q142,False,False,B A+그래프,q142_C,q142_A,False,False,28
+박서연,q142,False,False,전체 그래프 (참고),q142_C,q142_A,False,False,28
+박서연,q143,False,False,A 임베딩만,q143_B,q143_B,True,True,35
+박서연,q143,False,False,B A+그래프,q143_B,q143_C,False,True,35
+박서연,q143,False,False,전체 그래프 (참고),q143_B,q143_C,False,True,35
+박서연,q144,False,False,A 임베딩만,q144_C,q144_A,False,False,34
+박서연,q144,False,False,B A+그래프,q144_C,q144_D,False,True,34
+박서연,q144,False,False,전체 그래프 (참고),q144_C,q144_D,False,True,34
+박서연,q145,False,False,A 임베딩만,q145_A,q145_C,False,False,42
+박서연,q145,False,False,B A+그래프,q145_A,q145_D,False,True,42
+박서연,q145,False,False,전체 그래프 (참고),q145_A,q145_D,False,True,42
+박서연,q146,False,False,A 임베딩만,q146_A,q146_A,True,True,40
+박서연,q146,False,False,B A+그래프,q146_A,q146_C,False,False,40
+박서연,q146,False,False,전체 그래프 (참고),q146_A,q146_C,False,False,40
+박서연,q147,True,False,A 임베딩만,q147_D,q147_B,False,False,33
+박서연,q147,True,False,B A+그래프,q147_D,q147_D,True,True,33
+박서연,q147,True,False,전체 그래프 (참고),q147_D,q147_D,True,True,33
+박서연,q148,False,False,A 임베딩만,q148_C,q148_C,True,True,47
+박서연,q148,False,False,B A+그래프,q148_C,q148_A,False,True,47
+박서연,q148,False,False,전체 그래프 (참고),q148_C,q148_A,False,True,47
+박서연,q149,False,False,A 임베딩만,q149_B,q149_A,False,False,43
+박서연,q149,False,False,B A+그래프,q149_B,q149_B,True,True,43
+박서연,q149,False,False,전체 그래프 (참고),q149_B,q149_B,True,True,43
+박서연,q150,False,False,A 임베딩만,q150_C,q150_C,True,True,39
+박서연,q150,False,False,B A+그래프,q150_C,q150_B,False,True,39
+박서연,q150,False,False,전체 그래프 (참고),q150_C,q150_B,False,True,39
+박서연,q151,False,False,A 임베딩만,q151_D,q151_A,False,False,39
+박서연,q151,False,False,B A+그래프,q151_D,q151_D,True,True,39
+박서연,q151,False,False,전체 그래프 (참고),q151_D,q151_D,True,True,39
+박서연,q152,True,False,A 임베딩만,q152_A,q152_D,False,True,34
+박서연,q152,True,False,B A+그래프,q152_A,q152_A,True,True,34
+박서연,q152,True,False,전체 그래프 (참고),q152_A,q152_A,True,True,34
+박서연,q153,False,False,A 임베딩만,q153_B,q153_C,False,True,42
+박서연,q153,False,False,B A+그래프,q153_B,q153_D,False,True,42
+박서연,q153,False,False,전체 그래프 (참고),q153_B,q153_D,False,True,42
+박서연,q154,False,False,A 임베딩만,q154_C,q154_D,False,False,38
+박서연,q154,False,False,B A+그래프,q154_C,q154_C,True,True,38
+박서연,q154,False,False,전체 그래프 (참고),q154_C,q154_C,True,True,38
+박서연,q155,False,False,A 임베딩만,q155_C,q155_B,False,False,45
+박서연,q155,False,False,B A+그래프,q155_C,q155_D,False,True,45
+박서연,q155,False,False,전체 그래프 (참고),q155_C,q155_D,False,True,45
+박서연,q156,False,False,A 임베딩만,q156_B,q156_D,False,True,40
+박서연,q156,False,False,B A+그래프,q156_B,q156_C,False,True,40
+박서연,q156,False,False,전체 그래프 (참고),q156_B,q156_C,False,True,40
+박서연,q157,False,False,A 임베딩만,q157_D,q157_D,True,True,50
+박서연,q157,False,False,B A+그래프,q157_D,q157_B,False,True,50
+박서연,q157,False,False,전체 그래프 (참고),q157_D,q157_B,False,True,50
+박서연,q158,False,False,A 임베딩만,q158_D,q158_C,False,False,34
+박서연,q158,False,False,B A+그래프,q158_D,q158_C,False,True,34
+박서연,q158,False,False,전체 그래프 (참고),q158_D,q158_C,False,True,34
+박서연,q159,False,False,A 임베딩만,q159_B,q159_C,False,True,40
+박서연,q159,False,False,B A+그래프,q159_B,q159_C,False,False,40
+박서연,q159,False,False,전체 그래프 (참고),q159_B,q159_C,False,False,40
+박서연,q160,True,False,A 임베딩만,q160_D,q160_D,True,True,50
+박서연,q160,True,False,B A+그래프,q160_D,q160_D,True,True,50
+박서연,q160,True,False,전체 그래프 (참고),q160_D,q160_D,True,True,50
+박서연,q161,False,False,A 임베딩만,q161_B,q161_A,False,True,46
+박서연,q161,False,False,B A+그래프,q161_B,q161_A,False,True,46
+박서연,q161,False,False,전체 그래프 (참고),q161_B,q161_A,False,True,46
+박서연,q162,False,False,A 임베딩만,q162_B,q162_A,False,False,24
+박서연,q162,False,False,B A+그래프,q162_B,q162_B,True,True,24
+박서연,q162,False,False,전체 그래프 (참고),q162_B,q162_B,True,True,24
+박서연,q163,True,False,A 임베딩만,q163_C,q163_C,True,True,41
+박서연,q163,True,False,B A+그래프,q163_C,q163_B,False,True,41
+박서연,q163,True,False,전체 그래프 (참고),q163_C,q163_B,False,True,41
+박서연,q164,False,False,A 임베딩만,q164_C,q164_D,False,True,50
+박서연,q164,False,False,B A+그래프,q164_C,q164_C,True,True,50
+박서연,q164,False,False,전체 그래프 (참고),q164_C,q164_C,True,True,50
+박서연,q165,False,False,A 임베딩만,q165_C,q165_A,False,True,50
+박서연,q165,False,False,B A+그래프,q165_C,q165_D,False,True,50
+박서연,q165,False,False,전체 그래프 (참고),q165_C,q165_D,False,True,50
+박서연,q166,False,False,A 임베딩만,q166_B,q166_A,False,False,45
+박서연,q166,False,False,B A+그래프,q166_B,q166_A,False,False,45
+박서연,q166,False,False,전체 그래프 (참고),q166_B,q166_A,False,False,45
+박서연,q167,False,False,A 임베딩만,q167_C,q167_B,False,True,50
+박서연,q167,False,False,B A+그래프,q167_C,q167_B,False,False,50
+박서연,q167,False,False,전체 그래프 (참고),q167_C,q167_B,False,False,50
+박서연,q168,False,False,A 임베딩만,q168_A,q168_D,False,False,50
+박서연,q168,False,False,B A+그래프,q168_A,q168_D,False,False,50
+박서연,q168,False,False,전체 그래프 (참고),q168_A,q168_D,False,False,50
+박서연,q169,False,False,A 임베딩만,q169_B,q169_A,False,False,41
+박서연,q169,False,False,B A+그래프,q169_B,q169_C,False,False,41
+박서연,q169,False,False,전체 그래프 (참고),q169_B,q169_C,False,True,41
+박서연,q170,False,False,A 임베딩만,q170_C,q170_A,False,False,41
+박서연,q170,False,False,B A+그래프,q170_C,q170_C,True,True,41
+박서연,q170,False,False,전체 그래프 (참고),q170_C,q170_C,True,True,41
+박서연,q171,False,False,A 임베딩만,q171_B,q171_C,False,False,43
+박서연,q171,False,False,B A+그래프,q171_B,q171_A,False,True,43
+박서연,q171,False,False,전체 그래프 (참고),q171_B,q171_A,False,True,43
+박서연,q172,True,False,A 임베딩만,q172_B,q172_B,True,True,34
+박서연,q172,True,False,B A+그래프,q172_B,q172_B,True,True,34
+박서연,q172,True,False,전체 그래프 (참고),q172_B,q172_B,True,True,34
+박서연,q173,True,False,A 임베딩만,q173_B,q173_C,False,False,50
+박서연,q173,True,False,B A+그래프,q173_B,q173_B,True,True,50
+박서연,q173,True,False,전체 그래프 (참고),q173_B,q173_B,True,True,50
+박서연,q174,False,False,A 임베딩만,q174_B,q174_B,True,True,50
+박서연,q174,False,False,B A+그래프,q174_B,q174_B,True,True,50
+박서연,q174,False,False,전체 그래프 (참고),q174_B,q174_B,True,True,50
+박서연,q175,False,False,A 임베딩만,q175_B,q175_C,False,False,50
+박서연,q175,False,False,B A+그래프,q175_B,q175_B,True,True,50
+박서연,q175,False,False,전체 그래프 (참고),q175_B,q175_B,True,True,50
+박서연,q176,False,False,A 임베딩만,q176_B,q176_B,True,True,50
+박서연,q176,False,False,B A+그래프,q176_B,q176_B,True,True,50
+박서연,q176,False,False,전체 그래프 (참고),q176_B,q176_B,True,True,50
+박서연,q177,True,False,A 임베딩만,q177_D,q177_B,False,True,50
+박서연,q177,True,False,B A+그래프,q177_D,q177_A,False,True,50
+박서연,q177,True,False,전체 그래프 (참고),q177_D,q177_A,False,False,50
+박서연,q178,False,False,A 임베딩만,q178_D,q178_C,False,False,38
+박서연,q178,False,False,B A+그래프,q178_D,q178_D,True,True,38
+박서연,q178,False,False,전체 그래프 (참고),q178_D,q178_D,True,True,38
+박서연,q179,False,False,A 임베딩만,q179_C,q179_C,True,True,44
+박서연,q179,False,False,B A+그래프,q179_C,q179_C,True,True,44
+박서연,q179,False,False,전체 그래프 (참고),q179_C,q179_C,True,True,44
+박서연,q180,False,False,A 임베딩만,q180_D,q180_D,True,True,47
+박서연,q180,False,False,B A+그래프,q180_D,q180_D,True,True,47
+박서연,q180,False,False,전체 그래프 (참고),q180_D,q180_D,True,True,47
+박서연,q181,False,False,A 임베딩만,q181_D,q181_D,True,True,50
+박서연,q181,False,False,B A+그래프,q181_D,q181_B,False,False,50
+박서연,q181,False,False,전체 그래프 (참고),q181_D,q181_B,False,False,50
+박서연,q182,False,False,A 임베딩만,q182_B,q182_D,False,False,34
+박서연,q182,False,False,B A+그래프,q182_B,q182_A,False,False,34
+박서연,q182,False,False,전체 그래프 (참고),q182_B,q182_A,False,False,34
+박서연,q183,True,False,A 임베딩만,q183_B,q183_B,True,True,50
+박서연,q183,True,False,B A+그래프,q183_B,q183_B,True,True,50
+박서연,q183,True,False,전체 그래프 (참고),q183_B,q183_B,True,True,50
+박서연,q184,False,False,A 임베딩만,q184_D,q184_B,False,False,50
+박서연,q184,False,False,B A+그래프,q184_D,q184_D,True,True,50
+박서연,q184,False,False,전체 그래프 (참고),q184_D,q184_D,True,True,50
+박서연,q185,False,False,A 임베딩만,q185_B,q185_B,True,True,45
+박서연,q185,False,False,B A+그래프,q185_B,q185_B,True,True,45
+박서연,q185,False,False,전체 그래프 (참고),q185_B,q185_B,True,True,45
+박서연,q186,False,True,A 임베딩만,q186_B,q186_C,False,False,40
+박서연,q186,False,True,B A+그래프,q186_B,q186_D,False,False,40
+박서연,q186,False,True,전체 그래프 (참고),q186_B,q186_D,False,False,40
+박서연,q187,True,False,A 임베딩만,q187_C,q187_B,False,True,38
+박서연,q187,True,False,B A+그래프,q187_C,q187_B,False,True,38
+박서연,q187,True,False,전체 그래프 (참고),q187_C,q187_B,False,True,38
+박서연,q188,True,False,A 임베딩만,q188_D,q188_B,False,True,50
+박서연,q188,True,False,B A+그래프,q188_D,q188_D,True,True,50
+박서연,q188,True,False,전체 그래프 (참고),q188_D,q188_D,True,True,50
+박서연,q189,False,False,A 임베딩만,q189_D,q189_D,True,True,46
+박서연,q189,False,False,B A+그래프,q189_D,q189_D,True,True,46
+박서연,q189,False,False,전체 그래프 (참고),q189_D,q189_D,True,True,46
+박서연,q190,False,False,A 임베딩만,q190_D,q190_D,True,True,46
+박서연,q190,False,False,B A+그래프,q190_D,q190_D,True,True,46
+박서연,q190,False,False,전체 그래프 (참고),q190_D,q190_B,False,True,46
+박서연,q191,False,False,A 임베딩만,q191_B,q191_B,True,True,41
+박서연,q191,False,False,B A+그래프,q191_B,q191_C,False,False,41
+박서연,q191,False,False,전체 그래프 (참고),q191_B,q191_C,False,False,41
+박서연,q192,False,False,A 임베딩만,q192_C,q192_B,False,False,32
+박서연,q192,False,False,B A+그래프,q192_C,q192_C,True,True,32
+박서연,q192,False,False,전체 그래프 (참고),q192_C,q192_C,True,True,32
+박서연,q193,False,False,A 임베딩만,q193_A,q193_A,True,True,50
+박서연,q193,False,False,B A+그래프,q193_A,q193_A,True,True,50
+박서연,q193,False,False,전체 그래프 (참고),q193_A,q193_A,True,True,50
+박서연,q194,True,True,A 임베딩만,q194_C,q194_D,False,False,45
+박서연,q194,True,True,B A+그래프,q194_C,q194_D,False,False,45
+박서연,q194,True,True,전체 그래프 (참고),q194_C,q194_D,False,False,45
+박서연,q195,False,False,A 임베딩만,q195_D,q195_D,True,True,50
+박서연,q195,False,False,B A+그래프,q195_D,q195_D,True,True,50
+박서연,q195,False,False,전체 그래프 (참고),q195_D,q195_D,True,True,50
+박서연,q196,True,False,A 임베딩만,q196_A,q196_A,True,True,50
+박서연,q196,True,False,B A+그래프,q196_A,q196_A,True,True,50
+박서연,q196,True,False,전체 그래프 (참고),q196_A,q196_A,True,True,50
+박서연,q197,False,False,A 임베딩만,q197_D,q197_C,False,False,36
+박서연,q197,False,False,B A+그래프,q197_D,q197_A,False,False,36
+박서연,q197,False,False,전체 그래프 (참고),q197_D,q197_A,False,False,36
+박서연,q198,False,False,A 임베딩만,q198_C,q198_B,False,False,46
+박서연,q198,False,False,B A+그래프,q198_C,q198_C,True,True,46
+박서연,q198,False,False,전체 그래프 (참고),q198_C,q198_C,True,True,46
+박서연,q199,True,False,A 임베딩만,q199_B,q199_D,False,False,50
+박서연,q199,True,False,B A+그래프,q199_B,q199_C,False,True,50
+박서연,q199,True,False,전체 그래프 (참고),q199_B,q199_C,False,True,50
+박서연,q200,False,False,A 임베딩만,q200_A,q200_B,False,False,49
+박서연,q200,False,False,B A+그래프,q200_A,q200_B,False,True,49
+박서연,q200,False,False,전체 그래프 (참고),q200_A,q200_B,False,True,49
+박서연,q201,False,False,A 임베딩만,q201_B,q201_B,True,True,50
+박서연,q201,False,False,B A+그래프,q201_B,q201_D,False,True,50
+박서연,q201,False,False,전체 그래프 (참고),q201_B,q201_D,False,True,50
+박서연,q202,True,False,A 임베딩만,q202_D,q202_C,False,True,50
+박서연,q202,True,False,B A+그래프,q202_D,q202_C,False,False,50
+박서연,q202,True,False,전체 그래프 (참고),q202_D,q202_C,False,False,50
+박서연,q203,False,False,A 임베딩만,q203_C,q203_C,True,True,50
+박서연,q203,False,False,B A+그래프,q203_C,q203_C,True,True,50
+박서연,q203,False,False,전체 그래프 (참고),q203_C,q203_C,True,True,50
+박서연,q204,False,False,A 임베딩만,q204_A,q204_B,False,False,48
+박서연,q204,False,False,B A+그래프,q204_A,q204_B,False,True,48
+박서연,q204,False,False,전체 그래프 (참고),q204_A,q204_B,False,True,48
+박서연,q205,True,False,A 임베딩만,q205_D,q205_B,False,False,50
+박서연,q205,True,False,B A+그래프,q205_D,q205_D,True,True,50
+박서연,q205,True,False,전체 그래프 (참고),q205_D,q205_D,True,True,50
+박서연,q206,False,False,A 임베딩만,q206_D,q206_D,True,True,50
+박서연,q206,False,False,B A+그래프,q206_D,q206_A,False,True,50
+박서연,q206,False,False,전체 그래프 (참고),q206_D,q206_A,False,True,50
+박서연,q207,False,False,A 임베딩만,q207_D,q207_B,False,False,50
+박서연,q207,False,False,B A+그래프,q207_D,q207_D,True,True,50
+박서연,q207,False,False,전체 그래프 (참고),q207_D,q207_D,True,True,50
+박서연,q208,True,False,A 임베딩만,q208_C,q208_C,True,True,50
+박서연,q208,True,False,B A+그래프,q208_C,q208_A,False,False,50
+박서연,q208,True,False,전체 그래프 (참고),q208_C,q208_A,False,True,50
+박서연,q209,False,False,A 임베딩만,q209_D,q209_B,False,False,50
+박서연,q209,False,False,B A+그래프,q209_D,q209_B,False,False,50
+박서연,q209,False,False,전체 그래프 (참고),q209_D,q209_B,False,False,50
+박서연,q210,False,False,A 임베딩만,q210_A,q210_D,False,True,50
+박서연,q210,False,False,B A+그래프,q210_A,q210_C,False,False,50
+박서연,q210,False,False,전체 그래프 (참고),q210_A,q210_C,False,False,50
+박서연,q211,False,False,A 임베딩만,q211_A,q211_B,False,True,50
+박서연,q211,False,False,B A+그래프,q211_A,q211_B,False,True,50
+박서연,q211,False,False,전체 그래프 (참고),q211_A,q211_B,False,True,50
+박서연,q212,True,False,A 임베딩만,q212_A,q212_B,False,False,42
+박서연,q212,True,False,B A+그래프,q212_A,q212_B,False,False,42
+박서연,q212,True,False,전체 그래프 (참고),q212_A,q212_B,False,False,42
+박서연,q213,False,False,A 임베딩만,q213_D,q213_A,False,False,50
+박서연,q213,False,False,B A+그래프,q213_D,q213_A,False,True,50
+박서연,q213,False,False,전체 그래프 (참고),q213_D,q213_A,False,True,50
+박서연,q214,True,False,A 임베딩만,q214_C,q214_D,False,False,50
+박서연,q214,True,False,B A+그래프,q214_C,q214_C,True,True,50
+박서연,q214,True,False,전체 그래프 (참고),q214_C,q214_C,True,True,50
+박서연,q215,False,False,A 임베딩만,q215_A,q215_C,False,False,41
+박서연,q215,False,False,B A+그래프,q215_A,q215_D,False,False,41
+박서연,q215,False,False,전체 그래프 (참고),q215_A,q215_D,False,False,41
+박서연,q216,False,False,A 임베딩만,q216_A,q216_A,True,True,50
+박서연,q216,False,False,B A+그래프,q216_A,q216_A,True,True,50
+박서연,q216,False,False,전체 그래프 (참고),q216_A,q216_A,True,True,50
+박서연,q217,False,False,A 임베딩만,q217_A,q217_B,False,False,42
+박서연,q217,False,False,B A+그래프,q217_A,q217_A,True,True,42
+박서연,q217,False,False,전체 그래프 (참고),q217_A,q217_A,True,True,42
+박서연,q218,True,False,A 임베딩만,q218_B,q218_D,False,False,50
+박서연,q218,True,False,B A+그래프,q218_B,q218_C,False,True,50
+박서연,q218,True,False,전체 그래프 (참고),q218_B,q218_C,False,True,50
+박서연,q219,False,False,A 임베딩만,q219_B,q219_B,True,True,50
+박서연,q219,False,False,B A+그래프,q219_B,q219_D,False,True,50
+박서연,q219,False,False,전체 그래프 (참고),q219_B,q219_D,False,True,50
+박서연,q220,False,False,A 임베딩만,q220_B,q220_B,True,True,35
+박서연,q220,False,False,B A+그래프,q220_B,q220_B,True,True,35
+박서연,q220,False,False,전체 그래프 (참고),q220_B,q220_B,True,True,35
+박서연,q221,True,False,A 임베딩만,q221_D,q221_B,False,False,50
+박서연,q221,True,False,B A+그래프,q221_D,q221_D,True,True,50
+박서연,q221,True,False,전체 그래프 (참고),q221_D,q221_D,True,True,50
+박서연,q222,True,False,A 임베딩만,q222_A,q222_B,False,False,41
+박서연,q222,True,False,B A+그래프,q222_A,q222_B,False,True,41
+박서연,q222,True,False,전체 그래프 (참고),q222_A,q222_B,False,True,41
+박서연,q223,True,True,A 임베딩만,q223_B,q223_C,False,False,41
+박서연,q223,True,True,B A+그래프,q223_B,q223_C,False,False,41
+박서연,q223,True,True,전체 그래프 (참고),q223_B,q223_C,False,False,41
+박서연,q224,False,False,A 임베딩만,q224_B,q224_B,True,True,37
+박서연,q224,False,False,B A+그래프,q224_B,q224_C,False,True,37
+박서연,q224,False,False,전체 그래프 (참고),q224_B,q224_C,False,True,37
+박서연,q225,False,False,A 임베딩만,q225_B,q225_B,True,True,39
+박서연,q225,False,False,B A+그래프,q225_B,q225_C,False,False,39
+박서연,q225,False,False,전체 그래프 (참고),q225_B,q225_C,False,False,39
+박서연,q226,True,False,A 임베딩만,q226_C,q226_B,False,False,36
+박서연,q226,True,False,B A+그래프,q226_C,q226_C,True,True,36
+박서연,q226,True,False,전체 그래프 (참고),q226_C,q226_C,True,True,36
+박서연,q227,False,False,A 임베딩만,q227_C,q227_A,False,True,37
+박서연,q227,False,False,B A+그래프,q227_C,q227_C,True,True,37
+박서연,q227,False,False,전체 그래프 (참고),q227_C,q227_C,True,True,37
+박서연,q228,False,False,A 임베딩만,q228_C,q228_D,False,False,50
+박서연,q228,False,False,B A+그래프,q228_C,q228_C,True,True,50
+박서연,q228,False,False,전체 그래프 (참고),q228_C,q228_C,True,True,50
+박서연,q229,False,False,A 임베딩만,q229_C,q229_B,False,False,44
+박서연,q229,False,False,B A+그래프,q229_C,q229_C,True,True,44
+박서연,q229,False,False,전체 그래프 (참고),q229_C,q229_C,True,True,44
+박서연,q230,False,False,A 임베딩만,q230_D,q230_B,False,False,50
+박서연,q230,False,False,B A+그래프,q230_D,q230_B,False,True,50
+박서연,q230,False,False,전체 그래프 (참고),q230_D,q230_B,False,True,50
+박서연,q231,True,False,A 임베딩만,q231_D,q231_C,False,False,33
+박서연,q231,True,False,B A+그래프,q231_D,q231_D,True,True,33
+박서연,q231,True,False,전체 그래프 (참고),q231_D,q231_B,False,True,33
+박서연,q232,False,False,A 임베딩만,q232_C,q232_B,False,False,50
+박서연,q232,False,False,B A+그래프,q232_C,q232_C,True,True,50
+박서연,q232,False,False,전체 그래프 (참고),q232_C,q232_C,True,True,50
+박서연,q233,False,False,A 임베딩만,q233_D,q233_A,False,False,42
+박서연,q233,False,False,B A+그래프,q233_D,q233_D,True,True,42
+박서연,q233,False,False,전체 그래프 (참고),q233_D,q233_D,True,True,42
+박서연,q234,False,False,A 임베딩만,q234_A,q234_C,False,True,31
+박서연,q234,False,False,B A+그래프,q234_A,q234_A,True,True,31
+박서연,q234,False,False,전체 그래프 (참고),q234_A,q234_A,True,True,31
+박서연,q235,False,False,A 임베딩만,q235_D,q235_D,True,True,37
+박서연,q235,False,False,B A+그래프,q235_D,q235_D,True,True,37
+박서연,q235,False,False,전체 그래프 (참고),q235_D,q235_D,True,True,37
+박서연,q236,False,False,A 임베딩만,q236_A,q236_D,False,False,39
+박서연,q236,False,False,B A+그래프,q236_A,q236_C,False,False,39
+박서연,q236,False,False,전체 그래프 (참고),q236_A,q236_C,False,False,39
+박서연,q237,False,False,A 임베딩만,q237_C,q237_C,True,True,39
+박서연,q237,False,False,B A+그래프,q237_C,q237_D,False,False,39
+박서연,q237,False,False,전체 그래프 (참고),q237_C,q237_D,False,False,39
+박서연,q238,True,False,A 임베딩만,q238_B,q238_C,False,True,40
+박서연,q238,True,False,B A+그래프,q238_B,q238_C,False,False,40
+박서연,q238,True,False,전체 그래프 (참고),q238_B,q238_C,False,False,40
+박서연,q239,False,False,A 임베딩만,q239_D,q239_B,False,True,31
+박서연,q239,False,False,B A+그래프,q239_D,q239_B,False,True,31
+박서연,q239,False,False,전체 그래프 (참고),q239_D,q239_B,False,True,31
+박서연,q240,False,False,A 임베딩만,q240_D,q240_B,False,False,34
+박서연,q240,False,False,B A+그래프,q240_D,q240_B,False,True,34
+박서연,q240,False,False,전체 그래프 (참고),q240_D,q240_B,False,True,34
+박서연,q241,False,False,A 임베딩만,q241_B,q241_B,True,True,33
+박서연,q241,False,False,B A+그래프,q241_B,q241_C,False,False,33
+박서연,q241,False,False,전체 그래프 (참고),q241_B,q241_C,False,False,33
+박서연,q242,False,False,A 임베딩만,q242_C,q242_C,True,True,46
+박서연,q242,False,False,B A+그래프,q242_C,q242_A,False,False,46
+박서연,q242,False,False,전체 그래프 (참고),q242_C,q242_A,False,False,46
+박서연,q243,False,False,A 임베딩만,q243_D,q243_A,False,False,47
+박서연,q243,False,False,B A+그래프,q243_D,q243_B,False,False,47
+박서연,q243,False,False,전체 그래프 (참고),q243_D,q243_B,False,False,47
+박서연,q244,False,False,A 임베딩만,q244_A,q244_D,False,False,50
+박서연,q244,False,False,B A+그래프,q244_A,q244_D,False,True,50
+박서연,q244,False,False,전체 그래프 (참고),q244_A,q244_D,False,True,50
+박서연,q245,True,False,A 임베딩만,q245_A,q245_D,False,False,48
+박서연,q245,True,False,B A+그래프,q245_A,q245_A,True,True,48
+박서연,q245,True,False,전체 그래프 (참고),q245_A,q245_A,True,True,48
+박서연,q246,True,False,A 임베딩만,q246_D,q246_B,False,False,50
+박서연,q246,True,False,B A+그래프,q246_D,q246_C,False,False,50
+박서연,q246,True,False,전체 그래프 (참고),q246_D,q246_C,False,True,50
+박서연,q247,True,False,A 임베딩만,q247_C,q247_A,False,True,50
+박서연,q247,True,False,B A+그래프,q247_C,q247_B,False,False,50
+박서연,q247,True,False,전체 그래프 (참고),q247_C,q247_B,False,False,50
+박서연,q248,False,False,A 임베딩만,q248_B,q248_A,False,True,50
+박서연,q248,False,False,B A+그래프,q248_B,q248_A,False,False,50
+박서연,q248,False,False,전체 그래프 (참고),q248_B,q248_A,False,False,50
+박서연,q249,False,False,A 임베딩만,q249_A,q249_B,False,False,29
+박서연,q249,False,False,B A+그래프,q249_A,q249_A,True,True,29
+박서연,q249,False,False,전체 그래프 (참고),q249_A,q249_B,False,True,29
+박서연,q250,False,False,A 임베딩만,q250_C,q250_B,False,False,27
+박서연,q250,False,False,B A+그래프,q250_C,q250_D,False,True,27
+박서연,q250,False,False,전체 그래프 (참고),q250_C,q250_D,False,True,27
+박서연,q251,False,False,A 임베딩만,q251_D,q251_A,False,True,38
+박서연,q251,False,False,B A+그래프,q251_D,q251_C,False,False,38
+박서연,q251,False,False,전체 그래프 (참고),q251_D,q251_C,False,False,38
+박서연,q252,False,False,A 임베딩만,q252_A,q252_D,False,False,40
+박서연,q252,False,False,B A+그래프,q252_A,q252_D,False,False,40
+박서연,q252,False,False,전체 그래프 (참고),q252_A,q252_D,False,False,40
+박서연,q253,False,False,A 임베딩만,q253_B,q253_C,False,True,50
+박서연,q253,False,False,B A+그래프,q253_B,q253_B,True,True,50
+박서연,q253,False,False,전체 그래프 (참고),q253_B,q253_B,True,True,50
+박서연,q254,False,False,A 임베딩만,q254_A,q254_C,False,True,50
+박서연,q254,False,False,B A+그래프,q254_A,q254_B,False,False,50
+박서연,q254,False,False,전체 그래프 (참고),q254_A,q254_B,False,False,50
+박서연,q255,False,False,A 임베딩만,q255_D,q255_A,False,True,39
+박서연,q255,False,False,B A+그래프,q255_D,q255_B,False,False,39
+박서연,q255,False,False,전체 그래프 (참고),q255_D,q255_B,False,False,39
+박서연,q256,False,False,A 임베딩만,q256_B,q256_D,False,False,48
+박서연,q256,False,False,B A+그래프,q256_B,q256_B,True,True,48
+박서연,q256,False,False,전체 그래프 (참고),q256_B,q256_B,True,True,48
+박서연,q257,False,False,A 임베딩만,q257_C,q257_B,False,True,50
+박서연,q257,False,False,B A+그래프,q257_C,q257_B,False,False,50
+박서연,q257,False,False,전체 그래프 (참고),q257_C,q257_B,False,False,50
+박서연,q258,True,False,A 임베딩만,q258_B,q258_A,False,True,39
+박서연,q258,True,False,B A+그래프,q258_B,q258_B,True,True,39
+박서연,q258,True,False,전체 그래프 (참고),q258_B,q258_B,True,True,39
+박서연,q259,False,False,A 임베딩만,q259_D,q259_D,True,True,50
+박서연,q259,False,False,B A+그래프,q259_D,q259_D,True,True,50
+박서연,q259,False,False,전체 그래프 (참고),q259_D,q259_D,True,True,50
+박서연,q260,False,False,A 임베딩만,q260_B,q260_C,False,False,50
+박서연,q260,False,False,B A+그래프,q260_B,q260_B,True,True,50
+박서연,q260,False,False,전체 그래프 (참고),q260_B,q260_B,True,True,50
+박서연,q261,False,False,A 임베딩만,q261_C,q261_C,True,True,44
+박서연,q261,False,False,B A+그래프,q261_C,q261_C,True,True,44
+박서연,q261,False,False,전체 그래프 (참고),q261_C,q261_C,True,True,44
+박서연,q262,False,False,A 임베딩만,q262_B,q262_B,True,True,50
+박서연,q262,False,False,B A+그래프,q262_B,q262_B,True,True,50
+박서연,q262,False,False,전체 그래프 (참고),q262_B,q262_B,True,True,50
+박서연,q263,False,False,A 임베딩만,q263_B,q263_D,False,True,41
+박서연,q263,False,False,B A+그래프,q263_B,q263_B,True,True,41
+박서연,q263,False,False,전체 그래프 (참고),q263_B,q263_B,True,True,41
+박서연,q264,False,False,A 임베딩만,q264_D,q264_D,True,True,42
+박서연,q264,False,False,B A+그래프,q264_D,q264_B,False,True,42
+박서연,q264,False,False,전체 그래프 (참고),q264_D,q264_B,False,True,42
+박서연,q265,False,True,A 임베딩만,q265_D,q265_A,False,True,43
+박서연,q265,False,True,B A+그래프,q265_D,q265_C,False,False,43
+박서연,q265,False,True,전체 그래프 (참고),q265_D,q265_C,False,False,43
+박서연,q266,False,False,A 임베딩만,q266_B,q266_D,False,True,43
+박서연,q266,False,False,B A+그래프,q266_B,q266_C,False,False,43
+박서연,q266,False,False,전체 그래프 (참고),q266_B,q266_C,False,False,43
+박서연,q267,True,False,A 임베딩만,q267_A,q267_A,True,True,39
+박서연,q267,True,False,B A+그래프,q267_A,q267_B,False,False,39
+박서연,q267,True,False,전체 그래프 (참고),q267_A,q267_B,False,False,39
+박서연,q268,False,False,A 임베딩만,q268_D,q268_A,False,True,50
+박서연,q268,False,False,B A+그래프,q268_D,q268_B,False,False,50
+박서연,q268,False,False,전체 그래프 (참고),q268_D,q268_B,False,False,50
+박서연,q269,False,False,A 임베딩만,q269_C,q269_C,True,True,32
+박서연,q269,False,False,B A+그래프,q269_C,q269_C,True,True,32
+박서연,q269,False,False,전체 그래프 (참고),q269_C,q269_C,True,True,32
+박서연,q270,False,False,A 임베딩만,q270_A,q270_A,True,True,30
+박서연,q270,False,False,B A+그래프,q270_A,q270_A,True,True,30
+박서연,q270,False,False,전체 그래프 (참고),q270_A,q270_A,True,True,30
+박서연,q271,False,False,A 임베딩만,q271_A,q271_C,False,False,29
+박서연,q271,False,False,B A+그래프,q271_A,q271_B,False,True,29
+박서연,q271,False,False,전체 그래프 (참고),q271_A,q271_B,False,False,29
+박서연,q272,False,False,A 임베딩만,q272_C,q272_D,False,False,41
+박서연,q272,False,False,B A+그래프,q272_C,q272_B,False,False,41
+박서연,q272,False,False,전체 그래프 (참고),q272_C,q272_B,False,False,41
+박서연,q273,False,False,A 임베딩만,q273_A,q273_B,False,False,38
+박서연,q273,False,False,B A+그래프,q273_A,q273_A,True,True,38
+박서연,q273,False,False,전체 그래프 (참고),q273_A,q273_A,True,True,38
+박서연,q274,False,False,A 임베딩만,q274_A,q274_D,False,True,35
+박서연,q274,False,False,B A+그래프,q274_A,q274_B,False,False,35
+박서연,q274,False,False,전체 그래프 (참고),q274_A,q274_B,False,False,35
+박서연,q275,True,False,A 임베딩만,q275_B,q275_D,False,False,36
+박서연,q275,True,False,B A+그래프,q275_B,q275_A,False,True,36
+박서연,q275,True,False,전체 그래프 (참고),q275_B,q275_A,False,True,36
+박서연,q276,False,False,A 임베딩만,q276_C,q276_C,True,True,35
+박서연,q276,False,False,B A+그래프,q276_C,q276_B,False,False,35
+박서연,q276,False,False,전체 그래프 (참고),q276_C,q276_B,False,False,35
+박서연,q277,False,False,A 임베딩만,q277_C,q277_D,False,True,34
+박서연,q277,False,False,B A+그래프,q277_C,q277_B,False,False,34
+박서연,q277,False,False,전체 그래프 (참고),q277_C,q277_B,False,False,34
+박서연,q278,True,False,A 임베딩만,q278_C,q278_D,False,False,38
+박서연,q278,True,False,B A+그래프,q278_C,q278_C,True,True,38
+박서연,q278,True,False,전체 그래프 (참고),q278_C,q278_C,True,True,38
+박서연,q279,False,True,A 임베딩만,q279_A,q279_A,True,True,50
+박서연,q279,False,True,B A+그래프,q279_A,q279_A,True,True,50
+박서연,q279,False,True,전체 그래프 (참고),q279_A,q279_A,True,True,50
+박서연,q280,False,False,A 임베딩만,q280_D,q280_D,True,True,50
+박서연,q280,False,False,B A+그래프,q280_D,q280_A,False,False,50
+박서연,q280,False,False,전체 그래프 (참고),q280_D,q280_A,False,False,50
+박서연,q281,False,False,A 임베딩만,q281_B,q281_C,False,True,50
+박서연,q281,False,False,B A+그래프,q281_B,q281_C,False,False,50
+박서연,q281,False,False,전체 그래프 (참고),q281_B,q281_C,False,False,50
+박서연,q282,False,False,A 임베딩만,q282_C,q282_B,False,False,35
+박서연,q282,False,False,B A+그래프,q282_C,q282_D,False,True,35
+박서연,q282,False,False,전체 그래프 (참고),q282_C,q282_D,False,True,35
+박서연,q283,False,False,A 임베딩만,q283_B,q283_D,False,True,31
+박서연,q283,False,False,B A+그래프,q283_B,q283_B,True,True,31
+박서연,q283,False,False,전체 그래프 (참고),q283_B,q283_B,True,True,31
+박서연,q284,False,True,A 임베딩만,q284_C,q284_A,False,False,35
+박서연,q284,False,True,B A+그래프,q284_C,q284_B,False,False,35
+박서연,q284,False,True,전체 그래프 (참고),q284_C,q284_B,False,False,35
+박서연,q285,False,False,A 임베딩만,q285_A,q285_C,False,False,50
+박서연,q285,False,False,B A+그래프,q285_A,q285_A,True,True,50
+박서연,q285,False,False,전체 그래프 (참고),q285_A,q285_A,True,True,50
+박서연,q286,False,False,A 임베딩만,q286_D,q286_C,False,True,50
+박서연,q286,False,False,B A+그래프,q286_D,q286_A,False,True,50
+박서연,q286,False,False,전체 그래프 (참고),q286_D,q286_A,False,True,50
+박서연,q287,False,False,A 임베딩만,q287_B,q287_D,False,False,50
+박서연,q287,False,False,B A+그래프,q287_B,q287_C,False,False,50
+박서연,q287,False,False,전체 그래프 (참고),q287_B,q287_C,False,False,50
+박서연,q288,False,False,A 임베딩만,q288_C,q288_B,False,False,50
+박서연,q288,False,False,B A+그래프,q288_C,q288_D,False,False,50
+박서연,q288,False,False,전체 그래프 (참고),q288_C,q288_D,False,False,50
+박서연,q289,False,False,A 임베딩만,q289_A,q289_D,False,False,50
+박서연,q289,False,False,B A+그래프,q289_A,q289_B,False,False,50
+박서연,q289,False,False,전체 그래프 (참고),q289_A,q289_B,False,False,50
+박서연,q290,False,False,A 임베딩만,q290_C,q290_A,False,False,35
+박서연,q290,False,False,B A+그래프,q290_C,q290_B,False,True,35
+박서연,q290,False,False,전체 그래프 (참고),q290_C,q290_B,False,True,35
+박서연,q291,False,False,A 임베딩만,q291_C,q291_D,False,True,50
+박서연,q291,False,False,B A+그래프,q291_C,q291_C,True,True,50
+박서연,q291,False,False,전체 그래프 (참고),q291_C,q291_C,True,True,50
+박서연,q292,False,False,A 임베딩만,q292_B,q292_C,False,False,50
+박서연,q292,False,False,B A+그래프,q292_B,q292_C,False,False,50
+박서연,q292,False,False,전체 그래프 (참고),q292_B,q292_C,False,False,50
+박서연,q293,True,False,A 임베딩만,q293_A,q293_C,False,False,50
+박서연,q293,True,False,B A+그래프,q293_A,q293_B,False,True,50
+박서연,q293,True,False,전체 그래프 (참고),q293_A,q293_B,False,True,50
+박서연,q294,False,False,A 임베딩만,q294_B,q294_B,True,True,50
+박서연,q294,False,False,B A+그래프,q294_B,q294_A,False,True,50
+박서연,q294,False,False,전체 그래프 (참고),q294_B,q294_A,False,True,50
+박서연,q295,True,False,A 임베딩만,q295_D,q295_D,True,True,50
+박서연,q295,True,False,B A+그래프,q295_D,q295_D,True,True,50
+박서연,q295,True,False,전체 그래프 (참고),q295_D,q295_D,True,True,50
+박서연,q296,False,False,A 임베딩만,q296_C,q296_A,False,False,36
+박서연,q296,False,False,B A+그래프,q296_C,q296_D,False,False,36
+박서연,q296,False,False,전체 그래프 (참고),q296_C,q296_D,False,False,36
+박서연,q297,False,False,A 임베딩만,q297_B,q297_A,False,False,43
+박서연,q297,False,False,B A+그래프,q297_B,q297_C,False,True,43
+박서연,q297,False,False,전체 그래프 (참고),q297_B,q297_C,False,True,43
+박서연,q298,False,False,A 임베딩만,q298_A,q298_A,True,True,50
+박서연,q298,False,False,B A+그래프,q298_A,q298_A,True,True,50
+박서연,q298,False,False,전체 그래프 (참고),q298_A,q298_A,True,True,50
+박서연,q299,False,False,A 임베딩만,q299_A,q299_C,False,False,49
+박서연,q299,False,False,B A+그래프,q299_A,q299_B,False,True,49
+박서연,q299,False,False,전체 그래프 (참고),q299_A,q299_B,False,True,49
+박서연,q300,False,False,A 임베딩만,q300_D,q300_A,False,True,46
+박서연,q300,False,False,B A+그래프,q300_D,q300_B,False,False,46
+박서연,q300,False,False,전체 그래프 (참고),q300_D,q300_B,False,False,46
