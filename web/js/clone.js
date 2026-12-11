@@ -130,9 +130,12 @@ const FREE_SCHEMA = { type: "object", properties: Object.fromEntries(Object.entr
 
 // question: {text, options?}; evidence: [{qid, question, chosen}]; pick: 그래프가 정한 선택(있으면 그대로 쓰게 함)
 // history: 앞선 대화 [{user, clone}] (최근 것만, 맥락용. 근거로 인용하지는 않음)
-export async function cloneAnswer(llm, profileMd, question, evidence, pick = null, history = []) {
+// notes: 새 질문에 사용자가 "아니야, 나라면…"으로 직접 고쳐 준 말 [{question, clone, mine}] (채팅에서만 씀. 블라인드 평가 예측(llmPicks)에는 넣지 않는다)
+export async function cloneAnswer(llm, profileMd, question, evidence, pick = null, history = [], notes = []) {
   const ids = new Set(evidence.map((e) => e.qid)), qlen = llm.compact ? 50 : 80;
   const lines = [profileMd || "(프로필 없음)", "", "## 근거 답", ...evidence.map((e) => `- ${e.qid}: ${e.question.slice(0, qlen)} → 고른 선택: ${e.chosen}`),
+    ...(notes.length ? ["", "## 본인이 직접 고쳐 준 말 (그 사람의 실제 생각. 번호로 인용하지 말고, 비슷한 상황이면 이쪽을 따른다)",
+      ...notes.flatMap((n) => [`- 상황: ${n.question.slice(0, 120)}`, `  클론이 틀린 답: ${n.clone.slice(0, 150)}`, `  본인: ${n.mine.slice(0, 200)}`])] : []),
     ...(history.length ? ["", "## 앞선 대화 (맥락만 참고)", ...history.flatMap((h) => [`사용자: ${h.user.slice(0, 200)}`, `클론: ${h.clone.slice(0, 300)}`])] : []),
     "", "## 질문", question.text, ...(question.options || []).map((t, i) => `${LETTERS[i]}. ${t}`)];
   if (pick) lines.push("", `선택은 이미 정해졌다: ${pick.letter} (확신 ${pick.confidence}). predicted_choice와 confidence는 이 값을 그대로 쓰고, 그 이유를 근거 답으로 설명하라.`);

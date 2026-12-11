@@ -26,7 +26,7 @@ const MASCOT = `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" ar
 // ---------- 상태 ----------
 const blankEval = () => ({ r1: null, e1: {}, fb: null, r2: null, e2: {}, done: false });
 const blank = () => ({ kind: "digital-clone-state", version: 1, name: "", mode: "short", answers: {}, answerLog: {},
-  profile: null, feedback: [], eval: blankEval(), usage: { calls: 0, input: 0, output: 0, byDay: {} }, errors: [], chat: [], created_at: now() });
+  profile: null, feedback: [], notes: [], eval: blankEval(), usage: { calls: 0, input: 0, output: 0, byDay: {} }, errors: [], chat: [], created_at: now() });
 let S = Object.assign(blank(), JSON.parse(localStorage.getItem(SKEY) || "{}"));
 // 답변 생성은 Groq만 쓴다: Gemini 생성 모델 무료 한도(모델당 하루 약 20회)로는 깨우기·대화·평가 한 바퀴를 못 돈다.
 // Gemini 키는 새 질문 검색(임베딩, 한도가 따로 넉넉함)에만 쓰고, 없거나 한도·오류면 글자 비교로 넘어간다.
@@ -216,6 +216,7 @@ function msgHtml(m, i) {
   inner += `<div class="meta">${m.kind === "mc" ? `확신 ${esc(m.confidence)} · 내 답 ${m.nChosen}개를 근거로 봤어` : `가까운 질문 찾기: ${esc(m.how)}`}</div>`;
   inner += whyHtml(m);
   if (m.kind === "mc" && m.pick) inner += fbHtml(m, i);
+  if (m.kind === "free" && a) inner += fbFreeHtml(m, i) + nearHtml(m, i);
   return cloneBubble(inner);
 }
 
@@ -385,7 +386,7 @@ function vSettings() {
   <label class="f">질문 모드</label><select class="field" id="mode"><option value="short" ${S.mode === "short" ? "selected" : ""}>짧은 모드 (${SETS.short.length}문항)</option><option value="full" ${S.mode === "full" ? "selected" : ""}>전체 (${G.qs.length - evalQids().length}문항)</option></select>
   <p class="small muted">300문항 중 ${evalQids().length}문항은 블라인드 평가용이라 클론 키우기에 나오지 않아요. 짧은 모드로 시작해 전체로 바꿔도 답은 이어져요.</p>
   <button class="btn" data-act="saveName">저장</button></div>
-  <div class="card"><h2>📦 데이터</h2><p class="small muted" style="margin-top:0">내보내기 파일에는 이름, 답, 프로필, 피드백, 평가 기록, LLM 사용량, 실패한 작업의 오류 메시지(지금 ${(S.errors || []).length}개)가 들어가요. API 키와 채팅 내용은 안 들어가요.</p>
+  <div class="card"><h2>📦 데이터</h2><p class="small muted" style="margin-top:0">내보내기 파일에는 이름, 답, 프로필, 피드백(새 질문에 적어 준 "나라면…" 포함), 평가 기록, LLM 사용량, 실패한 작업의 오류 메시지(지금 ${(S.errors || []).length}개)가 들어가요. API 키와 채팅 내용은 안 들어가요.</p>
   <div class="row"><button class="btn primary" data-act="export">내보내기 (JSON)</button><label class="btn" style="margin:0">가져오기<input type="file" id="importFile" accept=".json" hidden></label></div>
   <h3>시연용 예시</h3><p class="small muted">가상 인물의 답을 불러와요(평가 문항 답은 빼고). 지금 데이터는 덮어써요.</p>
   <div class="row"><button class="btn small" data-act="sample" data-n="김도윤">김도윤</button><button class="btn small" data-act="sample" data-n="박서연">박서연</button></div>
@@ -429,6 +430,26 @@ async function retrieve(text) {
   return { order, how };
 }
 
+// 새 질문 피드백: 선택지가 없어 그래프에는 못 넣는다. 맞아/아니야 + "나라면…" 한 줄을 notes에 남기고,
+// 이후 채팅 답변 프롬프트에만 넣는다(블라인드 평가 예측에는 안 넣음). 대신 가까운 질문에 바로 답하면 그건 그래프에 들어간다.
+function fbFreeHtml(m, i) {
+  if (m.fbDone) return `<div class="done-note">✓ ${esc(m.fbDone)}</div>`;
+  if (!m.fbOpen) return `<div class="fb"><button class="btn small soft" data-act="fbFreeOk" data-i="${i}">👍 맞아, 나도 그래</button><button class="btn small" data-act="fbOpen" data-i="${i}">아니야, 나라면…</button></div>`;
+  return `<div class="fb"><input type="text" id="fbMine${i}" placeholder="나라면 어떻게 할지 한두 문장으로"><button class="btn small primary" data-act="fbFreeSend" data-i="${i}">알려 주기</button></div>`;
+}
+const nearTodo = (m) => (m.near || []).map(([, q]) => q).filter((q) => !S.answers[q] && (S.eval.done || !isEvalQ(q)));
+function nearHtml(m, i) {
+  const todo = nearTodo(m);
+  if (m.nearQ) {
+    const q = Q(m.nearQ);
+    return `<div class="qcard" style="margin-top:10px"><div class="t">비슷한 질문이야. 너라면 뭘 골라?</div><div><b>${esc(q.q)}</b></div>${q.opts.map((t, k) => `<button class="opt-pill" style="display:block;width:100%;margin-top:6px" data-act="nearAns" data-i="${i}" data-l="${LETTERS[k]}">${LETTERS[k]}. ${esc(t)}</button>`).join("")}</div>`;
+  }
+  if (!todo.length) return m.nearDone ? `<div class="done-note">✓ ${esc(m.nearDone)}</div>` : "";
+  return `${m.nearDone ? `<div class="done-note">✓ ${esc(m.nearDone)}</div>` : ""}<div class="meta">비슷한 질문 ${todo.length}개에 아직 안 답했어. 답해 주면 이런 질문을 더 잘 맞혀.</div>
+    <div class="chips"><button class="chip-btn" data-act="nearOpen" data-i="${i}">✍️ 비슷한 질문 답하기</button></div>`;
+}
+const recentNotes = () => (S.notes || []).filter((n) => n.verdict === "wrong" && n.mine).slice(-5);
+
 const chatHistory = () => {
   const out = [], c = S.chat || [];
   for (let i = 0; i < c.length - 1; i++) if (c[i].role === "user" && c[i + 1].role === "clone" && c[i + 1].answer) out.push({ user: c[i].text, clone: c[i + 1].answer.answer });
@@ -456,7 +477,7 @@ async function ask(text, qidOverride = null) {
       contrib: [...pos, ...neg].map((c) => { const it = item(G, c.node); return { qid: it.qid, l: it.node_id.slice(-1), w: +c.w.toFixed(3) }; }) };
     if (canLlm && p.pick) {
       const L = llm();
-      msg.answer = await cloneAnswer(L, md, { text: Q(m).q, options: Q(m).opts }, evidenceForQuestion(G, m, S.answers, L.compact ? 8 : 10), { letter: p.pick, confidence: p.confidence }, hist);
+      msg.answer = await cloneAnswer(L, md, { text: Q(m).q, options: Q(m).opts }, evidenceForQuestion(G, m, S.answers, L.compact ? 8 : 10), { letter: p.pick, confidence: p.confidence }, hist, recentNotes());
     }
     S.chat.push(msg);
     return;
@@ -465,7 +486,7 @@ async function ask(text, qidOverride = null) {
   const msg = { role: "clone", kind: "free", how, near: order.slice(0, 3).map(([s, q]) => [+s.toFixed(3), q]) };
   if (canLlm) {
     const evidence = order.filter(([, q]) => S.answers[q]).slice(0, 10).map(([, q]) => item(G, nodeOf(G, q, S.answers[q])));
-    msg.answer = await cloneAnswer(llm(), md, { text }, evidence, null, hist);
+    msg.answer = await cloneAnswer(llm(), md, { text }, evidence, null, hist, recentNotes());
   }
   S.chat.push(msg);
   if (!canLlm) note("LLM 키를 넣으면 이 질문에 내 말로 답해 줄게.", [["go", "settings", "🔑 키 넣기"]]);
@@ -503,6 +524,15 @@ function sendFeedback(i, actual, reason) {
     m.fbOpen = false;
     save();
   });
+}
+
+function recordNote(i, verdict, mine) {
+  const m = S.chat[i], user = S.chat[i - 1];
+  (S.notes ||= []).push({ id: `n${String(S.notes.length + 1).padStart(3, "0")}`, question: user?.role === "user" ? user.text : "", clone: m.answer?.answer || "",
+    verdict, mine, near: (m.near || []).map(([, q]) => q), t: now() });
+  m.fbOpen = false;
+  m.fbDone = verdict === "correct" ? "고마워! 맞힌 걸로 기억해 둘게." : "알려 줘서 고마워. 비슷한 상황이 오면 네 말대로 답할게.";
+  save(); render();
 }
 
 const readReasons = () => document.querySelectorAll("[data-reason]").forEach((x) => { S.eval.e1[x.dataset.reason].reason = x.value.trim(); });
@@ -554,6 +584,20 @@ const actions = {
     return busy("클론이 생각하는 중", async () => { await ask(q, q); save(); });
   },
   fbOk(el) { const i = +el.dataset.i; return sendFeedback(i, S.chat[i].pick, ""); },
+  fbFreeOk(el) { recordNote(+el.dataset.i, "correct", ""); },
+  fbFreeSend(el) {
+    const i = +el.dataset.i, mine = ($(`#fbMine${i}`)?.value || "").trim();
+    if (!mine) { ui.err = "나라면 어떻게 할지 한 줄 적어 줘."; render(); return; }
+    recordNote(i, "wrong", mine);
+  },
+  nearOpen(el) { const m = S.chat[+el.dataset.i]; m.nearQ = nearTodo(m)[0] || null; render(); },
+  nearAns(el) {
+    const m = S.chat[+el.dataset.i], q = m.nearQ;
+    S.answers[q] = el.dataset.l; S.answerLog[q] = { t: now(), source: "chat-near" };
+    m.nearQ = null; m.nearDone = `"${optText(q, el.dataset.l)}"로 기억해 둘게. (답 ${nAnswers()}개)`;
+    if (S.profile?.claims) reproject();
+    save(); render();
+  },
   fbOpen(el) { S.chat[+el.dataset.i].fbOpen = true; render(); },
   fbSel(el) { const reason = $(`#fbReason${el.dataset.i}`)?.value || ""; S.chat[+el.dataset.i].fbSel = el.dataset.l; render(); const r = $(`#fbReason${el.dataset.i}`); if (r) r.value = reason; },
   fbSend(el) { const i = +el.dataset.i; return sendFeedback(i, S.chat[i].fbSel, ($(`#fbReason${i}`)?.value || "").trim()); },
