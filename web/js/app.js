@@ -31,7 +31,7 @@ let S = Object.assign(blank(), JSON.parse(localStorage.getItem(SKEY) || "{}"));
 let K = Object.assign({ backend: "gemini", geminiKey: "", groqKey: "", geminiModel: "", groqModel: "" }, JSON.parse(localStorage.getItem(KKEY) || "{}"));
 const save = () => { S.chat = (S.chat || []).slice(-CHAT_KEEP); localStorage.setItem(SKEY, JSON.stringify(S)); };
 const saveKeys = () => localStorage.setItem(KKEY, JSON.stringify(K));
-const ui = { view: "chat", cur: 0, busy: "", err: "", info: "", menu: false, draft: "", pop: "", trainDone: false };
+const ui = { view: "landing", cur: 0, busy: "", err: "", info: "", menu: false, draft: "", pop: "", trainDone: false };
 
 let G, SETS, QEMB = null, bigram;
 const evalQids = () => [...SETS.eval_E1, ...SETS.eval_E2];
@@ -92,7 +92,8 @@ async function updateClaims(fbs, useLlm) {
 
 // ---------- 공통 화면 조각 ----------
 function render() {
-  const view = { chat: vChat, train: vTrain, profile: vProfile, eval: vEval, settings: vSettings }[ui.view];
+  const view = { landing: vLanding, chat: vChat, train: vTrain, profile: vProfile, eval: vEval, settings: vSettings }[ui.view];
+  $("#app").className = ui.view === "landing" ? "is-landing" : "";
   $("#app").innerHTML = view() + (ui.menu ? vMenu() : "")
     + (ui.err ? `<div class="toast"><button data-act="closeToast">✕</button>${esc(ui.err)}</div>` : "")
     + (ui.info ? `<div class="toast info"><button data-act="closeToast">✕</button>${esc(ui.info)}</div>` : "")
@@ -122,6 +123,38 @@ function level() {
   if (n < MIN_TRAIN) return `조금씩 알아 가는 중 · 질문 ${n}개`;
   if (!S.profile?.claims) return `깨울 준비 완료 · 질문 ${n}개`;
   return `너처럼 생각하는 중 · 질문 ${nAnswers()}개 · 피드백 ${S.feedback.length}개`;
+}
+
+// ---------- 랜딩 ----------
+// 사이트에 들어오면 먼저 보이는 소개 화면. 시작하면 채팅으로 간다(새로고침하면 다시 보인다).
+function vLanding() {
+  const back = nAnswers() > 0;
+  const step = (n, t, d) => `<div class="l-step"><div class="l-n">${n}</div><div><b>${t}</b><p>${d}</p></div></div>`;
+  return `<div class="landing">
+  <header class="l-nav"><div class="l-brand"><span class="avatar">${MASCOT}</span>디지털 클론</div>
+    <button class="btn small" data-act="go" data-v="chat">${back ? "이어서 대화하기" : "시작하기"}</button></header>
+  <section class="l-hero">
+    <div class="l-copy">
+      <div class="tag">질문 50개로 만드는 나의 AI 분신</div>
+      <h1>나처럼 생각하는<br><em>디지털 클론</em>과 대화해 보세요</h1>
+      <p>일상 속 선택 질문에 답하면, 클론이 내 답들 사이의 연결을 읽고 처음 보는 질문에도 "나라면 이렇게 할 거야" 하고 답해요. 왜 그렇게 생각했는지 근거도 함께 보여 줘요.</p>
+      <div class="row"><button class="btn primary l-cta" data-act="go" data-v="chat">${back ? `${esc(cloneName())}에게 가기` : "내 클론 만들기"}</button>
+        ${back ? "" : `<button class="btn l-cta" data-act="sample" data-n="김도윤">가상 인물로 둘러보기</button>`}</div>
+    </div>
+    <div class="l-visual">
+      <div class="l-ex">대화 예시</div>
+      <div class="l-mascot">${MASCOT}</div>
+      <div class="l-bubble u">회식 2차 가자고 하면 갈 거야?</div>
+      <div class="l-bubble c">나라면 한 시간만 있다가 먼저 일어날 것 같아. 다음 날 일정을 더 챙기는 편이거든.</div>
+    </div>
+  </section>
+  <section class="l-steps">
+    ${step(1, "질문에 답하기", "일상 속 선택 질문 50개에 네 개 중 하나를 골라요. 5분이면 충분해요.")}
+    ${step(2, "클론 깨우기", "내 답들 사이의 연결로 판단 성향을 정리한 프로필이 만들어져요.")}
+    ${step(3, "대화하고 가르치기", "아무 질문이나 물어보고, 틀리면 \"아니야, 나라면…\"으로 바로잡아 줘요.")}
+  </section>
+  <footer class="l-foot">답과 API 키는 이 브라우저에만 저장되고 서버로 보내지 않아요. 답을 쓰는 데는 각자의 Gemini 또는 Groq 키를 써요.</footer>
+</div>`;
 }
 
 // ---------- 채팅 ----------
@@ -407,7 +440,7 @@ async function ask(text, qidOverride = null) {
   if (!text) return;
   const m = qidOverride || (/^q\d{3}$/i.test(text) ? text.toLowerCase() : null);
   const hist = chatHistory();
-  S.chat.push({ role: "user", text: m && qidOverride ? `${qTitle(m)}: ${Q(m).q}` : text });
+  S.chat.push({ role: "user", text: m && qidOverride ? Q(m).q : text });
   ui.draft = "";
   if (nAnswers() < MIN_CHAT) { note(`아직 너에 대해 아는 게 너무 적어. 질문 ${MIN_CHAT}개만 먼저 답해 줘!`, [["go", "train", "🌱 질문 답하러 가기"]]); return; }
   const md = profileMd(), canLlm = hasKey();
@@ -541,7 +574,9 @@ const actions = {
   async sample(el) {
     if (nAnswers() && !confirm("지금 데이터를 덮어써요. 계속할까요?")) return;
     const o = await (await fetch(`data/sample_${el.dataset.n}.json`)).json();
-    ui.info = importObj(o, "시연용 가상 인물: "); render();
+    ui.info = importObj(o, "시연용 가상 인물: ");
+    if (ui.view === "landing") ui.view = "chat";
+    render();
   },
   resetAll() { if (confirm("답·프로필·피드백·평가·대화를 모두 지울까요?")) { S = blank(); save(); render(); } },
 };
