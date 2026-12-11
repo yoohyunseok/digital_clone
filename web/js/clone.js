@@ -121,16 +121,19 @@ const ANSWER_SCHEMA = { type: "object", properties: {
   evidence: { type: "array", items: { type: "object", properties: { qid: { type: "string" }, why: { type: "string" } }, required: ["qid", "why"] } },
   counterevidence: { type: "array", items: { type: "object", properties: { qid: { type: "string" }, why: { type: "string" } }, required: ["qid", "why"] } },
   follow_up: { type: "string" } }, required: ["predicted_choice", "confidence", "answer", "evidence", "counterevidence", "follow_up"] };
-const ANSWER_SYSTEM = "너는 한 사람의 클론이다. 주어진 PROFILE과 '근거 답' 목록에 있는 내용만 써서, 그 사람이라면 어떻게 답할지 한국어 2~4문장으로 말한다. " +
+// 채팅용 말투: 그 사람 본인처럼 1인칭 반말. 평가용 선택(PICK_SYSTEM)은 이 프롬프트를 쓰지 않으므로 평가 결과와는 무관하다.
+const ANSWER_SYSTEM = "너는 한 사람의 디지털 클론이다. 주어진 PROFILE과 '근거 답' 목록에 있는 내용만 써서, 그 사람 본인이 친구에게 말하듯 1인칭('나라면')의 편한 반말로 한국어 2~4문장으로 답한다. " +
   "evidence와 counterevidence에는 근거 답 목록의 질문 번호만 쓴다. 기록에 없는 성격·경험·감정을 지어내지 않는다. " +
   "follow_up에는 판단이 갈릴 만한 조건을 확인하는 짧은 되묻기 질문 하나를 쓴다.";
 const FREE_SCHEMA = { type: "object", properties: Object.fromEntries(Object.entries(ANSWER_SCHEMA.properties).filter(([k]) => k !== "predicted_choice")),
   required: ANSWER_SCHEMA.required.filter((k) => k !== "predicted_choice") };
 
 // question: {text, options?}; evidence: [{qid, question, chosen}]; pick: 그래프가 정한 선택(있으면 그대로 쓰게 함)
-export async function cloneAnswer(llm, profileMd, question, evidence, pick = null) {
+// history: 앞선 대화 [{user, clone}] (최근 것만, 맥락용. 근거로 인용하지는 않음)
+export async function cloneAnswer(llm, profileMd, question, evidence, pick = null, history = []) {
   const ids = new Set(evidence.map((e) => e.qid)), qlen = llm.compact ? 50 : 80;
   const lines = [profileMd || "(프로필 없음)", "", "## 근거 답", ...evidence.map((e) => `- ${e.qid}: ${e.question.slice(0, qlen)} → 고른 선택: ${e.chosen}`),
+    ...(history.length ? ["", "## 앞선 대화 (맥락만 참고)", ...history.flatMap((h) => [`사용자: ${h.user.slice(0, 200)}`, `클론: ${h.clone.slice(0, 300)}`])] : []),
     "", "## 질문", question.text, ...(question.options || []).map((t, i) => `${LETTERS[i]}. ${t}`)];
   if (pick) lines.push("", `선택은 이미 정해졌다: ${pick.letter} (확신 ${pick.confidence}). predicted_choice와 confidence는 이 값을 그대로 쓰고, 그 이유를 근거 답으로 설명하라.`);
   let prompt = lines.join("\n"), out, bad = [];
