@@ -212,6 +212,13 @@ export function makeBigramIndex(qs) {
   return (text) => { const q = vec(grams(text)); return dv.map((d) => { let s = 0; q.forEach((x, b) => { s += x * (d.get(b) || 0); }); return s; }); };
 }
 
+// 두 글 사이의 글자 2-gram 코사인 유사도 (임베딩이 없을 때 고쳐 준 말 고르기에 씀)
+export function textSim(a, b) {
+  const x = grams(a), y = grams(b); let d = 0, nx = 0, ny = 0;
+  x.forEach((c, g) => { nx += c * c; d += c * (y.get(g) || 0); }); y.forEach((c) => { ny += c * c; });
+  return d / (Math.sqrt(nx * ny) || 1);
+}
+
 export function embSims(qEmb, qv) {
   const n = qEmb.vectors.length / qEmb.dim, out = new Array(n).fill(0);
   for (let i = 0; i < n; i++) { let s = 0; for (let k = 0; k < qEmb.dim; k++) s += qEmb.vectors[i * qEmb.dim + k] * qv[k]; out[i] = s; }

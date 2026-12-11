@@ -2,7 +2,7 @@
 // 화면: chat(홈) / train(클론 키우기: 문항 응답) / profile / eval(블라인드 평가) / settings(키·데이터)
 import { LETTERS, isLetter, makeGraph, predict, buildProfile, contributions, chosenNodes, evidenceForQuestion, item, nodeOf } from "./graph.js";
 import { LLM, DEFAULTS, embedQuery } from "./llm.js";
-import { writeProfile, renderProfileMd, llmPicks, cloneAnswer, applyFeedback, makeBigramIndex, embSims, KINDS } from "./clone.js";
+import { writeProfile, renderProfileMd, llmPicks, cloneAnswer, applyFeedback, makeBigramIndex, embSims, textSim, KINDS } from "./clone.js";
 
 const APP_VERSION = "web-2";
 const SKEY = "dc_state_v1", KKEY = "dc_keys_v1";
@@ -397,6 +397,7 @@ function vSettings() {
 // ---------- 동작 ----------
 function exportJson() {
   const { chat, ...rest } = S; // 채팅 내용은 내보내지 않는다 (평가 분석에 필요 없음, 개인 대화)
+  rest.notes = (rest.notes || []).map(({ vec, ...n }) => n); // 임베딩 벡터는 내보내지 않는다
   const out = { ...rest, kind: "digital-clone-export", app_version: APP_VERSION, exported_at: now(),
     sets: { seed: SETS.seed, eval_E1: SETS.eval_E1, eval_E2: SETS.eval_E2 }, graph_opp_t: G.oppT };
   const url = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" }));
@@ -420,14 +421,14 @@ function importObj(o, msgPrefix = "") {
 
 async function retrieve(text) {
   // 새 질문은 Gemini 임베딩으로 뜻이 가장 가까운 기존 문항을 찾는다. 키가 없거나 한도·오류면 글자 2-gram으로 찾는다.
-  let sims = null, how = "글자 비교";
+  let sims = null, how = "글자 비교", qv = null;
   if (QEMB && K.geminiKey) {
-    try { sims = embSims(QEMB, await embedQuery(K.geminiKey, `질문: ${text}`, QEMB)); how = "의미 검색"; }
+    try { qv = await embedQuery(K.geminiKey, `질문: ${text}`, QEMB); sims = embSims(QEMB, qv); how = "의미 검색"; }
     catch (e) { console.warn("Gemini 임베딩 실패, 글자 비교로 찾음", e); how = /429|quota|RESOURCE_EXHAUSTED/i.test(String(e.message || e)) ? "글자 비교 (Gemini 한도)" : "글자 비교 (Gemini 오류)"; }
   }
   if (!sims) sims = bigram(text);
   const order = sims.map((s, i) => [s, G.qs[i].qid]).filter(([, q]) => S.eval.done || !isEvalQ(q)).sort((a, b) => b[0] - a[0]);
-  return { order, how };
+  return { order, how, qv };
 }
 
 // 새 질문 피드백: 선택지가 없어 그래프에는 못 넣는다. 맞아/아니야 + "나라면…" 한 줄을 notes에 남기고,
@@ -448,7 +449,22 @@ function nearHtml(m, i) {
   return `${m.nearDone ? `<div class="done-note">✓ ${esc(m.nearDone)}</div>` : ""}<div class="meta">비슷한 질문 ${todo.length}개에 아직 안 답했어. 답해 주면 이런 질문을 더 잘 맞혀.</div>
     <div class="chips"><button class="chip-btn" data-act="nearOpen" data-i="${i}">✍️ 비슷한 질문 답하기</button></div>`;
 }
-const recentNotes = () => (S.notes || []).filter((n) => n.verdict === "wrong" && n.mine).slice(-5);
+// 고쳐 준 말은 모두 저장하고, 지금 질문과 비슷한 순으로 NOTES_K개만 프롬프트에 넣는다 (그래프에는 아무것도 더하지 않음).
+// 둘 다 임베딩이 있으면 코사인(같은 Gemini 임베딩 공간), 아니면 글자 2-gram 유사도. 오래된 말도 비슷하면 뽑힌다.
+const NOTES_K = 3;
+const b64ToVec = (b) => { const s = atob(b), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return new Float32Array(u.buffer); };
+const vecToB64 = (v) => { const u = new Uint8Array(new Float32Array(v).buffer); let s = ""; for (const x of u) s += String.fromCharCode(x); return btoa(s); };
+const qVecOf = (qid) => QEMB ? QEMB.vectors.subarray(G.qIndex[qid] * QEMB.dim, (G.qIndex[qid] + 1) * QEMB.dim) : null;
+const msgVec = new WeakMap(); // 채팅 메시지 → 그 질문의 임베딩 (메모리에만. 새로고침 후 남긴 피드백은 글자 비교로 고름)
+function relevantNotes(text, qv) {
+  const ns = (S.notes || []).filter((n) => n.verdict === "wrong" && n.mine);
+  if (ns.length <= NOTES_K) return ns;
+  const score = (n) => {
+    if (qv && n.vec) { const v = b64ToVec(n.vec); let d = 0; for (let k = 0; k < v.length; k++) d += v[k] * qv[k]; return d; }
+    return textSim(text, `${n.question} ${n.mine}`);
+  };
+  return ns.map((n) => [score(n), n]).sort((a, b) => b[0] - a[0]).slice(0, NOTES_K).map(([, n]) => n);
+}
 
 const chatHistory = () => {
   const out = [], c = S.chat || [];
@@ -477,16 +493,17 @@ async function ask(text, qidOverride = null) {
       contrib: [...pos, ...neg].map((c) => { const it = item(G, c.node); return { qid: it.qid, l: it.node_id.slice(-1), w: +c.w.toFixed(3) }; }) };
     if (canLlm && p.pick) {
       const L = llm();
-      msg.answer = await cloneAnswer(L, md, { text: Q(m).q, options: Q(m).opts }, evidenceForQuestion(G, m, S.answers, L.compact ? 8 : 10), { letter: p.pick, confidence: p.confidence }, hist, recentNotes());
+      msg.answer = await cloneAnswer(L, md, { text: Q(m).q, options: Q(m).opts }, evidenceForQuestion(G, m, S.answers, L.compact ? 8 : 10), { letter: p.pick, confidence: p.confidence }, hist, relevantNotes(Q(m).q, qVecOf(m)));
     }
     S.chat.push(msg);
     return;
   }
-  const { order, how } = await retrieve(text);
+  const { order, how, qv } = await retrieve(text);
   const msg = { role: "clone", kind: "free", how, near: order.slice(0, 3).map(([s, q]) => [+s.toFixed(3), q]) };
+  if (qv) msgVec.set(msg, qv);
   if (canLlm) {
     const evidence = order.filter(([, q]) => S.answers[q]).slice(0, 10).map(([, q]) => item(G, nodeOf(G, q, S.answers[q])));
-    msg.answer = await cloneAnswer(llm(), md, { text }, evidence, null, hist, recentNotes());
+    msg.answer = await cloneAnswer(llm(), md, { text }, evidence, null, hist, relevantNotes(text, qv));
   }
   S.chat.push(msg);
   if (!canLlm) note("LLM 키를 넣으면 이 질문에 내 말로 답해 줄게.", [["go", "settings", "🔑 키 넣기"]]);
@@ -529,7 +546,7 @@ function sendFeedback(i, actual, reason) {
 function recordNote(i, verdict, mine) {
   const m = S.chat[i], user = S.chat[i - 1];
   (S.notes ||= []).push({ id: `n${String(S.notes.length + 1).padStart(3, "0")}`, question: user?.role === "user" ? user.text : "", clone: m.answer?.answer || "",
-    verdict, mine, near: (m.near || []).map(([, q]) => q), t: now() });
+    verdict, mine, near: (m.near || []).map(([, q]) => q), t: now(), ...(msgVec.has(m) ? { vec: vecToB64(msgVec.get(m)) } : {}) });
   m.fbOpen = false;
   m.fbDone = verdict === "correct" ? "고마워! 맞힌 걸로 기억해 둘게." : "알려 줘서 고마워. 비슷한 상황이 오면 네 말대로 답할게.";
   save(); render();
