@@ -28,7 +28,9 @@ const blankEval = () => ({ r1: null, e1: {}, fb: null, r2: null, e2: {}, done: f
 const blank = () => ({ kind: "digital-clone-state", version: 1, name: "", mode: "short", answers: {}, answerLog: {},
   profile: null, feedback: [], eval: blankEval(), usage: { calls: 0, input: 0, output: 0, byDay: {} }, errors: [], chat: [], created_at: now() });
 let S = Object.assign(blank(), JSON.parse(localStorage.getItem(SKEY) || "{}"));
-let K = Object.assign({ backend: "gemini", geminiKey: "", groqKey: "", geminiModel: "", groqModel: "" }, JSON.parse(localStorage.getItem(KKEY) || "{}"));
+// 답변 생성은 Groq만 쓴다: Gemini 생성 모델 무료 한도(모델당 하루 약 20회)로는 깨우기·대화·평가 한 바퀴를 못 돈다.
+// Gemini 키는 새 질문 검색(임베딩, 한도가 따로 넉넉함)에만 쓰고, 없거나 한도·오류면 글자 비교로 넘어간다.
+let K = Object.assign({ groqKey: "", groqModel: "", geminiKey: "" }, JSON.parse(localStorage.getItem(KKEY) || "{}"), { backend: "groq" });
 const save = () => { S.chat = (S.chat || []).slice(-CHAT_KEEP); localStorage.setItem(SKEY, JSON.stringify(S)); };
 const saveKeys = () => localStorage.setItem(KKEY, JSON.stringify(K));
 const ui = { view: "landing", cur: 0, busy: "", err: "", info: "", menu: false, draft: "", pop: "", trainDone: false };
@@ -41,7 +43,7 @@ const optText = (qid, l) => Q(qid).opts[LETTERS.indexOf(l)];
 const trainQids = () => (S.mode === "short" ? SETS.short : G.qs.map((q) => q.qid).filter((q) => !isEvalQ(q)));
 const nAnswers = () => Object.keys(S.answers).length;
 const nTrainDone = () => trainQids().filter((q) => S.answers[q]).length;
-const hasKey = () => !!(K.backend === "groq" ? K.groqKey : K.geminiKey);
+const hasKey = () => !!K.groqKey;
 const cloneName = () => (S.name ? `${S.name}의 클론` : "나의 클론");
 const qTitle = (qid) => Q(qid).title || Q(qid).q.slice(0, 30);
 const qchip = (qid) => /^q\d{3}$/.test(qid)
@@ -153,7 +155,7 @@ function vLanding() {
     ${step(2, "클론 깨우기", "내 답들 사이의 연결로 판단 성향을 정리한 프로필이 만들어져요.")}
     ${step(3, "대화하고 가르치기", "아무 질문이나 물어보고, 틀리면 \"아니야, 나라면…\"으로 바로잡아 줘요.")}
   </section>
-  <footer class="l-foot">답과 API 키는 이 브라우저에만 저장되고 서버로 보내지 않아요. 답을 쓰는 데는 각자의 Gemini 또는 Groq 키를 써요.</footer>
+  <footer class="l-foot">답과 API 키는 이 브라우저에만 저장되고 서버로 보내지 않아요. 답을 쓰는 데는 각자의 무료 Groq 키(답변)와 Gemini 키(새 질문 검색)를 써요.</footer>
 </div>`;
 }
 
@@ -211,7 +213,7 @@ function msgHtml(m, i) {
     inner += `<p>${a ? esc(a.answer) : "이 질문과 비슷한 질문에서 너는 이렇게 골랐어. 키를 넣고 나를 깨우면 이걸로 직접 답해 줄게."}</p>`;
   }
   if (a?.follow_up) inner += `<div class="follow">🤔 ${esc(a.follow_up)}</div>`;
-  inner += `<div class="meta">${m.kind === "mc" ? `확신 ${esc(m.confidence)} · 내 답 ${m.nChosen}개를 근거로 봤어` : `${esc(m.how)}로 가까운 질문을 찾았어`}</div>`;
+  inner += `<div class="meta">${m.kind === "mc" ? `확신 ${esc(m.confidence)} · 내 답 ${m.nChosen}개를 근거로 봤어` : `가까운 질문 찾기: ${esc(m.how)}`}</div>`;
   inner += whyHtml(m);
   if (m.kind === "mc" && m.pick) inner += fbHtml(m, i);
   return cloneBubble(inner);
@@ -331,11 +333,11 @@ function vEval() {
     ${step(7, E.done, `E2 ${SETS.eval_E2.length}문항 답하기 → 결과`)}</div>`;
   const btn = (act, label) => `<button class="btn primary block" data-act="${act}" ${ui.busy ? "disabled" : ""}>${ui.busy ? esc(ui.busy) + "…" : label}</button>`;
   if (!ready) return h + `<p class="muted small" style="text-align:center">1·2단계를 먼저 끝내 주세요.</p></div>`;
-  if (!E.r1) return h + btn("lockR1", `1차 예측 잠그기 (LLM 약 ${K.backend === "groq" ? 10 : 4}회)`) + `</div>`;
+  if (!E.r1) return h + btn("lockR1", `1차 예측 잠그기 (LLM 약 10회)`) + `</div>`;
   const e1Left = SETS.eval_E1.filter((q) => !E.e1[q]);
   if (e1Left.length) return h + evalQuestion(e1Left[0], "e1", SETS.eval_E1.length - e1Left.length, SETS.eval_E1.length) + `</div>`;
   if (!E.fb) return h + evalReview(SETS.eval_E1) + btn("applyEvalFb", "E1 피드백 반영 (LLM 1회)") + `</div>`;
-  if (!E.r2) return h + btn("lockR2", `2차 예측 잠그기 (LLM 약 ${K.backend === "groq" ? 5 : 2}회)`) + `</div>`;
+  if (!E.r2) return h + btn("lockR2", `2차 예측 잠그기 (LLM 약 5회)`) + `</div>`;
   const e2Left = SETS.eval_E2.filter((q) => !E.e2[q]);
   if (e2Left.length) return h + evalQuestion(e2Left[0], "e2", SETS.eval_E2.length - e2Left.length, SETS.eval_E2.length) + `</div>`;
   const rows = evalQids().map((q) => {
@@ -371,12 +373,10 @@ function vSettings() {
   const d = S.usage.byDay[today()] || {};
   return topBar("설정·데이터") + `<div class="page">
   <div class="card"><h2>🔑 LLM 키</h2>
-  <p class="small muted" style="margin-top:0">키 하나면 돼요. Gemini가 기본(답변 + 새 질문 검색)이고 Groq는 선택이에요. 키는 이 브라우저에만 저장되고 내보내기 파일에도 안 들어가요. 무료 한도: Gemini 모델당 하루 약 20회, Groq 분당 약 8,000토큰(바뀔 수 있음).</p>
-  <label class="f">사용할 LLM</label><select class="field" id="backend"><option value="gemini" ${K.backend === "gemini" ? "selected" : ""}>Gemini (기본)</option><option value="groq" ${K.backend === "groq" ? "selected" : ""}>Groq</option></select>
-  <label class="f">Gemini API 키 <a class="small" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">발급</a></label><input class="field" type="password" id="geminiKey" value="${esc(K.geminiKey)}" autocomplete="off">
-  <label class="f">Groq API 키 (선택) <a class="small" href="https://console.groq.com/keys" target="_blank" rel="noopener">발급</a></label><input class="field" type="password" id="groqKey" value="${esc(K.groqKey)}" autocomplete="off">
+  <p class="small muted" style="margin-top:0">둘 다 무료예요. 키는 이 브라우저에만 저장되고 내보내기 파일에도 안 들어가요.<br>· Groq: 클론의 답변, 프로필, 평가를 모두 맡아요(필수). 무료 한도는 분당 약 8,000토큰이라 몰아서 쓰면 잠깐 기다렸다 이어서 해요.<br>· Gemini: 300문항에 없는 새 질문을 했을 때 뜻이 비슷한 문항을 찾는 데만 써요(질문 1번에 1회). 키가 없거나 한도에 걸리면 글자 비교로 찾아요.</p>
+  <label class="f">Groq API 키 (필수) <a class="small" href="https://console.groq.com/keys" target="_blank" rel="noopener">발급</a></label><input class="field" type="password" id="groqKey" value="${esc(K.groqKey)}" autocomplete="off">
+  <label class="f">Gemini API 키 (새 질문 검색용) <a class="small" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">발급</a></label><input class="field" type="password" id="geminiKey" value="${esc(K.geminiKey)}" autocomplete="off">
   <details style="margin-top:10px"><summary class="small muted">모델 바꾸기</summary>
-    <label class="f">Gemini 모델</label><input class="field" type="text" id="geminiModel" placeholder="${DEFAULTS.geminiModel}" value="${esc(K.geminiModel)}">
     <label class="f">Groq 모델</label><input class="field" type="text" id="groqModel" placeholder="${DEFAULTS.groqModel}" value="${esc(K.groqModel)}"></details>
   <div class="row" style="margin-top:14px"><button class="btn primary" data-act="saveKeys">저장</button><button class="btn" data-act="testKey">연결 확인</button><button class="btn" data-act="clearKeys">키 지우기</button></div>
   <p class="small muted">오늘 LLM 호출: ${Object.entries(d).map(([m, n]) => `${esc(m)} ${n}회`).join(", ") || "0회"}</p></div>
@@ -390,7 +390,7 @@ function vSettings() {
   <h3>시연용 예시</h3><p class="small muted">가상 인물의 답을 불러와요(평가 문항 답은 빼고). 지금 데이터는 덮어써요.</p>
   <div class="row"><button class="btn small" data-act="sample" data-n="김도윤">김도윤</button><button class="btn small" data-act="sample" data-n="박서연">박서연</button></div>
   <h3>초기화</h3><p class="small muted">답 ${nAnswers()}개, 피드백 ${S.feedback.length}개를 모두 지워요. 먼저 내보내기를 권해요.</p><button class="btn small" data-act="resetAll">모두 지우기</button></div>
-  <p class="small muted" style="text-align:center">서버 없이 이 브라우저에만 저장돼요. LLM 요청은 브라우저에서 Gemini/Groq로 바로 가요.</p></div>`;
+  <p class="small muted" style="text-align:center">서버 없이 이 브라우저에만 저장돼요. LLM 요청은 브라우저에서 Groq(답변)와 Gemini(검색)로 바로 가요.</p></div>`;
 }
 
 // ---------- 동작 ----------
@@ -418,11 +418,13 @@ function importObj(o, msgPrefix = "") {
 }
 
 async function retrieve(text) {
-  let sims, how;
+  // 새 질문은 Gemini 임베딩으로 뜻이 가장 가까운 기존 문항을 찾는다. 키가 없거나 한도·오류면 글자 2-gram으로 찾는다.
+  let sims = null, how = "글자 비교";
   if (QEMB && K.geminiKey) {
-    try { sims = embSims(QEMB, await embedQuery(K.geminiKey, `질문: ${text}`, QEMB)); how = "의미 검색"; } catch (e) { console.warn(e); }
+    try { sims = embSims(QEMB, await embedQuery(K.geminiKey, `질문: ${text}`, QEMB)); how = "의미 검색"; }
+    catch (e) { console.warn("Gemini 임베딩 실패, 글자 비교로 찾음", e); how = /429|quota|RESOURCE_EXHAUSTED/i.test(String(e.message || e)) ? "글자 비교 (Gemini 한도)" : "글자 비교 (Gemini 오류)"; }
   }
-  if (!sims) { sims = bigram(text); how = "글자 비교"; }
+  if (!sims) sims = bigram(text);
   const order = sims.map((s, i) => [s, G.qs[i].qid]).filter(([, q]) => S.eval.done || !isEvalQ(q)).sort((a, b) => b[0] - a[0]);
   return { order, how };
 }
@@ -514,8 +516,8 @@ const actions = {
     const q = el.dataset.q, a = S.answers[q];
     ui.pop = `<b>${esc(qTitle(q))}</b><br>${esc(Q(q).q)}<br>→ 내 답: ${a ? esc(optText(q, a)) : "아직 안 답함"}`; render();
   },
-  saveKeys() { for (const k of ["geminiKey", "groqKey", "geminiModel", "groqModel"]) K[k] = $(`#${k}`).value.trim(); K.backend = $("#backend").value; saveKeys(); ui.info = "저장했어요."; render(); },
-  clearKeys() { K = { backend: "gemini", geminiKey: "", groqKey: "", geminiModel: "", groqModel: "" }; saveKeys(); render(); },
+  saveKeys() { for (const k of ["groqKey", "groqModel", "geminiKey"]) K[k] = $(`#${k}`).value.trim(); K.backend = "groq"; saveKeys(); ui.info = "저장했어요."; render(); },
+  clearKeys() { K = { backend: "groq", groqKey: "", groqModel: "", geminiKey: "" }; saveKeys(); render(); },
   testKey() { actions.saveKeys(); ui.info = ""; return busy("연결 확인 중", async () => { await llm().json("숫자 1을 ok 칸에 넣어 JSON으로 답하라.", { type: "object", properties: { ok: { type: "integer" } }, required: ["ok"] }, null, 50); ui.info = "연결됐어요!"; }); },
   saveName() { S.name = $("#name").value.trim(); S.mode = $("#mode").value; ui.cur = 0; save(); ui.info = "저장했어요."; render(); },
   answer(el) {

@@ -186,7 +186,7 @@ python feedback.py --user 김도윤 --predict q124     # 피드백을 반영한 
 ## 웹 데모 (정적, 각자 API 키)
 
 `web/`은 빌드 없는 정적 사이트다(HTML + JS 모듈). 서버와 DB가 없고, 답·프로필·피드백·평가 기록은 브라우저 localStorage에만 저장된다. JSON으로 내보내고 가져올 수 있다.
-사용자는 LLM 키 하나만 넣는다(Gemini 기본, Groq 선택). 키도 브라우저에만 저장되고 내보내기 파일에 들어가지 않는다. 요청은 브라우저에서 Gemini/Groq로 바로 간다(두 API 모두 CORS 허용 확인). Jev 키는 필요 없다.
+사용자는 무료 키 두 개를 넣는다. Groq 키(필수)로 답변·프로필·평가를 모두 하고, Gemini 키는 새 질문 검색(임베딩)에만 쓴다. Gemini 생성 모델은 무료 한도가 모델당 하루 약 20회라 한 사이클을 못 돌아서 2026-12-11에 답변 생성에서 뺐다. 임베딩 모델은 한도가 따로다(보고된 무료 한도 분당 약 100회, 하루 약 1,000회; 공식 표에는 숫자가 없음). 키는 브라우저에만 저장되고 내보내기 파일에 들어가지 않는다. 요청은 브라우저에서 바로 간다(두 API 모두 CORS 허용 확인). Jev 키는 필요 없다.
 
 ```
 cd web && python -m http.server 8000      # 로컬 실행 → http://localhost:8000
@@ -202,7 +202,7 @@ cd web && python -m http.server 8000      # 로컬 실행 → http://localhost:8
 
 **파이썬과 같은지 확인:** 그래프 점수는 `clone_demo.py`와 같은 공식이다. JS로 두 페르소나 leave-one-out을 돌리면 0.447 / 0.377로 파이썬과 같다. 성향 군집은 JS로 직접 짠 결정적 Louvain이라 networkx(seed 42)와 군집 크기가 조금 다르다(김도윤 10개 대 11개).
 
-**새 질문 검색:** bge-m3(2GB)는 브라우저에서 돌리기 어렵다. 그래서 300문항을 Gemini 임베딩(`gemini-embedding-001`, 768차원)으로 미리 계산해 두고(`export_web_embeddings.py`), 사용자의 Gemini 키로 새 질문만 같은 모델로 임베딩해 비교한다. Groq 키만 있으면 글자 2-gram TF-IDF로 찾는다. 그래프 점수와 평가에는 임베딩을 쓰지 않는다.
+**새 질문 검색:** bge-m3(2GB)는 브라우저에서 돌리기 어렵다. 그래서 300문항을 Gemini 임베딩(`gemini-embedding-001`, 768차원)으로 미리 계산해 두고(`export_web_embeddings.py`), 사용자의 Gemini 키로 새 질문만 같은 모델로 임베딩해 비교한다(자유 질문 1번에 1회). 키가 없거나 한도·오류가 나면 글자 2-gram TF-IDF로 찾고, 답 아래에 어느 방법으로 찾았는지 표시한다. 그래프 점수와 평가에는 임베딩을 쓰지 않는다.
 
 **LLM 근거 선택이 파이썬과 다른 점:** 파이썬 `eval_profile.py`의 B는 bge-m3 검색 20개 + 1홉으로 후보를 만든 뒤 |support − opposite_a1| 상위를 근거로 줬다. 웹은 검색 없이 전체 그래프에서 |support − opposite_a1| 상위 10개(Groq는 8개)를 준다.
 
@@ -216,7 +216,7 @@ cd web && python -m http.server 8000      # 로컬 실행 → http://localhost:8
 4. **피드백 반영:** E1 답과 이유를 피드백으로 넣는다(답 추가 + 주장 갱신 + 문장 수정 1회).
 5. **2차 예측 잠그기:** E2를 다시 예측한다. 6. 사용자가 E2에 답한다 → 결과 표, JSON 내보내기.
 
-비교: 그래프만 vs 프로필+LLM(1차, 40문항), 피드백 전 vs 후(E2, 20문항). LLM 호출은 한 번에 Gemini 약 8회, Groq 약 17회다(Gemini 무료는 모델당 하루 약 20회).
+비교: 그래프만 vs 프로필+LLM(1차, 40문항), 피드백 전 vs 후(E2, 20문항). LLM 호출은 한 번에 Groq 약 17회다.
 내보낸 JSON은 `data/web_eval/raw/`에 두고(개인 답이라 커밋하지 않음) `python scripts/analyze_web_eval.py`로 합친다 → `data/web_eval/report.md`.
 
 **흐름 점검 (가상 페르소나):** `node web/test/sim_eval.mjs 김도윤 groq`는 같은 JS 모듈로 평가 흐름을 끝까지 돌린다(페르소나 답이 사용자 답 역할). 결과: [data/web_eval/sim/](data/web_eval/sim/)
