@@ -88,7 +88,7 @@ data/interim/         노드·임베딩·후보쌍·Jev 원본 응답·LLM 캐�
 data/processed/       엣지, 투영, 데모·프로필·피드백 결과
 data/labels/          정답 라벨 시트와 Jev 비교 리포트
 data/web_eval/        웹 블라인드 평가 리포트 (참여자 원본은 커밋하지 않음)
-docs/                 실험 상세(results.md), 라벨링 가이드
+docs/                 실험 상세(results.md), 개발노트(개발노트.md), 라벨링 가이드
 ```
 
 ## 데이터 사용 규칙
