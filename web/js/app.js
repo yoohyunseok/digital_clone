@@ -14,7 +14,7 @@ const today = () => new Date().toISOString().slice(0, 10);
 // ---------- 상태 ----------
 const blankEval = () => ({ r1: null, e1: {}, fb: null, r2: null, e2: {}, done: false });
 const blank = () => ({ kind: "digital-clone-state", version: 1, name: "", mode: "short", answers: {}, answerLog: {},
-  profile: null, feedback: [], eval: blankEval(), usage: { calls: 0, input: 0, output: 0, byDay: {} }, created_at: now() });
+  profile: null, feedback: [], eval: blankEval(), usage: { calls: 0, input: 0, output: 0, byDay: {} }, errors: [], created_at: now() });
 let S = Object.assign(blank(), JSON.parse(localStorage.getItem(SKEY) || "{}"));
 let K = Object.assign({ backend: "gemini", geminiKey: "", groqKey: "", geminiModel: "", groqModel: "" }, JSON.parse(localStorage.getItem(KKEY) || "{}"));
 const save = () => localStorage.setItem(SKEY, JSON.stringify(S));
@@ -48,7 +48,12 @@ function showUsage() {
 
 async function busy(label, fn) {
   ui.busy = label; render();
-  try { await fn(); ui.err = ""; } catch (e) { console.error(e); ui.err = String(e.message || e); }
+  try { await fn(); ui.err = ""; } catch (e) {
+    console.error(e); ui.err = String(e.message || e);
+    // 실패도 기록해 내보내기에 남긴다 (어느 단계에서 멈췄는지 나중에 알 수 있게). 키는 오류 문구에 들어가지 않는다.
+    (S.errors ||= []).push({ t: now(), tab: ui.tab, action: label, backend: K.backend, message: ui.err.slice(0, 500) });
+    S.errors = S.errors.slice(-50); save();
+  }
   ui.busy = ""; render();
 }
 
@@ -228,7 +233,7 @@ function evalReview(qids) {
 
 function vData() {
   const n = Object.keys(S.answers).length;
-  return `<h2>데이터</h2><div class="card"><p class="small muted">내보내기 파일에는 이름, 답, 프로필, 피드백, 평가 기록, LLM 사용량이 들어가고 API 키는 들어가지 않습니다.</p>
+  return `<h2>데이터</h2><div class="card"><p class="small muted">내보내기 파일에는 이름, 답, 프로필, 피드백, 평가 기록, LLM 사용량, 실패한 작업의 오류 메시지(지금 ${(S.errors || []).length}개)가 들어가고 API 키는 들어가지 않습니다.</p>
   <div class="row"><button class="btn primary" data-act="export">내보내기 (JSON)</button><label class="btn" style="margin:0;font-weight:400">가져오기<input type="file" id="importFile" accept=".json" hidden></label></div></div>
   <div class="card"><h3>시연용 예시</h3><p class="small muted">가상 페르소나의 답을 불러옵니다(평가 문항 ${evalQids().length}개 답은 학습에서 빼고 넣음). 지금 데이터는 덮어씁니다.</p>
   <div class="row"><button class="btn" data-act="sample" data-n="김도윤">김도윤</button><button class="btn" data-act="sample" data-n="박서연">박서연</button></div></div>

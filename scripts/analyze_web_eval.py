@@ -93,7 +93,8 @@ def main():
     for f in files:
         d = json.loads(f.read_text(encoding="utf-8"))
         if d.get("kind") != "digital-clone-export" or not d.get("eval", {}).get("r1"):
-            print(f"건너뜀 (평가 기록 없음): {f.name}")
+            errs = d.get("errors") or []
+            print(f"건너뜀 (평가 기록 없음): {f.name}" + (f" — 마지막 오류: {errs[-1]['t']} {errs[-1]['action']}: {errs[-1]['message'][:120]}" if errs else ""))
             continue
         data.append(d)
         rows += rows_of(d)
